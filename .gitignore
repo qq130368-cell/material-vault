@@ -21,3 +21,8 @@ desktop.ini
 .env
 .venv/
 venv/
+
+# 上游资源树的临时缓存（脚本运行期产物）
+staging/_up/
+staging/_*.json
+staging/fetch-*.json
