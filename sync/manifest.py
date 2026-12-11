@@ -40,7 +40,7 @@ def build(vault: str, datasets: list[str]) -> dict:
             recs = recs.get("cards") or []
         records = {}
         for i, r in enumerate(recs):
-            # motions.json 的卡没有 id，park-studio 用 card-{name}（materials.py:176）
+            # motions.json 的卡没有 id，消费方约定用 card-{name} 作稳定键
             rid = r.get("id")
             if not rid:
                 nm = str(r.get("name") or r.get("en") or "").strip()

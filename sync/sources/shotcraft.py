@@ -17,7 +17,7 @@ id 规则：id = name（沿用 slug），与本地既有条目对齐，避免重
   duration = 时长
   energy   = 能量
   intention= 正文「## 意图」段首段
-  styles   = []（本地 mp4 资产由 park-studio 产出，适配器不臆造；同步时保留旧值）
+  styles   = []（本地 mp4 资产由宿主产出，适配器不臆造；同步时保留旧值）
   zh       = None（中文短名交 D 闸门补）
 """
 

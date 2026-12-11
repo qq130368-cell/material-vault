@@ -13,10 +13,10 @@ SCHEMA_VERSION = 2
 DROP_THRESHOLD = 0.20
 MISS_RATIO_LIMIT = 0.05
 
-# park-studio 现有 12 字段（必须保序保留，运行时按名取值，多余字段会被忽略）
+# 对外契约的 10 个基础字段（名称与顺序不得变更：消费方按名取值，多余字段会被忽略）
 LEGACY_FIELDS = ("id", "cat", "name", "en", "sum", "prompt", "aspect", "by", "lic", "repo")
 
-# 复刻新增（可选，park-studio 不读，但详情页/合规筛选用得上）
+# 扩展字段（可选，基础消费方不读，但详情页/合规筛选用得上）
 EXTRA_FIELDS = ("source", "zhMissing", "needsReview", "notCommercialSafe")
 
 NO_LICENSE_MARKERS = ("unspecified", "没写许可", "仓库不公开", "未标注", "未注明")
