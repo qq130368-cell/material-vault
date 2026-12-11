@@ -4,6 +4,9 @@
 __pycache__/
 *.py[cod]
 
+# sync run reports (machine-local artifacts)
+reports/
+
 # backup snapshots produced by the sync pipeline
 *.bak
 *.bak.*
