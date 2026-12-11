@@ -59,15 +59,19 @@ def save_ds(name: str, records: list[dict]) -> str:
 def review_md(dataset: str, items: list[dict]) -> str:
     lines = [f"# 待审核：{dataset}", "",
              f"生成时间：{datetime.datetime.now().astimezone().isoformat(timespec='seconds')}",
-             f"新增 **{len(items)}** 条。这些条目已能自动生成 cat/en/sum/prompt/许可，"
-             f"但缺中文 `name`（上游只有英文名）。", "",
-             "补 `name` 后执行 `python -m sync.sync --accept %s`。" % dataset.split("-")[0], "",
+             f"新增 **{len(items)}** 条。这些条目已能自动生成 id/分类/英文名/许可，"
+             f"但缺中文名等人工字段（见「待补」列）。", "",
+             "补齐后执行 `python -m sync.sync --accept %s`。" % dataset.split("-")[0], "",
              "| id | 分类 | 英文名 | 待补 | 参考 |",
              "|---|---|---|---|---|"]
     for r in items:
-        miss = ",".join(r.get("needsReview") or [])
-        ref = ((r.get("source") or {}).get("ref") or "").replace("|", "/")
-        lines.append(f"| `{r['id']}` | {r.get('cat','')} | {r.get('en','')} | {miss} | {ref} |")
+        miss = ",".join(r.get("needsReview") or []) or "name"
+        cat = r.get("cat") or r.get("group") or r.get("category") or ""
+        src = r.get("source") or {}
+        ref = src.get("ref") or src.get("url") or r.get("url") or ""
+        ref = str(ref).replace("|", "/")
+        en = r.get("en") or r.get("title") or r.get("name") or ""
+        lines.append(f"| `{r['id']}` | {cat} | {en} | {miss} | {ref} |")
     return "\n".join(lines) + "\n"
 
 
