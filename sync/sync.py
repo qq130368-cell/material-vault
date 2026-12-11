@@ -23,7 +23,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from sync import manifest, net, schema  # noqa: E402
-from sync.sources import guanmo, handraw  # noqa: E402
+from sync.sources import evo, gongnyang, guanmo, handraw, lemomo, shotcraft  # noqa: E402
 
 VAULT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG = os.path.join(VAULT, "catalog")
@@ -33,10 +33,10 @@ DATASETS = ("image-styles", "motion-styles", "motions", "make", "video-cases")
 SOURCES = {
     "handraw": {"adapter": handraw, "dataset": "image-styles", "impl": True},
     "guanmo": {"adapter": guanmo, "dataset": "video-cases", "impl": True},
-    "shotcraft": {"adapter": None, "dataset": "motions", "impl": False},
-    "gongnyang": {"adapter": None, "dataset": "motion-styles", "impl": False},
-    "evo": {"adapter": None, "dataset": "image-styles", "impl": False},
-    "lemomo": {"adapter": None, "dataset": "make", "impl": False},
+    "shotcraft": {"adapter": shotcraft, "dataset": "motions", "impl": True},
+    "gongnyang": {"adapter": gongnyang, "dataset": "motion-styles", "impl": True},
+    "evo": {"adapter": evo, "dataset": "image-styles", "impl": True},
+    "lemomo": {"adapter": lemomo, "dataset": "make", "impl": True},
 }
 
 
@@ -71,6 +71,23 @@ def review_md(dataset: str, items: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def stage(ds: str, recs: list[dict]) -> tuple[str, str]:
+    """把待审条目并入 staging（与已有 pending 按 id 合并，不覆盖上次未审的）。"""
+    os.makedirs(STAGING, exist_ok=True)
+    sp = os.path.join(STAGING, f"pending-{ds}.json")
+    rp = os.path.join(STAGING, f"REVIEW-{ds}.md")
+    merged = recs
+    if os.path.isfile(sp):
+        try:
+            prev = json.load(open(sp, encoding="utf-8"))
+            merged, _ = schema.merge_by_id(prev, recs)
+        except Exception:  # noqa: BLE001
+            merged = recs
+    json.dump(merged, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(rp, "w", encoding="utf-8").write(review_md(ds, merged))
+    return sp, rp
+
+
 def do_source(key: str, args) -> dict:
     src = SOURCES[key]
     if not src["impl"] or src["adapter"] is None:
@@ -78,16 +95,28 @@ def do_source(key: str, args) -> dict:
     ad, ds = src["adapter"], src["dataset"]
 
     print(f"\n=== {key} → {ds} ===", flush=True)
+    multi = hasattr(ad, "collect")
+
     if args.check:
-        d = net.meta(ad.OWNER, ad.REPO, ad.PATH)
+        if multi:
+            sha = ad.signature()
+            return {"source": key, "dataset": ds, "upstreamSha": sha, "checked": True}
+        try:
+            d = net.meta(ad.OWNER, ad.REPO, ad.PATH, fast_fail=True)
+        except Exception:  # noqa: BLE001
+            d = {}
         return {"source": key, "dataset": ds, "upstreamSha": (d or {}).get("sha"),
                 "upstreamSize": (d or {}).get("size"), "checked": True}
 
-    raw, sha = net.fetch_text(ad.OWNER, ad.REPO, ad.PATH, use_cache=not args.no_cache)
-    fresh = ad.parse(raw)
-    expect = ad.expected_groups(raw) if hasattr(ad, "expected_groups") else {}
-    if expect and sum(expect.values()) != len(fresh):
-        print(f"  [warn] 解析 {len(fresh)} 条 ≠ 上游自报 {sum(expect.values())} 条", flush=True)
+    if multi:
+        fresh, sha = ad.collect()
+        print(f"  [collect] 上游 {len(fresh)} 条 · {sha[:10]}", flush=True)
+    else:
+        raw, sha = net.fetch_text(ad.OWNER, ad.REPO, ad.PATH, use_cache=not args.no_cache)
+        fresh = ad.parse(raw)
+        expect = ad.expected_groups(raw) if hasattr(ad, "expected_groups") else {}
+        if expect and sum(expect.values()) != len(fresh):
+            print(f"  [warn] 解析 {len(fresh)} 条 ≠ 上游自报 {sum(expect.values())} 条", flush=True)
 
     fresh, vrep = schema.validate_records(ds, fresh)
     old = load_ds(ds)
@@ -102,6 +131,7 @@ def do_source(key: str, args) -> dict:
 
     merged, mrep = schema.merge_by_id(old, fresh)
     # 保源：同一内容可能被多个上游收录，via 取并集、blurb 保留既有非空值
+    # 字段级保留：适配器用 _keep 声明「以本地人工值优先」的字段（中文名/中文摘要/资产/引用）
     old_map = {str(r.get("id")): r for r in old}
     for r in merged:
         prev = old_map.get(str(r.get("id")))
@@ -113,8 +143,10 @@ def do_source(key: str, args) -> dict:
             merged_via = list(dict.fromkeys([*old_via, *new_via]))
             if merged_via != new_via:
                 r["via"] = merged_via
-            if not str(r.get("blurb") or "").strip():
-                r["blurb"] = prev.get("blurb") or ""
+        for f in (r.get("_keep") or []):
+            if prev.get(f) not in (None, "", [], {}):
+                r[f] = prev[f]
+        r.pop("_keep", None)
     result = {"source": key, "dataset": ds, "upstreamSha": sha,
               "parsed": len(fresh), "old": len(old), "merged": len(merged),
               "added": mrep["addedCount"], "updated": mrep["updatedCount"],
@@ -127,21 +159,31 @@ def do_source(key: str, args) -> dict:
 
     new_recs = [r for r in fresh if str(r.get("id")) in set(mrep["added"])]
     if args.review and new_recs:
-        os.makedirs(STAGING, exist_ok=True)
-        sp = os.path.join(STAGING, f"pending-{ds}.json")
-        json.dump(new_recs, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        rp = os.path.join(STAGING, f"REVIEW-{ds}.md")
-        open(rp, "w", encoding="utf-8").write(review_md(ds, new_recs))
-        print(f"  [review] {len(new_recs)} 条进 staging，catalog 未改：{sp}", flush=True)
-        print(f"  [review] 清单：{rp}", flush=True)
-        result["staged"] = sp
-        result["reviewList"] = rp
+        stage(ds, new_recs)
+        print(f"  [review] {len(new_recs)} 条进 staging，catalog 未改", flush=True)
+        result["staged"] = os.path.join(STAGING, f"pending-{ds}.json")
+        return result
+
+    # D 闸门：新增条目默认不入库（缺中文名，需人工审），已有 id 的更新直接生效。
+    if new_recs and not args.force:
+        hold = [r for r in new_recs if not r.get("autoAccept")]
+        hold_ids = {str(r.get("id")) for r in hold}
+        auto = [r for r in new_recs if r.get("autoAccept")]
+        kept = [r for r in merged if str(r.get("id")) not in hold_ids]
+        save_ds(ds, kept)
+        print(f"  [write] {ds}: {len(kept)} 条（更新 {mrep['updatedCount']} / 自动收 {len(auto)} / "
+              f"暂缓 {len(hold)}）", flush=True)
+        if auto:
+            print(f"  [auto] 结构完整直接入库 {len(auto)} 条", flush=True)
+        if hold:
+            stage(ds, hold)
+            print(f"  [gate] {len(hold)} 条新素材待审，清单见 staging/REVIEW-{ds}.md", flush=True)
+            result["staged"] = os.path.join(STAGING, f"pending-{ds}.json")
         return result
 
     save_ds(ds, merged)
     print(f"  [write] {ds}: {len(merged)} 条（+{mrep['addedCount']} / ~{mrep['updatedCount']}）", flush=True)
     if new_recs:
-        os.makedirs(STAGING, exist_ok=True)
         todo = [r for r in new_recs if r.get("needsReview")]
         if todo:
             open(os.path.join(STAGING, f"REVIEW-{ds}.md"), "w", encoding="utf-8").write(review_md(ds, todo))

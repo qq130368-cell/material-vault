@@ -61,33 +61,47 @@ jobs:
           sys.exit(1 if bad else 0)
           PY
 
-      - name: 提交（有待审条目则开 PR，否则直接入 main）
+      - name: 提交 catalog 更新（无待审依赖，直推 main）
         run: |
           set -e
-          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
-            echo "无变更，跳过"; exit 0
-          fi
           git config user.name "materials-bot"
           git config user.email "materials-bot@users.noreply.github.com"
-          PENDING=$(ls staging/REVIEW-*.md 2>/dev/null || true)
-          if [ -n "$PENDING" ]; then
-            BRANCH="sync/review-$(date +%Y%m%d-%H%M)"
-            git checkout -b "$BRANCH"
-            git add -A && git commit -m "sync: 素材库增量更新，含待审核条目"
-            git push origin "$BRANCH"
-            {
-              echo "自动同步产出，新增条目缺中文名，需人工补齐后再合并。"
-              echo
-              cat staging/REVIEW-*.md
-            } > .pr-body.md
-            gh pr create --base main --head "$BRANCH" \
-              --title "素材库同步（需审核）：$(date +%F)" \
-              --body-file .pr-body.md
-          else
-            git add -A
-            git commit -m "sync: 素材库增量更新 $(date +%F)"
-            git push origin HEAD:main
+          git add catalog manifest.json reports
+          if git diff --cached --quiet; then
+            echo "catalog 无变更"; exit 0
           fi
+          git commit -m "sync: catalog 增量更新 $(date +%F)"
+          git push origin HEAD:main
+
+      - name: 待审清单（仅在变化时开 PR）
+        run: |
+          set -e
+          git add staging
+          if git diff --cached --quiet; then
+            echo "无新待审条目"; exit 0
+          fi
+          # 已有待审 PR 时不重复开，避免每周堆积
+          EXIST=$(gh pr list --state open --json number,title \
+            -q '[.[] | select(.title | startswith("素材库待审"))] | length')
+          if [ "$EXIST" != "0" ]; then
+            echo "已有 $EXIST 个待审 PR，跳过"
+            exit 0
+          fi
+          BRANCH="sync/review-$(date +%Y%m%d-%H%M)"
+          git checkout -b "$BRANCH"
+          git commit -m "sync: 新素材待审 $(date +%F)"
+          git push origin "$BRANCH"
+          {
+            echo "自动同步产出。catalog 已单独直推 main，这里只含待人工/模型补充中文名的条目。"
+            echo "补 name/sum 后执行 \`python -m sync.sync --accept <dataset>\` 再合并本 PR。"
+            echo
+            cat staging/REVIEW-*.md
+            echo
+            echo "本 PR 合并后，catalog 需再跑一次 \`python -m sync.sync --all --manifest\`。"
+          } > .pr-body.md
+          gh pr create --base main --head "$BRANCH" \
+            --title "素材库待审：$(date +%F)" \
+            --body-file .pr-body.md
 
       - name: 摘要
         if: always()

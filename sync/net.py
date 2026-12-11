@@ -1,22 +1,26 @@
 """网络通道层。
 
-本机实测（2026-12-11）：
+本机实测（2026-12-11 / 12-12 复测）：
   api.github.com            200  ✅  未认证 60 次/小时，认证 5000
-  raw.githubusercontent   000  ❌
-  git clone / ls-remote    502  ❌
+  raw.githubusercontent   200  ✅  12-12 恢复，无速率限制、不计配额
+  git clone / ls-remote    502 → 200  ✅  12-12 恢复
   cdn.jsdelivr.net          000  ❌
   fastly.jsdelivr.net       206  ✅  唯一支持真 range 的节点
   gcore/testingcf           200  ⚠️  忽略 range，返回全量
 
-因此取文件内容的策略固定为三级：
-  1) 小文件（<=1MB）→ contents API，一次请求直接拿 base64
-  2) 大文件 → 先 contents 拿 sha/size，再 jsDelivr range 分块（不消耗 GitHub 配额）
-  3) jsDelivr 全挂 → git/blobs API（慢，约 30KB/s）
+取文件内容两条路：
+  A) 单文件、需 sha 做增量（guanmo 5.9MB）→ fetch_text：三级回退
+     1) 小文件（<=1MB）→ contents API，一次请求直接拿 base64
+     2) 大文件 → 先 contents 拿 sha/size，再 jsDelivr range 分块（不消耗 GitHub 配额）
+     3) jsDelivr 全挂 → git/blobs API（慢，约 30KB/s）
+  B) 多文件批量（shotcraft 124 卡 / lemomo 99 风格 / evo 7 案例包）→ fetch_many
+     只花 1 次 API 拿文件树，其余全走 raw（零配额）。配额耗尽时仍可工作。
 """
 
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 import os
 import time
@@ -24,6 +28,7 @@ import urllib.error
 import urllib.request
 
 API = "https://api.github.com"
+RAW = "https://raw.githubusercontent.com"
 JSD = ("https://fastly.jsdelivr.net", "https://gcore.jsdelivr.net", "https://testingcf.jsdelivr.net")
 UA = "materials-vault-sync/1.0 (+local)"
 SMALL_LIMIT = 1024 * 1024
@@ -44,7 +49,7 @@ def _headers(url: str) -> dict:
     return h
 
 
-def _get(url: str, retries: int = 3, allow_404: bool = False) -> bytes:
+def _get(url: str, retries: int = 3, allow_404: bool = False, fast_fail: bool = False) -> bytes:
     last = None
     for i in range(retries):
         try:
@@ -56,6 +61,8 @@ def _get(url: str, retries: int = 3, allow_404: bool = False) -> bytes:
                 return b""
             last = e
             if e.code in (403, 429):
+                if fast_fail:
+                    raise
                 wait = 30 * (i + 1)
                 print(f"  [rate-limit {e.code}] {wait}s 后重试", flush=True)
                 time.sleep(wait)
@@ -73,10 +80,10 @@ def _cache_path(owner: str, repo: str, path: str) -> str:
     return os.path.join(CACHE_DIR, safe)
 
 
-def meta(owner: str, repo: str, path: str, ref: str = "main") -> dict:
+def meta(owner: str, repo: str, path: str, ref: str = "main", fast_fail: bool = False) -> dict:
     """取文件元数据（size / sha / encoding），contents API 一次请求。"""
     url = f"{API}/repos/{owner}/{repo}/contents/{path}?ref={ref}"
-    d = json.loads(_get(url, allow_404=True) or b"{}")
+    d = json.loads(_get(url, allow_404=True, fast_fail=fast_fail) or b"{}")
     if isinstance(d, list):
         raise RuntimeError(f"{owner}/{repo}/{path} 是目录，不是文件")
     return d
@@ -144,8 +151,19 @@ def _blobs(owner: str, repo: str, sha: str) -> str:
 
 
 def fetch_text(owner: str, repo: str, path: str, ref: str = "main", use_cache: bool = True) -> tuple[str, str]:
-    """返回 (内容, sha)。sha 未变时走本地缓存，实现零下载的增量检查。"""
-    d = meta(owner, repo, path, ref)
+    """返回 (内容, sha)。sha 未变时走本地缓存，实现零下载的增量检查。
+
+    配额耗尽（403）时自动降级为 raw 直取，sha 用内容 sha1 替代（仍能做变化检测）。
+    """
+    try:
+        d = meta(owner, repo, path, ref, fast_fail=True)
+    except Exception as e:  # noqa: BLE001
+        print(f"  [fallback] contents API 不可用（{type(e).__name__}），改走 raw", flush=True)
+        t = raw_text(owner, repo, path, ref)
+        if t is None:
+            raise RuntimeError(f"文件不存在或不可达 {owner}/{repo}/{path}@{ref}") from e
+        return t, hashlib.sha1(t.encode()).hexdigest()
+
     if not d:
         raise RuntimeError(f"文件不存在 {owner}/{repo}/{path}@{ref}")
     sha, size = d.get("sha") or "", int(d.get("size") or 0)
@@ -191,3 +209,87 @@ def rate_limit() -> dict:
         return {"limit": c["limit"], "remaining": c["remaining"]}
     except Exception as e:  # noqa: BLE001
         return {"error": str(e)}
+
+
+# ---------------------------------------------------------------- raw 通道
+
+def raw_text(owner: str, repo: str, path: str, ref: str = "main") -> str | None:
+    """直连 raw.githubusercontent 取单文件，不计 API 配额。404/401 返回 None。
+
+    ref 为 main 时若 404，自动回退 master（部分老仓库默认分支不是 main）。
+    """
+    for attempt in ([ref, "master"] if ref == "main" else [ref]):
+        url = f"{RAW}/{owner}/{repo}/{attempt}/{path}"
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                return r.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 404):
+                continue
+            raise
+        except Exception:  # noqa: BLE001
+            continue
+    return None
+
+
+def fetch_many(owner: str, repo: str, paths: list[str], ref: str = "main",
+               workers: int = 8) -> dict[str, str]:
+    """并行拉多文件内容，全走 raw（零配额）。失败的路径不出现在返回值里。"""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def _one(p: str) -> tuple[str, str | None]:
+        return p, raw_text(owner, repo, p, ref)
+
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        results = list(ex.map(_one, paths))
+    ok = {p: t for p, t in results if t is not None}
+    if len(ok) != len(paths):
+        miss = [p for p, t in results if t is None]
+        print(f"  [warn] {len(miss)}/{len(paths)} 个文件未取到：{miss[:3]}", flush=True)
+    return ok
+
+
+def head_sha(owner: str, repo: str, ref: str = "main") -> str:
+    """拿分支最新 commit sha，用于零下载的变更检查。"""
+    try:
+        d = json.loads(_get(f"{API}/repos/{owner}/{repo}/commits/{ref}", retries=1, fast_fail=True))
+        return str(d.get("sha") or "")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def tree(owner: str, repo: str, ref: str = "HEAD") -> list[str]:
+    """取全量文件路径。优先 git/trees API（1 次配额）；配额耗尽时流式读 codeload tarball。"""
+    try:
+        d = json.loads(_get(f"{API}/repos/{owner}/{repo}/git/trees/{ref}?recursive=1", retries=1,
+                            fast_fail=True))
+        if d.get("tree"):
+            return [x["path"] for x in d["tree"] if x["type"] == "blob"]
+    except Exception as e:  # noqa: BLE001
+        print(f"  [tree] API 不可用（{type(e).__name__}），改走 codeload", flush=True)
+    return _tree_from_tarball(owner, repo)
+
+
+def _tree_from_tarball(owner: str, repo: str, branch: str = "main") -> list[str]:
+    """codeload tar.gz 流式读文件名，不落盘、不计配额。"""
+    import tarfile
+
+    branches = [branch] if branch != "main" else ["main", "master"]
+    last: Exception | None = None
+    for br in branches:
+        url = f"https://codeload.github.com/{owner}/{repo}/tar.gz/refs/heads/{br}"
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            out: list[str] = []
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                with tarfile.open(fileobj=r, mode="r|gz") as tf:
+                    for m in tf:
+                        if m.isfile():
+                            out.append(m.name.split("/", 1)[1] if "/" in m.name else m.name)
+            return out
+        except Exception as e:  # noqa: BLE001
+            last = e
+            continue
+    raise RuntimeError(f"取文件树失败 {owner}/{repo}: {last}")
+

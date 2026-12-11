@@ -328,13 +328,37 @@ material-vault/
 
 | 项 | 状态 | 原因 |
 |---|---|---|
-| `shotcraft` / `gongnyang` / `evo` / `lemomo` 四个适配器 | 待写（源已注册为 `impl: False`，会被跳过） | 上游是 Markdown 表格 / 韩英双语 `index.json` / 目录树，结构未逐个探明 |
+| ~~`shotcraft` / `gongnyang` / `evo` / `lemomo` 四个适配器~~ | **已完成（2026-12-12）** | 见下方「四源适配器落地」 |
 | 资产镜像 | 不计划 | 见 5.1，案例封面不可分发；风格图本身上游也不提供（`static/styles` 里全是 `gi-` 条目，handraw 的 `hd-` 条目本来就没图） |
 | `guanmo` 里 1,581 条"变更"的逐条确认 | 建议抽查 | 差异大多是上游真实更新（补了时长/封面/prompt、改写标题分类），少数是 `via` 保源逻辑 |
 
+### 四源适配器落地（2026-12-12）
+
+四个源全部实现，上游结构逐个探明后的解析规则：
+
+| 源 | 上游形状 | 解析产物 | 入库策略 |
+|---|---|---|---|
+| `shotcraft` | `references/shots/{10 类}/*.md`，YAML frontmatter 五字段 | **124 卡**（`id = name`） | 0 新增 / 124 更新 |
+| `gongnyang` | `index.json` 3.4MB，`effects[637]` 带 `render` 标记 | **128 条**（只收 `render=done`，`id = aim-{slug}`） | 45 待审 |
+| `evo` | `cases/{7 类}.md` + `_zh-CN.md` 中译 | **758 条**（`id = gi-{N:03d}-{slug(英文标题)}`） | 595 待审（本地 70 / 上游 758 是精选制） |
+| `lemomo` | `styles/{99 个}/*/style.json` | **99 条**（`id = lemo-{slug}`） | 48 待审 |
+
+三个关键坑（都已绕过）：
+
+1. **`evo` 的 Case 编号是分类内序号，不是全局唯一**。同一个 `Case 5` 在 7 个文件里各有一条。所以 `id` 必须带标题 slug，且不能用编号做跨文件匹配。
+2. **`evo` 的英文版与中文版条数不同步**（966 vs 884），且中文版标题已中文化。解法：以英文文件为准取编号/标题/prompt，用 `(分类, Case号)` 到中文文件里取 `name`，命中率 103/758，其余交闸门。
+3. **`evo` 的 prompt 代码块前插了 `<!-- Case N: 标题 -->` 版权注释**，导致第一个代码块是空的。解法：遍历块内全部代码块取最长者，再剥注释。
+
+配套改造：
+
+- `net.py` 新增 **raw 通道**（`raw_text` / `fetch_many` / `tree` / `head_sha`）。`raw.githubusercontent` 在 12-12 恢复 200，不消耗 API 配额。配额耗尽时 `tree` 自动回退到 codeload tarball 流式读文件名，`fetch_text` 自动回退 raw。
+- `sync.py` 支持多文件适配器（`collect()` 协议），并新增 **D 闸门默认开启**：新增条目不再直接写 `catalog`，而是进 `staging/pending-*.json` + `REVIEW-*.md`；已有条目的更新直推 main。
+- `motions` 数据集原本无 `id` 字段，按 `name` 回填（157 条 name 唯一），否则每次同步都会把全部条目当新增。
+- `_keep` 机制：适配器声明哪些字段「以本地人工值为准」（中文名 / 中文摘要 / mp4 资产 / 人工筛选的 refs），上游空值或外语值不会覆盖。
+
 ### 你需要做的两件事
 
-1. **建一个 GitHub 仓库**（把 `material-vault/` 推上去），加 secret `MATERIALS_GH_TOKEN`（PAT，`public_repo` 即可把配额从 60/h 提到 5000/h）。`sync.yml` 已就位，每周一 03:00 自动跑；有待审条目就开 PR，没有就直接进 main。
-2. **决定 `name` 谁来补**：下一批新增若缺中文名，闸门会产出 `staging/REVIEW-*.md`。可①手工起名，②让我在一次会话里批量生成后 `--accept`（这 91 条就是这么补的），③`--force` 直接用英文名占位。
+1. **建一个 GitHub 仓库**（把 `material-vault/` 推上去），加 secret `MATERIALS_GH_TOKEN`（PAT，`public_repo` 即可把配额从 60/h 提到 5000/h）。`sync.yml` 已就位，每周一 03:00 自动跑。**catalog 更新直推 main，待审条目单独开 PR**（已有待审 PR 时不再重复开）。
+2. **审待审清单**：当前 `staging/` 有 3 份 —— `image-styles` 595 条、`motion-styles` 45 条、`make` 48 条。可①手工起名，②让我在一次会话里批量生成后 `--accept`（这 91 条就是这么补的），③`--force` 直接用英文名占位。
 
 

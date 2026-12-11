@@ -5,11 +5,27 @@
   "name": "像素方块转化",
   "en": "3D Pixel Food Transformation",
   "sum": "写实物体的一半散成彩色立方体，像像素正在脱落。",
-  "prompt": "A minimalist food photograph featuring a single {topic} on a clean matte white surface, caught mid-transformation into a 3D pixel art style. The left half is perfectly photorealistic while the right half dissolves into large floating geometric cubes, each cube exposing the food's vibrant colors, textures, and inner details. Soft studio lighting, gentle shadows, shallow depth of field, hyperrealistic meets geometric abstraction, subtle motion blur on the cubes. High resolution cinematic close-up composition.\n\nFull prompt:",
+  "prompt": "A minimalist food photograph featuring a single [FOOD] on a clean matte white surface, caught mid-transformation into a 3D pixel art style. The left half is perfectly photorealistic while the right half dissolves into large floating geometric cubes, each cube exposing the food's vibrant colors, textures, and inner details. Soft studio lighting, gentle shadows, shallow depth of field, hyperrealistic meets geometric abstraction, subtle motion blur on the cubes. High resolution cinematic close-up composition.\n\nFull prompt:",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 5,
+  "caseFile": "ecommerce",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ecommerce.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ecommerce_case165/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2063171137685569561"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-007-plush-soda-can-product-shot",
@@ -17,11 +33,27 @@
   "name": "毛绒产品摄影",
   "en": "Plush Soda Can Product Shot",
   "sum": "产品和背景都变成绒布，纤维在棚灯下清楚可见。",
-  "prompt": "prompt:\n\nA soda can featuring the label {topic}, constructed entirely from soft, colorful plush material, centered against a matching plush background in {topic}'s brand colors.\n\nPop Art and Memphis-inspired style, vibrant and premium at the same time.\n\nCrisp studio lighting that highlights every fiber, the plush texture, and the tactile softness of the material.\n\nRazor-sharp focus, vivid color saturation, clean shadows, sleek commercial product photography, minimalist composition, ultra-high resolution.",
+  "prompt": "prompt:\n\nA soda can featuring the label [BRAND NAME], constructed entirely from soft, colorful plush material, centered against a matching plush background in [BRAND NAME]'s brand colors.\n\nPop Art and Memphis-inspired style, vibrant and premium at the same time.\n\nCrisp studio lighting that highlights every fiber, the plush texture, and the tactile softness of the material.\n\nRazor-sharp focus, vivid color saturation, clean shadows, sleek commercial product photography, minimalist composition, ultra-high resolution.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 7,
+  "caseFile": "ecommerce",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ecommerce.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ecommerce_case167/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2063261665207239055"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-016-levitating-food-photography-set",
@@ -29,11 +61,26 @@
   "name": "悬浮食材摄影",
   "en": "Levitating Food Photography Set",
   "sum": "食材分层悬在半空，粉色背景上能看见飞溅碎屑。",
-  "prompt": "A professional studio food photography series showcasing deconstructed dishes captured mid-air in dramatic high-speed levitation. Set against a seamless dusty pink backdrop with soft, even studio lighting, the ingredients burst and float in dynamic formations. {topic}. Fine details like flying crumbs, spice particles, scattered herbs, and liquid droplets should be razor-sharp with a shallow depth of field. Soft shadows fall beneath the main suspended elements.",
+  "prompt": "A professional studio food photography series showcasing deconstructed dishes captured mid-air in dramatic high-speed levitation. Set against a seamless dusty pink backdrop with soft, even studio lighting, the ingredients burst and float in dynamic formations. Featured dishes include a suspended tiramisu with its components (scoops of gelato, ladyfingers, mascarpone cream, and coffee beans) hovering in the air, borscht elements (beets, rye bread slices, fresh herbs) floating above a ceramic bowl of soup resting on a wooden board, and a sourdough toast topped with mashed avocado and a runny poached egg caught mid-split. Fine details like flying crumbs, spice particles, scattered herbs, and liquid droplets should be razor-sharp with a shallow depth of field. Soft shadows fall beneath the main suspended elements.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 16,
+  "caseFile": "ecommerce",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ecommerce.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ecommerce_case176/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2067851560168931394"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-027-showroom-still-life-merch-drop",
@@ -41,11 +88,27 @@
   "name": "展厅静物品牌照",
   "en": "Showroom Still Life Merch Drop",
   "sum": "品牌周边摆成时装展厅静物，材料和灯光保持统一。",
-  "prompt": "{topic}. You are a Creative Director and Still Life Photographer for a high-fashion hypebeast magazine.\n\nYOUR TASK:\nDesign a premium \"Showroom Still Life\" image to announce a limited merch drop for {topic}.\n\nSTEP 1: BRAND ANALYSIS\nStudy {topic}: identify its industry and signature physical product (e.g., \"Spalding\" = basketballs, \"McDonald's\" = burger packaging, \"Visa\" = metal cards).\nChoose the Color Palette:\n- Background: a deep, rich, textured tone from the brand's secondary colors (Teal, Navy, Burgundy, or Slate Grey).\n- Merch: a warm or neutral accent tone (Camel, Orange, or Cream) that pops against the backdrop.\n- Apparel Piece: select something that fits the brand's energy (Varsity Letterman Jacket, Heavyweight Hoodie, Canvas Tote, or Wool Scarf).\n\nSTEP 2: SET DESIGN\nMain Prop: a clean, modern White Powder-Coated Metal Rack or shelving unit.\nLayout:\n- The apparel piece hangs casually from the rack or a hanger, showing off its texture.\n- On the rack shelves, stack several units of the brand's core product (e.g., basketballs, cans, boxes).\n- Backdrop: hand-painted canvas in the chosen deep background color, with visible brushstrokes for that studio aesthetic.\n\nSTEP 3: BRANDING DETAILS\nApparel: feature premium physical branding via Chenille Patches, Embroidered Logos, or Screen Print on the sleeve or back. It should look like a genuinely expensive garment.\nProducts: ensure the {topic} logo is clearly visible on all stacked items.\n\nSTEP 4: PHOTOGRAPHY\nLighting: soft, directional side window light with realistic soft shadows and rich texture highlights.\nFocal length: 50mm or 85mm. Sharp focus on the merch, gentle background falloff.\n\nSTEP 5: GRAPHIC OVERLAY\nLeft-aligned composition:\n- Large, clean white {topic} logo placed in the negative space on the left.\n- Beneath the logo, small white text with the brand's official tagline.",
+  "prompt": "[BRAND NAME]. You are a Creative Director and Still Life Photographer for a high-fashion hypebeast magazine.\n\nYOUR TASK:\nDesign a premium \"Showroom Still Life\" image to announce a limited merch drop for [BRAND NAME].\n\nSTEP 1: BRAND ANALYSIS\nStudy [BRAND NAME]: identify its industry and signature physical product (e.g., \"Spalding\" = basketballs, \"McDonald's\" = burger packaging, \"Visa\" = metal cards).\nChoose the Color Palette:\n- Background: a deep, rich, textured tone from the brand's secondary colors (Teal, Navy, Burgundy, or Slate Grey).\n- Merch: a warm or neutral accent tone (Camel, Orange, or Cream) that pops against the backdrop.\n- Apparel Piece: select something that fits the brand's energy (Varsity Letterman Jacket, Heavyweight Hoodie, Canvas Tote, or Wool Scarf).\n\nSTEP 2: SET DESIGN\nMain Prop: a clean, modern White Powder-Coated Metal Rack or shelving unit.\nLayout:\n- The apparel piece hangs casually from the rack or a hanger, showing off its texture.\n- On the rack shelves, stack several units of the brand's core product (e.g., basketballs, cans, boxes).\n- Backdrop: hand-painted canvas in the chosen deep background color, with visible brushstrokes for that studio aesthetic.\n\nSTEP 3: BRANDING DETAILS\nApparel: feature premium physical branding via Chenille Patches, Embroidered Logos, or Screen Print on the sleeve or back. It should look like a genuinely expensive garment.\nProducts: ensure the [BRAND NAME] logo is clearly visible on all stacked items.\n\nSTEP 4: PHOTOGRAPHY\nLighting: soft, directional side window light with realistic soft shadows and rich texture highlights.\nFocal length: 50mm or 85mm. Sharp focus on the merch, gentle background falloff.\n\nSTEP 5: GRAPHIC OVERLAY\nLeft-aligned composition:\n- Large, clean white [BRAND NAME] logo placed in the negative space on the left.\n- Beneath the logo, small white text with the brand's official tagline.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 27,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ad-creative_case183/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2062279671618957656"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-036-hidden-logo-landscape-illusion",
@@ -53,11 +116,26 @@
   "name": "地形隐藏标志",
   "en": "Hidden Logo Landscape Illusion",
   "sum": "山谷、树林和海岸的形状藏成标志，乍看仍像航拍。",
-  "prompt": "Create a subliminal advertising landscape photograph where {topic} is secretly embedded into a breathtaking natural environment (like snowy mountains, dense jungle, sand dunes, or ocean coastline).\n\nThe logo must be formed entirely by the physical geography of the terrain — NOT overlaid digitally. The main body of the logo appears as a carved void (a deep valley, cliff edge, or sharp color contrast in the terrain), while any disconnected elements (like Apple's leaf) float as a suspended island of rock and earth in the misty sky above.\n\nCamera: wide aerial drone shot, landscape stretching vast and majestic across the frame.\n\nAtmosphere: dramatic and moody — heavy swirling clouds, rolling mist through valleys, crepuscular god rays bursting through gaps in the clouds, defining the hidden silhouette.\n\nVisual rule: at first glance it must look like a 100% authentic nature photo. The brand logo only emerges as an optical illusion (pareidolia) on second look. Edges must be slightly jagged and organic, shaped by real geological features like cliff faces and treelines — never perfect vector shapes.\n\nLighting: high contrast between dark shadowed valleys (dense forests) and bright snow or sunlit highlights. Sun partially hidden behind clouds or the floating landmass, backlighting the entire scene.\n\nMood: cinematic, majestic, subtly surreal.\n\nOutput: 1:1 square, photorealistic, National Geographic aerial photography aesthetic.",
-  "aspect": "1:1",
+  "prompt": "Create a subliminal advertising landscape photograph where a recognizable brand logo (like the Apple logo, Nike swoosh, or Batman symbol) is secretly embedded into a breathtaking natural environment (like snowy mountains, dense jungle, sand dunes, or ocean coastline).\n\nThe logo must be formed entirely by the physical geography of the terrain — NOT overlaid digitally. The main body of the logo appears as a carved void (a deep valley, cliff edge, or sharp color contrast in the terrain), while any disconnected elements (like Apple's leaf) float as a suspended island of rock and earth in the misty sky above.\n\nCamera: wide aerial drone shot, landscape stretching vast and majestic across the frame.\n\nAtmosphere: dramatic and moody — heavy swirling clouds, rolling mist through valleys, crepuscular god rays bursting through gaps in the clouds, defining the hidden silhouette.\n\nVisual rule: at first glance it must look like a 100% authentic nature photo. The brand logo only emerges as an optical illusion (pareidolia) on second look. Edges must be slightly jagged and organic, shaped by real geological features like cliff faces and treelines — never perfect vector shapes.\n\nLighting: high contrast between dark shadowed valleys (dense forests) and bright snow or sunlit highlights. Sun partially hidden behind clouds or the floating landmass, backlighting the entire scene.\n\nMood: cinematic, majestic, subtly surreal.\n\nOutput: 1:1 square, photorealistic, National Geographic aerial photography aesthetic.",
+  "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 36,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case192/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2066191259354689714"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-040-reverse-assembly-product-vfx",
@@ -65,11 +143,26 @@
   "name": "零件逆向重组",
   "en": "Reverse-Assembly Product VFX",
   "sum": "零件分层悬在黑底前，像产品正在空中重新组装。",
-  "prompt": "{topic} reassembling in midair from scattered pieces, reverse-disintegration effect, mechanical precision, each component suspended at a different depth, dark void background, high-concept product advertising, cinematic VFX.",
+  "prompt": "[PRODUCT] reassembling in midair from scattered pieces, reverse-disintegration effect, mechanical precision, each component suspended at a different depth, dark void background, high-concept product advertising, cinematic VFX.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 40,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ad-creative_case196/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2067399156596175345"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-053-ink-etched-family-portrait",
@@ -77,11 +170,27 @@
   "name": "钢笔蚀刻合照",
   "en": "Ink-Etched Family Portrait",
   "sum": "白纸上用密集交叉排线画合照，阴影像版画刻出来。",
-  "prompt": "A black-and-white hand-drawn family portrait in the style of detailed pen-and-ink crosshatching on textured white paper, showing {topic}. Render the whole image as a monochrome etched illustration with dense fine-line hatching, engraved shadows, crisp contour lines, and a realistic yet artistic likeness, with no color, no background setting beyond a plain light paper texture, and a vertical portrait crop.",
+  "prompt": "A black-and-white hand-drawn family portrait in the style of detailed pen-and-ink crosshatching on textured white paper, showing 4 people seated closely together in a casual candid composition. On the left, an adult man in a dark baseball cap worn backward and a dark T-shirt leans into the frame, with a crossbody sling bag worn across his chest and visible zipper details. On the right, an adult woman with curly hair tied up in a loose high bun wears a light T-shirt with large collegiate block letters reading {argument name=\"shirt text\" default=\"CITY\"}. In the center are 2 young children sitting close together, both with short curly hair and matching light-colored T-shirts printed all over with strawberries. The child on the left leans inward with one arm crossing the other child, and the child on the right tilts their head slightly upward. The adults frame the children protectively, creating a warm family snapshot feeling. Render the whole image as a monochrome etched illustration with dense fine-line hatching, engraved shadows, crisp contour lines, and a realistic yet artistic likeness, with no color, no background setting beyond a plain light paper texture, and a vertical portrait crop.",
   "aspect": null,
   "by": "@gdb",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 53,
+  "caseFile": "portrait",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/portrait_case84/output.jpg",
+   "tweet": "https://x.com/gdb/status/2048184698195870102"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-086-woodcut-engraving-portrait-style",
@@ -149,11 +258,27 @@
   "name": "十九世纪旧照片",
   "en": "Non-Existent 1870s Vintage Photograph",
   "sum": "褐色照片带重颗粒、裂口、水渍和旧胶带，细节模糊。",
-  "prompt": "Non Existence Vintage Photographs with GPT Image 2 📸\n\n- Prompt 👇\na photographic image in the style of 1870, {topic}.\n\nThe photo has an aged and worn appearance, as it was taken in 1870. It features prominent time-induced chemical stains, heavy grain, sepia toning, and deep scratches.\n\nSignificantly reduce the sharpness so that the details of the {topic} are not crisp, making the {topic} blurry and low-fidelity.\n\nGreatly increase the wear of the photo, including small tears, missing corners, water damage, and small wormholes caused by insect damage. Add a prominent, jagged diagonal cut across the photo, mended clumsily with old, discolored tape.",
+  "prompt": "Non Existence Vintage Photographs with GPT Image 2 📸\n\n- Prompt 👇\na photographic image in the style of 1870, [SCENE DESCRIPTION], with [CHARACTERS described in period accurate clothing], [Describe the interaction].\n\nThe photo has an aged and worn appearance, as it was taken in 1870. It features prominent time-induced chemical stains, heavy grain, sepia toning, and deep scratches.\n\nSignificantly reduce the sharpness so that the details of the [SUBJECT] are not crisp, making the [SUBJECT] blurry and low-fidelity.\n\nGreatly increase the wear of the photo, including small tears, missing corners, water damage, and small wormholes caused by insect damage. Add a prominent, jagged diagonal cut across the photo, mended clumsily with old, discolored tape.",
   "aspect": null,
   "by": "@Arminn_Ai",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 164,
+  "caseFile": "portrait",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md",
+   "license": "CC0-1.0",
+   "asset": "../images/portrait_case294/output.jpg",
+   "tweet": "https://x.com/Arminn_Ai/status/2065104900590109130"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-169-dreamlike-cloud-face-portrait",
@@ -161,11 +286,27 @@
   "name": "云朵肖像",
   "en": "Dreamlike Cloud Face Portrait",
   "sum": "脸部轮廓由白云组成，在蓝天里像凝聚也像消散。",
-  "prompt": "prompt:\n\nReimagine {topic} as a dreamlike cloud portrait, keeping their face, expression, and defining features clearly recognizable while transforming the form into soft billowing clouds against a bright blue sky.\nThe portrait should look like the face is materializing from or melting into the clouds, with gentle diffused natural light casting soft highlights and airy shadows for depth and realism.\nAvoid sharp edges, visible skin texture, or hard details, keeping the transition symbolic and organic.\nPreserve facial proportions, eyes, smile, and distinctive features through the cloud structure.\nStyle: dreamy, ethereal, cinematic, surreal\nLighting: volumetric sunlight, soft glow, natural\nColor palette: sky blue, white, soft gradient tones\nMood: serene, uplifting, peaceful\nLayer clouds naturally around and within the face for a smooth, seamless transition. Keep the background a clean blue sky with soft gradient clouds.\nUltra-realistic cloud texture, high resolution, seamless blending, no watermarks, no text.\n\n#AIart #GPTImage2",
+  "prompt": "prompt:\n\nReimagine [NAME] as a dreamlike cloud portrait, keeping their face, expression, and defining features clearly recognizable while transforming the form into soft billowing clouds against a bright blue sky.\nThe portrait should look like the face is materializing from or melting into the clouds, with gentle diffused natural light casting soft highlights and airy shadows for depth and realism.\nAvoid sharp edges, visible skin texture, or hard details, keeping the transition symbolic and organic.\nPreserve facial proportions, eyes, smile, and distinctive features through the cloud structure.\nStyle: dreamy, ethereal, cinematic, surreal\nLighting: volumetric sunlight, soft glow, natural\nColor palette: sky blue, white, soft gradient tones\nMood: serene, uplifting, peaceful\nLayer clouds naturally around and within the face for a smooth, seamless transition. Keep the background a clean blue sky with soft gradient clouds.\nUltra-realistic cloud texture, high resolution, seamless blending, no watermarks, no text.\n\n#AIart #GPTImage2",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 169,
+  "caseFile": "portrait",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md",
+   "license": "CC0-1.0",
+   "asset": "../images/portrait_case299/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2065073375463325883"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-202-wildlife-infographic-reference-poster",
@@ -173,11 +314,27 @@
   "name": "野生动物资料海报",
   "en": "Wildlife Infographic Reference Poster",
   "sum": "写实动物占大幅画面，旁边叠解剖、地图与细小标注。",
-  "prompt": ".\n\nCreate a premium cinematic wildlife infographic poster centered around {topic}. The entire artwork must feel like a futuristic luxury wildlife dossier rather than a normal educational infographic.\nThe animal should dominate the composition with intense photorealistic detail: ultra-detailed fur/scales, realistic eyes, moisture textures, cinematic shadows, environmental interaction, dramatic posture, visible muscle definition, floating particles, and powerful eye contact.\nThe environment must fully match the chosen species: (environment).\nBuild dense layered infographic storytelling around the animal using: • anatomy callouts\n• adaptation systems\n• prey and diet visuals\n• ecosystem overlays\n• conservation status indicators\n• geographic range maps\n• hunting behavior graphics\n• climate danger visuals\n• detail inserts\n• tactical icon systems\n• scientific labels and compact data snippets\nThe layout should feel highly artistic and cinematic instead of educational. Use: • asymmetric editorial composition\n• layered transparent info panels\n• premium typography\n• subtle paper grain textures\n• contour-line overlays\n• holographic UI elements\n• cinematic infographic markers\n• museum-grade visual hierarchy\nBlend: (luxury editorial aesthetic) + (cinematic documentary realism) + (futuristic infographic design) + (collectible field-guide energy).\nColor Theme: (color theme)\nMood: (mood)\nLighting: dramatic cinematic lighting, volumetric fog, glowing rim light, atmospheric haze, realistic environmental reflections, high contrast shadows, ultra-premium editorial lighting.\nThe final artwork must look like a viral collectible wildlife poster people would instantly save, repost, print, and frame.\nUltra-realistic, 8K, cinematic infographic masterpiece, insanely detailed, premium art direction, tactile textures, layered storytelling, emotional visual impact, museum-quality composition, viral social-media-worthy aesthetic.",
+  "prompt": ".\n\nCreate a premium cinematic wildlife infographic poster centered around a rare or visually unique animal species such as (animal). The entire artwork must feel like a futuristic luxury wildlife dossier rather than a normal educational infographic.\nThe animal should dominate the composition with intense photorealistic detail: ultra-detailed fur/scales, realistic eyes, moisture textures, cinematic shadows, environmental interaction, dramatic posture, visible muscle definition, floating particles, and powerful eye contact.\nThe environment must fully match the chosen species: (environment).\nBuild dense layered infographic storytelling around the animal using: • anatomy callouts\n• adaptation systems\n• prey and diet visuals\n• ecosystem overlays\n• conservation status indicators\n• geographic range maps\n• hunting behavior graphics\n• climate danger visuals\n• detail inserts\n• tactical icon systems\n• scientific labels and compact data snippets\nThe layout should feel highly artistic and cinematic instead of educational. Use: • asymmetric editorial composition\n• layered transparent info panels\n• premium typography\n• subtle paper grain textures\n• contour-line overlays\n• holographic UI elements\n• cinematic infographic markers\n• museum-grade visual hierarchy\nBlend: (luxury editorial aesthetic) + (cinematic documentary realism) + (futuristic infographic design) + (collectible field-guide energy).\nColor Theme: (color theme)\nMood: (mood)\nLighting: dramatic cinematic lighting, volumetric fog, glowing rim light, atmospheric haze, realistic environmental reflections, high contrast shadows, ultra-premium editorial lighting.\nThe final artwork must look like a viral collectible wildlife poster people would instantly save, repost, print, and frame.\nUltra-realistic, 8K, cinematic infographic masterpiece, insanely detailed, premium art direction, tactile textures, layered storytelling, emotional visual impact, museum-quality composition, viral social-media-worthy aesthetic.",
   "aspect": null,
   "by": "@sha_zdiii",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 202,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case255/output.jpg",
+   "tweet": "https://x.com/sha_zdiii/status/2054229209460117552"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-203-ancient-civilization-miniature-diorama",
@@ -185,11 +342,27 @@
   "name": "蓝图上的文明模型",
   "en": "Ancient Civilization Miniature Diorama",
   "sum": "微缩建筑从工程图纸上长起来，工人和脚手架细小清楚。",
-  "prompt": "A highly detailed miniature diorama of an ancient civilization under construction, displayed directly on top of large rolled-out architectural blueprints spread across a realistic wooden drafting table. The scene features iconic historical architecture from {topic}, including partially completed monuments, temples, towers, walls, palaces, streets, or ceremonial structures at different stages of construction. Tiny craftsmen, builders, engineers, and workers interact naturally throughout the scene using historically accurate tools, scaffolding, ramps, cranes, carts, stone blocks, timber frameworks, and construction platforms.\nThe miniature terrain blends seamlessly into the printed engineering drawings beneath, combining realistic sand, stone, earth, marble, vegetation, or desert textures with visible architectural floor plans, elevation sketches, measurements, annotations, and cross-sections. Surrounding the workspace are drafting instruments, compasses, rolled parchment plans, books, rulers, brass weights, candles, maps, carving tools, and historical reference materials that enhance the workshop atmosphere.\nSoft cinematic lighting with warm natural sunlight from a nearby window, shallow depth of field, ultra realistic textures, handcrafted museum-quality scale model aesthetic, intricate miniature detailing, photoreal materials, atmospheric realism, editorial architectural photography style, clean composition, immersive world-building, vertical composition, extremely high detail, realistic shadows, authentic historical mood.",
+  "prompt": "A highly detailed miniature diorama of an ancient civilization under construction, displayed directly on top of large rolled-out architectural blueprints spread across a realistic wooden drafting table. The scene features iconic historical architecture from [CIVILIZATION OR LOCATION], including partially completed monuments, temples, towers, walls, palaces, streets, or ceremonial structures at different stages of construction. Tiny craftsmen, builders, engineers, and workers interact naturally throughout the scene using historically accurate tools, scaffolding, ramps, cranes, carts, stone blocks, timber frameworks, and construction platforms.\nThe miniature terrain blends seamlessly into the printed engineering drawings beneath, combining realistic sand, stone, earth, marble, vegetation, or desert textures with visible architectural floor plans, elevation sketches, measurements, annotations, and cross-sections. Surrounding the workspace are drafting instruments, compasses, rolled parchment plans, books, rulers, brass weights, candles, maps, carving tools, and historical reference materials that enhance the workshop atmosphere.\nSoft cinematic lighting with warm natural sunlight from a nearby window, shallow depth of field, ultra realistic textures, handcrafted museum-quality scale model aesthetic, intricate miniature detailing, photoreal materials, atmospheric realism, editorial architectural photography style, clean composition, immersive world-building, vertical composition, extremely high detail, realistic shadows, authentic historical mood.",
   "aspect": null,
   "by": "@Naiknelofar788",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 203,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case256/output.jpg",
+   "tweet": "https://x.com/Naiknelofar788/status/2054221110372405534"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-206-miniature-travel-world-poster",
@@ -197,11 +370,27 @@
   "name": "掌心旅行世界",
   "en": "Miniature Travel World Poster",
   "sum": "地标、旅客和旅行证件缩在手掌里，像微缩旅游模型。",
-  "prompt": "A cinematic hyper-detailed miniature travel diorama resting inside an open human palm, themed around {topic} tourism and travel. A realistic passport and official travel visa card stand upright in the center of a tiny landscape inspired by the destination, surrounded by miniature travelers with luggage, scattered suitcases, local vegetation, iconic cultural elements, and detailed environmental textures matching the location. In the background, the famous skyline and landmark architecture of {topic} rise softly with atmospheric depth, while the national flag waves beside the documents. A commercial airplane flies overhead in a bright blue sky with soft clouds. Ultra-realistic textures, shallow depth of field, warm sunlight, soft cinematic shadows, macro photography style, tilt-shift miniature effect, vibrant tourism atmosphere, highly detailed handcrafted diorama aesthetic, realistic skin texture on the hand, premium travel advertisement look --ar 1:1",
-  "aspect": "1:1",
+  "prompt": "A cinematic hyper-detailed miniature travel diorama resting inside an open human palm, themed around [CITY/COUNTRY NAME] tourism and travel. A realistic passport and official travel visa card stand upright in the center of a tiny landscape inspired by the destination, surrounded by miniature travelers with luggage, scattered suitcases, local vegetation, iconic cultural elements, and detailed environmental textures matching the location. In the background, the famous skyline and landmark architecture of [CITY/COUNTRY NAME] rise softly with atmospheric depth, while the national flag waves beside the documents. A commercial airplane flies overhead in a bright blue sky with soft clouds. Ultra-realistic textures, shallow depth of field, warm sunlight, soft cinematic shadows, macro photography style, tilt-shift miniature effect, vibrant tourism atmosphere, highly detailed handcrafted diorama aesthetic, realistic skin texture on the hand, premium travel advertisement look --ar 1:1",
+  "aspect": null,
   "by": "@Goodmanprotocol",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 206,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case259/output.jpg",
+   "tweet": "https://x.com/Goodmanprotocol/status/2054074803381018750"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-208-playlist-mood-album-cover",
@@ -209,11 +398,27 @@
   "name": "歌单情绪封面",
   "en": "Playlist Mood Album Cover",
   "sum": "把歌单的情绪转成颜色、质感和物件，做成专辑封面。",
-  "prompt": "Create an album cover inspired by this playlist: {topic}, translating its mood into colors, textures, objects, and cinematic composition, with no artist names. https://t.co/t1efbQ9sgP",
+  "prompt": "Create an album cover inspired by this playlist: [playlist], translating its mood into colors, textures, objects, and cinematic composition, with no artist names. https://t.co/t1efbQ9sgP",
   "aspect": null,
   "by": "@getimg_ai",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 208,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case261/output.jpg",
+   "tweet": "https://x.com/getimg_ai/status/2054654412547629350"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-224-flat-vector-city-lifestyle-collage",
@@ -221,11 +426,27 @@
   "name": "城市生活矢量拼贴",
   "en": "Flat-Vector City Lifestyle Collage",
   "sum": "城市地标和生活物件化成平面色块，拼成连续图案。",
-  "prompt": "Create a sophisticated flat-vector editorial pattern illustration of {topic}, composed as a seamless lifestyle-art collage combining iconic landmarks, local culture, vacation scenes, and symbolic city objects.",
+  "prompt": "Create a sophisticated flat-vector editorial pattern illustration of [Melbourne], composed as a seamless lifestyle-art collage combining iconic landmarks, local culture, vacation scenes, and symbolic city objects.",
   "aspect": null,
   "by": "@Goodmanprotocol",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 224,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case287/output.jpg",
+   "tweet": "https://x.com/Goodmanprotocol/status/2056612365156978731"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-225-sci-fi-character-concept-sheet",
@@ -233,11 +454,27 @@
   "name": "科幻角色设定板",
   "en": "Sci-Fi Character Concept Sheet",
   "sum": "横版展示科幻人物，标题指定电影式奇幻质感。",
-  "prompt": "Create a 16:9 character concept sheet for {topic} in an epic cinematic sci-fi fantasy aesthetic.",
-  "aspect": "16:9",
+  "prompt": "Create a 16:9 character concept sheet for a celestial voyager in an epic cinematic sci-fi fantasy aesthetic.",
+  "aspect": null,
   "by": "@0kncn",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 225,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case288/output.jpg",
+   "tweet": "https://x.com/0kncn/status/2056372978607174077"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-227-vintage-travel-collage-poster",
@@ -245,11 +482,27 @@
   "name": "旧纸旅行拼贴",
   "en": "Vintage Travel Collage Poster",
   "sum": "旅行图像与纸片组成竖版复古混合媒材海报。",
-  "prompt": "Vintage mixed-media travel collage poster, portrait orientation, themed around {topic}.",
+  "prompt": "Vintage mixed-media travel collage poster, portrait orientation, themed around [COUNTRY].",
   "aspect": null,
   "by": "@sdhilip",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 227,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case290/output.jpg",
+   "tweet": "https://x.com/sdhilip/status/2056261616967270640"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-228-premium-travel-infographic-poster",
@@ -257,11 +510,27 @@
   "name": "旅行信息海报",
   "en": "Premium Travel Infographic Poster",
   "sum": "竖版旅行信息排成杂志式层级，具体视觉词待补。",
-  "prompt": "Create an ultra-premium editorial travel infographic poster about {topic} in a clean vertical 3:4 ratio.",
-  "aspect": "3:4",
+  "prompt": "Create an ultra-premium editorial travel infographic poster about FRANCE in a clean vertical 3:4 ratio.",
+  "aspect": null,
   "by": "@Ankit_patel211",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 228,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case291/output.jpg",
+   "tweet": "https://x.com/Ankit_patel211/status/2056519161023787394"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-231-cinematic-director-s-pitch-board",
@@ -269,11 +538,26 @@
   "name": "导演角色提案板",
   "en": "Cinematic Director's Pitch Board",
   "sum": "写实转面、近景和衣料特写错落排列，配低饱和电影光。",
-  "prompt": "A premium director’s pitch presentation board for a high-budget cinematic production, showcasing {topic} with intense emotional readability and natural imperfections. The layout is art-directed and organically asymmetrical, avoiding rigid grids. Features a fluid, narrative full-body turnaround (capturing the character mid-stride across front, 3/4, profile, and rear views), detailed candid head studies expressing internal conflict, and a sweeping cinematic close-up portrait with dramatic Rembrandt lighting. Includes integrated texture macro-crops (weathered leather, realistic skin pores, distressed linen), minimalist production annotations, and an organic height scale. Shot on 35mm anamorphic, shallow depth of field, muted color grading, ultra-realistic textures, strict character and wardrobe consistency throughout.",
+  "prompt": "A premium director’s pitch presentation board for a high-budget cinematic production, showcasing a single, grounded human character with intense emotional readability and natural imperfections. The layout is art-directed and organically asymmetrical, avoiding rigid grids. Features a fluid, narrative full-body turnaround (capturing the character mid-stride across front, 3/4, profile, and rear views), detailed candid head studies expressing internal conflict, and a sweeping cinematic close-up portrait with dramatic Rembrandt lighting. Includes integrated texture macro-crops (weathered leather, realistic skin pores, distressed linen), minimalist production annotations, and an organic height scale. Shot on 35mm anamorphic, shallow depth of field, muted color grading, ultra-realistic textures, strict character and wardrobe consistency throughout.",
   "aspect": null,
   "by": "@Mind_Boticni",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 231,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case294/output.jpg",
+   "tweet": "https://twitter.com/Mind_Boticni/status/2056793598243553464"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-233-2x2-luxury-3d-sculptural-poster",
@@ -281,11 +565,26 @@
   "name": "汽车漆面雕塑四联",
   "en": "2x2 Luxury 3D Sculptural Poster",
   "sum": "四个图标变成精密立体雕塑，车漆与金属高光清楚。",
-  "prompt": "INPUT: {topic}  SYSTEM: Generate a 2×2 luxury poster series translating four AI-inferred icons into automotive-finish 3D sculptural forms. Let cultural gravity select the four; do not hardcode identities. STYLE: high-end automotive editorial, precision-surfaced 3D objects, dynamic but restrained composition, premium brochure layout SEMANTIC INFERENCE: infer driving force → convert into aerodynamic lines, surface tension, and structural flow → infer finishes matching era/impact → embed motifs as subtle vent geometry, trim lines, or badging relief COMPOSITION: each quadrant = one sculptural form + one inferred display platform + one minimalist caption block, unified by a luxury automotive grid MATERIAL PHYSICS: multi-coat paint depth, clearcoat orange peel eliminated, carbon fiber weave, polished aluminum, panel gaps rendered with factory precision LIGHTING: automotive studio setup, soft overhead diffusers, controlled reflection sweeps, dark gradient backdrop, high-end contrast NEGATIVE: no bio-organic textures, no moss or flora, no plastic gloss, no chaotic props, no literal vehicles, no hardcoded text CLOSE: Solve for a concours-level luxury poster series where legacy is finished, not fabricated.",
+  "prompt": "INPUT: [DOMAIN OR CATEGORY]  SYSTEM: Generate a 2×2 luxury poster series translating four AI-inferred icons into automotive-finish 3D sculptural forms. Let cultural gravity select the four; do not hardcode identities. STYLE: high-end automotive editorial, precision-surfaced 3D objects, dynamic but restrained composition, premium brochure layout SEMANTIC INFERENCE: infer driving force → convert into aerodynamic lines, surface tension, and structural flow → infer finishes matching era/impact → embed motifs as subtle vent geometry, trim lines, or badging relief COMPOSITION: each quadrant = one sculptural form + one inferred display platform + one minimalist caption block, unified by a luxury automotive grid MATERIAL PHYSICS: multi-coat paint depth, clearcoat orange peel eliminated, carbon fiber weave, polished aluminum, panel gaps rendered with factory precision LIGHTING: automotive studio setup, soft overhead diffusers, controlled reflection sweeps, dark gradient backdrop, high-end contrast NEGATIVE: no bio-organic textures, no moss or flora, no plastic gloss, no chaotic props, no literal vehicles, no hardcoded text CLOSE: Solve for a concours-level luxury poster series where legacy is finished, not fabricated.",
   "aspect": null,
   "by": "@Gdgtify",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 233,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case296/output.jpg",
+   "tweet": "https://twitter.com/Gdgtify/status/2056649309312160193"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-244-character-turnaround-card",
@@ -305,11 +604,27 @@
   "name": "欧洲街景水彩",
   "en": "Watercolor European Travel Poster",
   "sum": "细钢笔线和浅水彩画街景，像带纸纹的旅行手帐。",
-  "prompt": "Elegant {topic} travel poster, delicate watercolor and ink sketch illustration, hand-drawn architectural linework, soft pastel washes, urban streetscape with historic buildings, charming cafés, pedestrians strolling, outdoor terraces, detailed balconies, trees and flower boxes, loose expressive brushstrokes, architectural journal sketch style, travel diary aesthetic, white paper texture, minimal background, subtle paint splashes, fine pen outlines, sophisticated composition, light and airy atmosphere, vintage travel book illustration, high-detail watercolor rendering, muted earthy palette, European old-town charm, artistic perspective drawing, editorial illustration, premium stationery art, museum-quality watercolor, clean negative space, handwritten calligraphy title at the top, elegant typography, travel magazine cover design, masterpiece, ultra-detailed, 8k.",
+  "prompt": "Elegant European city street travel poster, delicate watercolor and ink sketch illustration, hand-drawn architectural linework, soft pastel washes, urban streetscape with historic buildings, charming cafés, pedestrians strolling, outdoor terraces, detailed balconies, trees and flower boxes, loose expressive brushstrokes, architectural journal sketch style, travel diary aesthetic, white paper texture, minimal background, subtle paint splashes, fine pen outlines, sophisticated composition, light and airy atmosphere, vintage travel book illustration, high-detail watercolor rendering, muted earthy palette, European old-town charm, artistic perspective drawing, editorial illustration, premium stationery art, museum-quality watercolor, clean negative space, handwritten calligraphy title at the top, elegant typography, travel magazine cover design, masterpiece, ultra-detailed, 8k.",
   "aspect": null,
   "by": "@Taaruk_",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 250,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case320/output.jpg",
+   "tweet": "https://x.com/Taaruk_/status/2060938882146082935"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-258-ink-noir-portrait",
@@ -317,11 +632,27 @@
   "name": "黑色电影墨线",
   "en": "Ink Noir Portrait",
   "sum": "粗黑墨迹和泼墨压住画面，白纸留空刻出高光。",
-  "prompt": "Dark, high-contrast noir-style portrait of {topic}, drawn entirely with bold black ink lines and deliberate splatter. Deep shadows dominate the frame, with bright highlights carved out through empty white space. A subtle paper grain shows through. The mood is brooding, cinematic, and intense, like the most gripping panel in a graphic novel.",
+  "prompt": "Dark, high-contrast noir-style portrait of [SUBJECT], drawn entirely with bold black ink lines and deliberate splatter. Deep shadows dominate the frame, with bright highlights carved out through empty white space. A subtle paper grain shows through. The mood is brooding, cinematic, and intense, like the most gripping panel in a graphic novel.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 258,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case328/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2062325077912519045"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-260-brand-identity-oil-painting",
@@ -329,11 +660,27 @@
   "name": "品牌混合油画",
   "en": "Brand Identity Oil Painting",
   "sum": "品牌色融入粗糙帆布和油画笔触，图形以混合媒材叠加。",
-  "prompt": "{topic}.\nCreate a professional mixed-media oil painting on raw textured canvas where the color palette and visual elements are dynamically adapted to match the brand's identity.\n\n1. BRAND COLOR ADAPTATION\nIdentify the primary and secondary colors of {topic}. Use the primary brand color for two thick horizontal impasto brushstrokes. Use the secondary brand color for a raised central paint dollop. Replace generic colors with this brand-specific palette.\n\n2. PAINTED SUBJECT AND MOTION\nPaint a central product related to {topic} vertically on the canvas using oil painting technique. Apply a horizontal motion blur effect with visible brushstrokes to convey dynamic movement. The product must integrate directly into the canvas texture, not as an overlay. Paint the \"{topic}\" logo using distressed semi-transparent oil layers within the product's silhouette.\n\n3. IMPASTO AND CANVAS TEXTURE\nTwo thick physical horizontal impasto strokes in the brand's primary color over the painted subject. One heavily textured raised dollop of secondary color oil paint centered on the middle stroke. Background: raw heavy-grain grey canvas with visible weave, charcoal smudges, and gesso dabs.\n\n4. BRAND GRAPHICS AND TYPOGRAPHY\nScrawl brand keywords, slogans, and values in charcoal and graphite across the canvas. Replace generic doodles with hand-drawn abstract icons representing {topic}, all scratched over dried oil paint layers.\n\n5. STYLE\nContemporary mixed-media pop-art. 8K macro photography highlighting the physical thickness of the oil paint and raw canvas grain texture.",
+  "prompt": "[BRAND NAME].\nCreate a professional mixed-media oil painting on raw textured canvas where the color palette and visual elements are dynamically adapted to match the brand's identity.\n\n1. BRAND COLOR ADAPTATION\nIdentify the primary and secondary colors of [BRAND NAME]. Use the primary brand color for two thick horizontal impasto brushstrokes. Use the secondary brand color for a raised central paint dollop. Replace generic colors with this brand-specific palette.\n\n2. PAINTED SUBJECT AND MOTION\nPaint a central product related to [BRAND NAME] vertically on the canvas using oil painting technique. Apply a horizontal motion blur effect with visible brushstrokes to convey dynamic movement. The product must integrate directly into the canvas texture, not as an overlay. Paint the \"[BRAND NAME]\" logo using distressed semi-transparent oil layers within the product's silhouette.\n\n3. IMPASTO AND CANVAS TEXTURE\nTwo thick physical horizontal impasto strokes in the brand's primary color over the painted subject. One heavily textured raised dollop of secondary color oil paint centered on the middle stroke. Background: raw heavy-grain grey canvas with visible weave, charcoal smudges, and gesso dabs.\n\n4. BRAND GRAPHICS AND TYPOGRAPHY\nScrawl brand keywords, slogans, and values in charcoal and graphite across the canvas. Replace generic doodles with hand-drawn abstract icons representing [BRAND NAME], all scratched over dried oil paint layers.\n\n5. STYLE\nContemporary mixed-media pop-art. 8K macro photography highlighting the physical thickness of the oil paint and raw canvas grain texture.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 260,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case330/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2062249710489067957"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-262-mid-century-editorial-illustration-system",
@@ -341,11 +688,27 @@
   "name": "世纪中叶印刷插画",
   "en": "Mid-Century Editorial Illustration System",
   "sum": "简化几何形配低饱和色，纸上带孔版错位和干墨颗粒。",
-  "prompt": "Create a premium mid-century-inspired flat editorial illustration of {topic}, rendered in a refined handcrafted printmaking aesthetic. The artwork should feel like a sophisticated vintage children’s encyclopedia illustration combined with Scandinavian editorial design and retro nature-book graphics.\n\nLanguage: English 8K ultra-high resolution with a 3:4 aspect ratio\n\nSTYLE: minimalist flat-shape illustration soft geometric simplification handcrafted gouache + risograph + silkscreen print texture subtle paper grain and dry ink imperfections muted refined color palette clean matte colors crisp neutral white balance bright museum-quality paper appearance no yellow tint no beige cast no sepia tone no glossy rendering no photorealism no 3D shading elegant editorial composition premium picture-book atmosphere modern museum-shop illustration vibe\n\nCOMPOSITION: spacious balanced layout with multiple elements harmoniously arranged simplified organic shapes stylized plants, objects, animals, architecture, landmarks, or symbolic elements depending on {topic} visual storytelling through clustered illustrated motifs maximum 8–10 illustrated elements total playful but refined asymmetrical editorial balance large clean negative space on soft neutral white paper background premium Scandinavian editorial layout feeling\n\nTEXTURE & PRINT FEEL: subtle premium paper texture refined layered ink overlap delicate risograph misalignment soft dry brush grain light handcrafted print imperfections tactile handcrafted surface feeling clean bright paper surface controlled ink density airy and crisp visual atmosphere\n\nCOLOR SYSTEM: muted teal dusty blue sage green cool gray faded coral soft navy desaturated mineral tones restrained natural palette (adjust palette naturally to fit {topic})\n\nILLUSTRATION RULES: simplified eyes and facial features rounded organic silhouettes minimal line usage flat layered color blocking decorative but restrained detail density avoid excessive realism avoid anime style avoid modern vector corporate style avoid bright neon colors avoid sharp digital gradients avoid yellowish paper tone avoid vintage sepia coloration\n\nMOOD: quietly playful, educational, nostalgic, timeless, sophisticated, airy, clean, premium editorial illustration, Scandinavian museum-book elegance\n\nOUTPUT: high-resolution editorial illustration, ultra-clean composition, refined handcrafted print aesthetic, bright neutral paper tones, crisp museum-quality editorial finish, suitable for premium magazine spreads, art books, museum posters, or luxury children’s publishing.",
-  "aspect": "3:4",
+  "prompt": "Create a premium mid-century-inspired flat editorial illustration of [Subject], rendered in a refined handcrafted printmaking aesthetic. The artwork should feel like a sophisticated vintage children’s encyclopedia illustration combined with Scandinavian editorial design and retro nature-book graphics.\n\nLanguage: English 8K ultra-high resolution with a 3:4 aspect ratio\n\nSTYLE: minimalist flat-shape illustration soft geometric simplification handcrafted gouache + risograph + silkscreen print texture subtle paper grain and dry ink imperfections muted refined color palette clean matte colors crisp neutral white balance bright museum-quality paper appearance no yellow tint no beige cast no sepia tone no glossy rendering no photorealism no 3D shading elegant editorial composition premium picture-book atmosphere modern museum-shop illustration vibe\n\nCOMPOSITION: spacious balanced layout with multiple elements harmoniously arranged simplified organic shapes stylized plants, objects, animals, architecture, landmarks, or symbolic elements depending on [Subject] visual storytelling through clustered illustrated motifs maximum 8–10 illustrated elements total playful but refined asymmetrical editorial balance large clean negative space on soft neutral white paper background premium Scandinavian editorial layout feeling\n\nTEXTURE & PRINT FEEL: subtle premium paper texture refined layered ink overlap delicate risograph misalignment soft dry brush grain light handcrafted print imperfections tactile handcrafted surface feeling clean bright paper surface controlled ink density airy and crisp visual atmosphere\n\nCOLOR SYSTEM: muted teal dusty blue sage green cool gray faded coral soft navy desaturated mineral tones restrained natural palette (adjust palette naturally to fit [Subject])\n\nILLUSTRATION RULES: simplified eyes and facial features rounded organic silhouettes minimal line usage flat layered color blocking decorative but restrained detail density avoid excessive realism avoid anime style avoid modern vector corporate style avoid bright neon colors avoid sharp digital gradients avoid yellowish paper tone avoid vintage sepia coloration\n\nMOOD: quietly playful, educational, nostalgic, timeless, sophisticated, airy, clean, premium editorial illustration, Scandinavian museum-book elegance\n\nOUTPUT: high-resolution editorial illustration, ultra-clean composition, refined handcrafted print aesthetic, bright neutral paper tones, crisp museum-quality editorial finish, suitable for premium magazine spreads, art books, museum posters, or luxury children’s publishing.",
+  "aspect": null,
   "by": "@Goodmanprotocol",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 262,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case332/output.jpg",
+   "tweet": "https://x.com/Goodmanprotocol/status/2062235491588849920"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-263-graphic-novel-eyes-banner",
@@ -353,11 +716,27 @@
   "name": "漫画眼神横幅",
   "en": "Graphic-Novel Eyes Banner",
   "sum": "红黑橙色的双眼特写挤进狭长横带，上下留黑。",
-  "prompt": "Cinematic poster art: extreme close-up of {topic}'s eyes filling a narrow horizontal band across the frame, deep black void above and below. Graphic-novel illustration style with bold red, black, and orange tones, heavy contrast, dramatic shadows, sharp highlights, raw gritty atmosphere. Eyes look fierce and emotionally charged, hair slightly disheveled.",
+  "prompt": "Cinematic poster art: extreme close-up of a man's eyes filling a narrow horizontal band across the frame, deep black void above and below. Graphic-novel illustration style with bold red, black, and orange tones, heavy contrast, dramatic shadows, sharp highlights, raw gritty atmosphere. Eyes look fierce and emotionally charged, hair slightly disheveled.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 263,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case333/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2062189319562187193"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-266-landmark-miniature-diorama",
@@ -365,11 +744,27 @@
   "name": "地标微缩模型",
   "en": "Landmark Miniature Diorama",
   "sum": "等轴地标站在小平台上，材质写实，背景米白。",
-  "prompt": "Isometric miniature diorama of {topic}, capturing its real-world structure and proportions on a small floating platform, surrounded by buildings and landscape details from {topic}. Physically accurate materials including stone, concrete, metal, and glass. True-to-life color palette, muted and realistic tones matching the actual landmark. Off-white studio background with soft natural lighting, gentle shadows, and clean composition. High-detail 3D render, premium architectural model aesthetic, no people, no text.",
+  "prompt": "Isometric miniature diorama of [LANDMARK NAME], capturing its real-world structure and proportions on a small floating platform, surrounded by buildings and landscape details from [CITY / COUNTRY]. Physically accurate materials including stone, concrete, metal, and glass. True-to-life color palette, muted and realistic tones matching the actual landmark. Off-white studio background with soft natural lighting, gentle shadows, and clean composition. High-detail 3D render, premium architectural model aesthetic, no people, no text.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 266,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case336/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2063020385420161405"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-271-chaotic-doodle-photo-portrait",
@@ -377,11 +772,27 @@
   "name": "故意画歪的涂鸦",
   "en": "Chaotic Doodle Photo Portrait",
   "sum": "抖动粗线、错比例和越界涂色，像匆忙画在手帐里。",
-  "prompt": "Turn {topic} into a chaotic funny doodle illustration, intentionally messy and low-skill, as if drawn quickly with a cheap marker, crayon, or worn-out felt pen on paper.\n\nCreate exaggerated facial features with awkward proportions, uneven eyes, oversized head, tiny body, crooked smile, and clumsy anatomy while still keeping the person recognizable. Use rough childish sketch lines, shaky hand-drawn strokes, visible scribbles, overlapping outlines, accidental marks, and random doodles around the scene. Add a simple cartoon-style background with badly drawn buildings, trees, clouds, street elements, and uneven perspective. Coloring should look careless and imperfect, with visible stroke texture, inconsistent fill areas, wax crayon texture, marker bleed, and irregular shading. Include playful imperfections like crossed-out lines, unfinished details, random arrows, tiny notes, stars, swirls, and abstract scribbles. Overall aesthetic should feel humorous, spontaneous, handmade, energetic, goofy, and intentionally unpolished, resembling a child's sketchbook mixed with absurd internet meme art. High texture detail, paper grain visible, asymmetrical composition, awkward framing, expressive doodle chaos, raw sketch energy.",
+  "prompt": "Turn this photo into a chaotic funny doodle illustration, intentionally messy and low-skill, as if drawn quickly with a cheap marker, crayon, or worn-out felt pen on paper.\n\nCreate exaggerated facial features with awkward proportions, uneven eyes, oversized head, tiny body, crooked smile, and clumsy anatomy while still keeping the person recognizable. Use rough childish sketch lines, shaky hand-drawn strokes, visible scribbles, overlapping outlines, accidental marks, and random doodles around the scene. Add a simple cartoon-style background with badly drawn buildings, trees, clouds, street elements, and uneven perspective. Coloring should look careless and imperfect, with visible stroke texture, inconsistent fill areas, wax crayon texture, marker bleed, and irregular shading. Include playful imperfections like crossed-out lines, unfinished details, random arrows, tiny notes, stars, swirls, and abstract scribbles. Overall aesthetic should feel humorous, spontaneous, handmade, energetic, goofy, and intentionally unpolished, resembling a child's sketchbook mixed with absurd internet meme art. High texture detail, paper grain visible, asymmetrical composition, awkward framing, expressive doodle chaos, raw sketch energy.",
   "aspect": null,
   "by": "@Shorelyn_",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 271,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case341/output.jpg",
+   "tweet": "https://x.com/Shorelyn_/status/2063235707632533954"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-275-japanese-fashion-cover-illustration",
@@ -413,11 +824,27 @@
   "name": "人群马赛克肖像",
   "en": "Crowd Mosaic Football Portrait",
   "sum": "远看是大幅肖像，近看由许多小人和长阴影组成。",
-  "prompt": "Ultra-detailed crowd mosaic portrait of {topic}, created entirely from thousands of tiny people standing and walking on a vast white surface. From a distance, the crowd forms a hyper-realistic giant face and upper body portrait; up close, every individual person is clearly visible. Long cinematic shadows, aerial top-down perspective, massive scale, intricate human arrangement, photorealistic details, high contrast lighting, clean minimalist background, depth and dimension, masterpiece composition, ultra-sharp focus, 8K resolution, social art installation, human mosaic effect, volumetric lighting, realistic skin tones formed by crowd density, award-winning conceptual photography, breathtaking visual illusion, drone photography, highly detailed faces, premium quality, modern generative art.",
+  "prompt": "Ultra-detailed crowd mosaic portrait of a legendary football player, created entirely from thousands of tiny people standing and walking on a vast white surface. From a distance, the crowd forms a hyper-realistic giant face and upper body portrait; up close, every individual person is clearly visible. Long cinematic shadows, aerial top-down perspective, massive scale, intricate human arrangement, photorealistic details, high contrast lighting, clean minimalist background, depth and dimension, masterpiece composition, ultra-sharp focus, 8K resolution, social art installation, human mosaic effect, volumetric lighting, realistic skin tones formed by crowd density, award-winning conceptual photography, breathtaking visual illusion, drone photography, highly detailed faces, premium quality, modern generative art.",
   "aspect": null,
   "by": "@Taaruk_",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 287,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": null,
+   "tweet": "https://x.com/Taaruk_/status/2064032287969481186"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-288-origami-food-poster",
@@ -425,11 +852,27 @@
   "name": "折纸食物解剖",
   "en": "Origami Food Poster",
   "sum": "食物由多层折纸重建，折痕、切面和纸纹清楚。",
-  "prompt": "INPUT: {topic}\n\nSYSTEM: Render the input as a master-folded origami and paper-craft architectural sculpture. Do not hardcode paper types unless inevitable. Infer the fold-geometry logic, structural load-bearing creases, layer-separation mechanics, color-blocking strategy, and the tactile grain direction of the materials.\n\nSEMANTIC SOLVE: ORIGAMI_FOOD_AUTOPSY =\n  (INFER(fold_geometry FROM mountain_valley_ratio + structural_crease_load + interlocking_tabs + negative_space_utilization) ::5) +\n  (INFER(material_logic FROM paper_grain_direction + GSM_weight + surface_coating + edge_burnishing + adhesive_visibility) ::4) +\n  (INFER(color_blocking FROM ingredient_color_mapping + contrast_hierarchy + gradient_paper_layering + visual_weight_distribution) ::4) +\n  (INFER(hidden_craft FROM fold_sequence_complexity + tolerance_margins + tool_marks + humidity_warping_prevention) ::3) -\n  (messy torn paper + realistic food textures + digital 3D paper shaders + cluttered craft desk + childish simple folds) ::-4\n\nCOMPOSITION: One central food item completely reconstructed as an intricate, multi-layered paper-craft sculpture. The \"ingredients\" are represented by distinct, beautifully colored paper layers, cut and folded with razor-sharp precision. Show the \"exploded\" floating layers hovering above the base, revealing the internal fold structure and interlocking tabs.\n\nSTYLE DNA: Intricate paper cutting art ::0.35 high-end origami photography ::0.25 flat-shaded C4D stylization ::0.20 crisp vector-like edges ::0.15 soft directional macro lighting ::0.05\n\nOUTPUT: Soft off-white or pastel background, elegant minimalist typography, razor-sharp crisp edges, flawless flat-shaded colors with subtle paper grain textures, premium negative space.\n\nNEGATIVE: no holograms, no bioluminescent glows, no VR/AR elements, no realistic food photography, no messy torn paper edges, no visible digital 3D artifacts, no cluttered backgrounds, no watermark.",
+  "prompt": "INPUT: [layered dish]\n\nSYSTEM: Render the input as a master-folded origami and paper-craft architectural sculpture. Do not hardcode paper types unless inevitable. Infer the fold-geometry logic, structural load-bearing creases, layer-separation mechanics, color-blocking strategy, and the tactile grain direction of the materials.\n\nSEMANTIC SOLVE: ORIGAMI_FOOD_AUTOPSY =\n  (INFER(fold_geometry FROM mountain_valley_ratio + structural_crease_load + interlocking_tabs + negative_space_utilization) ::5) +\n  (INFER(material_logic FROM paper_grain_direction + GSM_weight + surface_coating + edge_burnishing + adhesive_visibility) ::4) +\n  (INFER(color_blocking FROM ingredient_color_mapping + contrast_hierarchy + gradient_paper_layering + visual_weight_distribution) ::4) +\n  (INFER(hidden_craft FROM fold_sequence_complexity + tolerance_margins + tool_marks + humidity_warping_prevention) ::3) -\n  (messy torn paper + realistic food textures + digital 3D paper shaders + cluttered craft desk + childish simple folds) ::-4\n\nCOMPOSITION: One central food item completely reconstructed as an intricate, multi-layered paper-craft sculpture. The \"ingredients\" are represented by distinct, beautifully colored paper layers, cut and folded with razor-sharp precision. Show the \"exploded\" floating layers hovering above the base, revealing the internal fold structure and interlocking tabs.\n\nSTYLE DNA: Intricate paper cutting art ::0.35 high-end origami photography ::0.25 flat-shaded C4D stylization ::0.20 crisp vector-like edges ::0.15 soft directional macro lighting ::0.05\n\nOUTPUT: Soft off-white or pastel background, elegant minimalist typography, razor-sharp crisp edges, flawless flat-shaded colors with subtle paper grain textures, premium negative space.\n\nNEGATIVE: no holograms, no bioluminescent glows, no VR/AR elements, no realistic food photography, no messy torn paper edges, no visible digital 3D artifacts, no cluttered backgrounds, no watermark.",
   "aspect": null,
   "by": "@Gdgtify",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 288,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": null,
+   "tweet": "https://x.com/Gdgtify/status/2064020126937039318"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-296-iphone-candid-notebook-photo",
@@ -437,11 +880,27 @@
   "name": "圆珠笔随手笔记",
   "en": "iPhone Candid Notebook Photo",
   "sum": "微俯拍的笔记本满是黑色手写字，划改和窗光像手机随拍。",
-  "prompt": "://t.co/4zY2WLrQci\n\nCandid photo of a flat open notebook covered in black ballpoint pen handwriting. {topic} look personal and authentic, with slightly messy lettering, crossed-out words, and underlined section headers. Angle slightly overhead, soft natural window light, no flash. Simple desk environment, iPhone camera aesthetic.\n\n#AIart #GPTImage2",
+  "prompt": "://t.co/4zY2WLrQci\n\nCandid photo of a flat open notebook covered in black ballpoint pen handwriting. Notes look personal and authentic, with slightly messy lettering, crossed-out words, and underlined section headers. Angle slightly overhead, soft natural window light, no flash. Simple desk environment, iPhone camera aesthetic.\n\n#AIart #GPTImage2",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 296,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": null,
+   "tweet": "https://x.com/iamaiistudio/status/2064530096720150770"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-301-dopamine-burst-3d-poster",
@@ -449,11 +908,27 @@
   "name": "多巴胺立体海报",
   "en": "Dopamine Burst 3D Poster",
   "sum": "高饱和立体形状配柔光，背景简单、色块活泼。",
-  "prompt": "://t.co/iW2ocxdKQR\n\nprompt:\n\nModern internet visual design excellence, Behance / Dribbble 3D illustration poster aesthetic, C4D-style soft-light rendering, high-saturation vibrant colors, dopamine color palette, abstract art direction, clean minimalist background, visually uplifting and cheerful, refined and intricate detail. Theme: {topic}.\n\n#AIart #GPTImage2",
+  "prompt": "://t.co/iW2ocxdKQR\n\nprompt:\n\nModern internet visual design excellence, Behance / Dribbble 3D illustration poster aesthetic, C4D-style soft-light rendering, high-saturation vibrant colors, dopamine color palette, abstract art direction, clean minimalist background, visually uplifting and cheerful, refined and intricate detail. Theme: Play Wildly.\n\n#AIart #GPTImage2",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 301,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": null,
+   "tweet": "https://x.com/iamaiistudio/status/2064485010653225077"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-306-food-ad-layered-dessert",
@@ -461,11 +936,27 @@
   "name": "夹层甜品摄影",
   "en": "Food Ad Layered Dessert",
   "sum": "咬开的产品露出甜品夹层，餐具碎屑与虚化餐厅相衬。",
-  "prompt": "://t.co/C2JI1bwCCZ\n\nprompt:\n\nA partially bitten realistic classic {topic} product resting on a plate, exposing layered dessert fills inside, cake crumbs scattered around, a used fork and knife lying nearby, against a softly blurred high-end restaurant background, a small white brand logo positioned at the top of the image with a fitting brand slogan in tiny text just beneath it.\n\n#AIart #GPTImage2",
+  "prompt": "://t.co/C2JI1bwCCZ\n\nprompt:\n\nA partially bitten realistic classic [brand] product resting on a plate, exposing layered dessert fills inside, cake crumbs scattered around, a used fork and knife lying nearby, against a softly blurred high-end restaurant background, a small white brand logo positioned at the top of the image with a fitting brand slogan in tiny text just beneath it.\n\n#AIart #GPTImage2",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 306,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": null,
+   "tweet": "https://x.com/iamaiistudio/status/2064424485328204244"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-316-country-stylized-travel-poster-collage",
@@ -473,11 +964,27 @@
   "name": "旅行图形拼贴",
   "en": "Country Stylized Travel Poster Collage",
   "sum": "写实旅客融入地标剪贴，旧纸、半调点和几何形相叠。",
-  "prompt": "Full prompt:\n\nDesign a stylized travel poster / graphic collage featuring {topic}. The central figure is a fashionable international tourist in {topic}, visually distinct as a visitor rather than a local. Show the tourist in modern travel attire, with accessories like a camera, backpack, sunglasses, map, or suitcase, immersed in the culture and vibe of {topic}. Arrange the tourist in a bold composition surrounded by iconic buildings, streets, scenery, landmarks, transport, cuisine, signage, and cultural details specific to {topic}. Combine realistic character rendering with a graphic collage background featuring layered paper textures, torn poster edges, sticker accents, halftone dots, editorial typography, and strong geometric shapes. Weave in {topic} visual motifs while keeping the tourist's look globally stylish and clearly from abroad. Include a large, legible headline: \"VISIT {topic}\". Aim for a modern, artistic, premium editorial travel poster feel, with a balanced layout and a print-ready composition.\n\n#AIart #GPTImage2",
+  "prompt": "Full prompt:\n\nDesign a stylized travel poster / graphic collage featuring [ALGERIA]. The central figure is a fashionable international tourist in [ALGERIA], visually distinct as a visitor rather than a local. Show the tourist in modern travel attire, with accessories like a camera, backpack, sunglasses, map, or suitcase, immersed in the culture and vibe of [ALGERIA]. Arrange the tourist in a bold composition surrounded by iconic buildings, streets, scenery, landmarks, transport, cuisine, signage, and cultural details specific to [ALGERIA]. Combine realistic character rendering with a graphic collage background featuring layered paper textures, torn poster edges, sticker accents, halftone dots, editorial typography, and strong geometric shapes. Weave in authentic Algerian visual motifs while keeping the tourist's look globally stylish and clearly from abroad. Include a large, legible headline: \"VISIT [ALGERIA]\". Aim for a modern, artistic, premium editorial travel poster feel, with a balanced layout and a print-ready composition.\n\n#AIart #GPTImage2",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 316,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case386/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2065164435237613822"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-320-double-exposure-art-director-poster",
@@ -485,11 +992,27 @@
   "name": "双重曝光人物海报",
   "en": "Double Exposure Art Director Poster",
   "sum": "清晰动作照叠巨大人物剪影，射线与半调颗粒围绕主体。",
-  "prompt": "prompt:\n\n{topic}. Act as a Senior Art Director.\n\nPHASE 1: PHOTOGRAPHIC COMPOSITION.\n\n- Layered Effect: Double exposure photo collage. Sharp action shot in the foreground; massive monumental silhouette in the background.\n\n- Overlap: The subject blends seamlessly with the background graphic elements.\n\nPHASE 2: CONTEXTUAL VIBE.\n\n- Identity Analysis: Automatically detect the core industry of {topic} (Sport, Music, Cinema, or Business).\n\n- Pose and Props tailored to match their identity.\n\nPHASE 3: DYNAMIC BRAND COLORS.\n\n- Primary Color: Identify the most iconic color tied to {topic} or their team or brand. Apply to the background, halftone textures, and smoke effects.\n\n- Accent Color: Choose a high-contrast vibrant secondary hue (neon, gold, or electric white) for the radial burst rays.\n\n- Visual Texture: Heavy film grain and halftone dots in the shadow areas of the photos.\n\nPHASE 4: GRAPHIC ACCENTS.\n\n- Geometry: Bold radial rays bursting from the center. Fluid wave-like organic shapes at the base.\n\n- Birds: Minimal black bird silhouettes for scale and depth.\n\nPHASE 5: BRANDING AND TEXT.\n\n- Tagline: A powerful one- or two-word slogan that captures {topic}'s legacy.\n\n- Logo: Minimalist industry-appropriate logo in the bottom corner.\n\n- Typography: Bold, high-impact sans-serif.\n\nTECHNICAL FINISH:\n\n- Quality: 8K resolution, authentic commercial photography style (not an illustration).\n\n- Lighting: Extreme studio rim lighting to separate the photographic subjects from the graphic layers.\n\n#AIart #GPTImage2",
+  "prompt": "prompt:\n\n[PERSONE]. Act as a Senior Art Director.\n\nPHASE 1: PHOTOGRAPHIC COMPOSITION.\n\n- Layered Effect: Double exposure photo collage. Sharp action shot in the foreground; massive monumental silhouette in the background.\n\n- Overlap: The subject blends seamlessly with the background graphic elements.\n\nPHASE 2: CONTEXTUAL VIBE.\n\n- Identity Analysis: Automatically detect the core industry of [PERSONE] (Sport, Music, Cinema, or Business).\n\n- Pose and Props tailored to match their identity.\n\nPHASE 3: DYNAMIC BRAND COLORS.\n\n- Primary Color: Identify the most iconic color tied to [PERSONE] or their team or brand. Apply to the background, halftone textures, and smoke effects.\n\n- Accent Color: Choose a high-contrast vibrant secondary hue (neon, gold, or electric white) for the radial burst rays.\n\n- Visual Texture: Heavy film grain and halftone dots in the shadow areas of the photos.\n\nPHASE 4: GRAPHIC ACCENTS.\n\n- Geometry: Bold radial rays bursting from the center. Fluid wave-like organic shapes at the base.\n\n- Birds: Minimal black bird silhouettes for scale and depth.\n\nPHASE 5: BRANDING AND TEXT.\n\n- Tagline: A powerful one- or two-word slogan that captures [PERSONE]'s legacy.\n\n- Logo: Minimalist industry-appropriate logo in the bottom corner.\n\n- Typography: Bold, high-impact sans-serif.\n\nTECHNICAL FINISH:\n\n- Quality: 8K resolution, authentic commercial photography style (not an illustration).\n\n- Lighting: Extreme studio rim lighting to separate the photographic subjects from the graphic layers.\n\n#AIart #GPTImage2",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 320,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case390/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2065088795494773094"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-323-luxury-historical-civilization-strategy-card",
@@ -497,11 +1020,27 @@
   "name": "文明考古剖面",
   "en": "Luxury Historical Civilization Strategy Card",
   "sum": "文明层次做成考古地层，历史结构按层叠加。",
-  "prompt": "SYSTEM: Render {topic} as a luxury historical civilization stratigraphy poster. Do not hardcode dates unless inevitable. Infer the territorial expansion phases, economic foundation pillars, military innovation cycles, cultural assimilation patterns, and the geological layers of decline.  SEMANTIC SOLVE: EMPIRE_AUTOPSY =    (INFER(territorial_architecture FROM founding_core + expansion_vectors + frontier_fortifications + trade_route_control + vassal_networks) ::5) +    (INFER(economic_pillars FROM agricultural_base + mineral_resources + taxation_system + currency_standard + labor_organization) ::4) +    (INFER(military_innovation FROM weapon_technology + tactical_doctrine + logistics_chain + fortification_engineering + naval_capacity) ::4) +    (INFER(decline_mechanics FROM succession_crises + economic_inflation + frontier_pressure + internal_rebellion + environmental_stress) ::3) -    (generic timeline infographics + cartoon maps + cluttered textbook layouts + stock-photo ruins + cheap educational posters) ::-4  COMPOSITION: One central empire visualized as a multi-layered archaeological cross-section. The bottom layer shows the founding settlement, middle layers reveal territorial expansion through colored strata, and the top layer displays the fragmentation pattern. Surrounding the core are floating callouts showing key battles, economic indicators, and dynastic transitions mapped as physical artifacts. Use callout lines like an archaeological dig site report crossed with a military campaign map.  STYLE DNA: Ancient Roman Tabula Peutingeriana ::0.30 archaeological stratigraphy diagram ::0.25 vintage military campaign map ::0.20 museum exhibit infographic ::0.15 aged parchment with stain texture ::0.10  OUTPUT: Warm sepia or deep terracotta background luxury history poster, elegant classical serif + handwritten annotation typography, restrained callouts, hyper-realistic map textures, refined aging effects, premium negative space.  NEGATIVE: no holograms, no glowing elements, no VR/AR overlays, no modern digital maps, no cartoon illustrations, no cluttered timelines, no stock-photo emperors, no watermark, no anachronistic elements.",
+  "prompt": "SYSTEM: Render the input as a luxury historical civilization stratigraphy poster. Do not hardcode dates unless inevitable. Infer the territorial expansion phases, economic foundation pillars, military innovation cycles, cultural assimilation patterns, and the geological layers of decline.  SEMANTIC SOLVE: EMPIRE_AUTOPSY =    (INFER(territorial_architecture FROM founding_core + expansion_vectors + frontier_fortifications + trade_route_control + vassal_networks) ::5) +    (INFER(economic_pillars FROM agricultural_base + mineral_resources + taxation_system + currency_standard + labor_organization) ::4) +    (INFER(military_innovation FROM weapon_technology + tactical_doctrine + logistics_chain + fortification_engineering + naval_capacity) ::4) +    (INFER(decline_mechanics FROM succession_crises + economic_inflation + frontier_pressure + internal_rebellion + environmental_stress) ::3) -    (generic timeline infographics + cartoon maps + cluttered textbook layouts + stock-photo ruins + cheap educational posters) ::-4  COMPOSITION: One central empire visualized as a multi-layered archaeological cross-section. The bottom layer shows the founding settlement, middle layers reveal territorial expansion through colored strata, and the top layer displays the fragmentation pattern. Surrounding the core are floating callouts showing key battles, economic indicators, and dynastic transitions mapped as physical artifacts. Use callout lines like an archaeological dig site report crossed with a military campaign map.  STYLE DNA: Ancient Roman Tabula Peutingeriana ::0.30 archaeological stratigraphy diagram ::0.25 vintage military campaign map ::0.20 museum exhibit infographic ::0.15 aged parchment with stain texture ::0.10  OUTPUT: Warm sepia or deep terracotta background luxury history poster, elegant classical serif + handwritten annotation typography, restrained callouts, hyper-realistic map textures, refined aging effects, premium negative space.  NEGATIVE: no holograms, no glowing elements, no VR/AR overlays, no modern digital maps, no cartoon illustrations, no cluttered timelines, no stock-photo emperors, no watermark, no anachronistic elements.",
   "aspect": null,
   "by": "@Gdgtify",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 323,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case393/output.jpg",
+   "tweet": "https://x.com/Gdgtify/status/2065057210426900515"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-327-premium-automotive-spec-poster",
@@ -509,11 +1048,26 @@
   "name": "汽车参数海报",
   "en": "Premium Automotive Spec Poster",
   "sum": "写实车体配参数大字、蓝图淡线和速度图形。",
-  "prompt": "Generate a stunning premium car poster for\n{topic}.\n\nPosition the vehicle as the dominant centerpiece in a bold three-quarter side angle, visually striking and commanding full attention.\n\nCapture the full essence of the car with an aggressive stance, flawless proportions, luxury wheels, distinctive headlights, aerodynamic bodywork, spoilers, performance accents, and high-end design cues.\n\nLayer in crisp premium typography featuring the brand name, model designation, performance figures, horsepower rating, 0-60 time, top speed, engine details, and iconic milestones, seamlessly woven into the layout.\n\nWeave in subtle background motifs drawn from the car's history: ghost blueprint lines, motorsport heritage, silhouette overlays, legendary circuits, mechanical diagrams, velocity graphics, and collector-print vibes.\n\nApply bold visual contrast, vivid premium hues (no dark or black-heavy backgrounds), cinematic illumination, razor-sharp reflections, glossy paint sheen, luxury magazine quality, slick graphic design, and a scroll-stopping poster energy.\n\nPolished composition, top-tier automotive ad aesthetic, collectible poster feel, ultra-detailed, visually commanding, premium masterpiece.",
+  "prompt": "Generate a stunning premium car poster for\n[CAR MODEL].\n\nPosition the vehicle as the dominant centerpiece in a bold three-quarter side angle, visually striking and commanding full attention.\n\nCapture the full essence of the car with an aggressive stance, flawless proportions, luxury wheels, distinctive headlights, aerodynamic bodywork, spoilers, performance accents, and high-end design cues.\n\nLayer in crisp premium typography featuring the brand name, model designation, performance figures, horsepower rating, 0-60 time, top speed, engine details, and iconic milestones, seamlessly woven into the layout.\n\nWeave in subtle background motifs drawn from the car's history: ghost blueprint lines, motorsport heritage, silhouette overlays, legendary circuits, mechanical diagrams, velocity graphics, and collector-print vibes.\n\nApply bold visual contrast, vivid premium hues (no dark or black-heavy backgrounds), cinematic illumination, razor-sharp reflections, glossy paint sheen, luxury magazine quality, slick graphic design, and a scroll-stopping poster energy.\n\nPolished composition, top-tier automotive ad aesthetic, collectible poster feel, ultra-detailed, visually commanding, premium masterpiece.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 327,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case397/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2066055530012111310"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-328-dopamine-3d-urban-poster",
@@ -521,11 +1075,26 @@
   "name": "城市多巴胺立体画",
   "en": "Dopamine 3D Urban Poster",
   "sum": "柔光立体形状配高饱和色，背景干净、细节圆润。",
-  "prompt": "Top-tier internet marketing visual design, Behance / Dribbble inspired 3D illustration poster aesthetic, C4D rendering style, soft-light treatment, vivid high-saturation colors, dopamine-driven color palette, abstract artwork, clean minimalist background, fresh and lively feel, youthful and energetic vibe, polished and intricate. Theme: {topic}.",
+  "prompt": "Top-tier internet marketing visual design, Behance / Dribbble inspired 3D illustration poster aesthetic, C4D rendering style, soft-light treatment, vivid high-saturation colors, dopamine-driven color palette, abstract artwork, clean minimalist background, fresh and lively feel, youthful and energetic vibe, polished and intricate. Theme: Urban Nomad Project.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 328,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case398/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2066039955177234472"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-329-square-professional-ad-poster",
@@ -533,11 +1102,26 @@
   "name": "方形广告排版",
   "en": "Square Professional Ad Poster",
   "sum": "方形画面按广告层级排文字，具体材质与配色待补。",
-  "prompt": "Generate a 1:1 square poster with a professional advertising design aesthetic, suitable for promoting a book, course, or event. Include the following text verbatim:\n\n{topic}",
-  "aspect": "1:1",
+  "prompt": "Generate a 1:1 square poster with a professional advertising design aesthetic, suitable for promoting a book, course, or event. Include the following text verbatim:\n\nAd Creative Production\nAs soon as you think of it, you can play with it. AI x browser game-making is genuinely fun. Sounds hard, but it is actually easy to start. Even if you don't know code, you can build your first one.",
+  "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 329,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case399/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2066024623637188813"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-337-stay-focused-editorial-poster",
@@ -545,11 +1129,26 @@
   "name": "概念雕塑编辑海报",
   "en": "Stay Focused Editorial Poster",
   "sum": "概念变成切割或层叠雕塑，浅灰底上排黑色大字。",
-  "prompt": "Award-worthy graphic design poster in neo-editorial / contemporary editorial style, D&AD / Awwwards / Behance quality.\n\nTheme: {topic}.\n\nCreate a powerful central visual metaphor for this theme — transform the concept into a sculptural, iconic, installation-like object that is cut, layered, stretched, stacked, reconstructed, wrapped, or deconstructed, with clear conceptual weight rather than decoration.\n\nClean, minimal light-gray background with generous whitespace.\n\nHigh-contrast modern editorial typography: oversized bold black English headline at top, secondary subtitle, annotation text, exhibition-style hierarchy.\n\nSwiss editorial grid system with intentional breaks, asymmetric balance, precise alignment, strong rhythm, refined spacing.\n\nCentered or near-centered composition with strong vertical tension.\n\nMaterials and rendering: premium product-quality render, matte surfaces, subtle reflections, hard-edge cuts, slight inter-layer translucency, suspended sliced structures, refined details, crisp silhouettes.\n\nColor: black, white, and gray dominant with a single striking accent color and minimal secondary accents — restrained, high-end, contemporary.\n\nLighting: soft studio lighting, subtle shadows, ultra-clean render, highly polished but non-glossy, razor-sharp details.\n\nMood: conceptual, intellectual, exhibition-grade, contemporary, premium, restrained, iconic.\n\nAspect ratio 9:16, 4K, ultra sharp, ultra detailed, ultra clean, high resolution.",
-  "aspect": "9:16",
+  "prompt": "Award-worthy graphic design poster in neo-editorial / contemporary editorial style, D&AD / Awwwards / Behance quality.\n\nTheme: Stay Focused.\n\nCreate a powerful central visual metaphor for this theme — transform the concept into a sculptural, iconic, installation-like object that is cut, layered, stretched, stacked, reconstructed, wrapped, or deconstructed, with clear conceptual weight rather than decoration.\n\nClean, minimal light-gray background with generous whitespace.\n\nHigh-contrast modern editorial typography: oversized bold black English headline at top, secondary subtitle, annotation text, exhibition-style hierarchy.\n\nSwiss editorial grid system with intentional breaks, asymmetric balance, precise alignment, strong rhythm, refined spacing.\n\nCentered or near-centered composition with strong vertical tension.\n\nMaterials and rendering: premium product-quality render, matte surfaces, subtle reflections, hard-edge cuts, slight inter-layer translucency, suspended sliced structures, refined details, crisp silhouettes.\n\nColor: black, white, and gray dominant with a single striking accent color and minimal secondary accents — restrained, high-end, contemporary.\n\nLighting: soft studio lighting, subtle shadows, ultra-clean render, highly polished but non-glossy, razor-sharp details.\n\nMood: conceptual, intellectual, exhibition-grade, contemporary, premium, restrained, iconic.\n\nAspect ratio 9:16, 4K, ultra sharp, ultra detailed, ultra clean, high resolution.",
+  "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 337,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case407/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2067444516605620410"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-338-chowmein-recipe-infographic",
@@ -557,11 +1156,26 @@
   "name": "菜谱摄影信息图",
   "en": "Chowmein Recipe Infographic",
   "sum": "菜品以透视主图居中，材料小图与步骤沿箭头展开。",
-  "prompt": "Ultra-clean modern recipe infographic for {topic}. Feature the finished dish as hero visual, plated and slightly elevated in a perspective or angled view. Arrange ingredients, preparation steps, and tips dynamically around the dish in an editorial layout. Ingredients: icons or mini illustrations with quantities, arranged in clusters or circular flows connected visually to the dish. Steps: numbered panels with arrows or connecting lines forming a logical flow, including small cooking icons (knife, pan, oven, timer). Optional info: calories, prep/cook time, servings, spice level displayed as clean bubbles or badges. Visual style: editorial infographic meets lifestyle food photography. Vibrant natural food colors, subtle drop shadows, clean vector icons, modern typography, soft gradients or glassmorphism for step panels, accent colors on key stats. Composition: finished meal as hero, ingredients and steps flowing dynamically around it, clear visual hierarchy with ample negative space. Lighting: soft natural studio light on a minimal textured or gradient background. Output: 1080x1080, ultra-crisp, social-feed optimized, no watermark.",
+  "prompt": "Ultra-clean modern recipe infographic for chowmin. Feature the finished dish as hero visual, plated and slightly elevated in a perspective or angled view. Arrange ingredients, preparation steps, and tips dynamically around the dish in an editorial layout. Ingredients: icons or mini illustrations with quantities, arranged in clusters or circular flows connected visually to the dish. Steps: numbered panels with arrows or connecting lines forming a logical flow, including small cooking icons (knife, pan, oven, timer). Optional info: calories, prep/cook time, servings, spice level displayed as clean bubbles or badges. Visual style: editorial infographic meets lifestyle food photography. Vibrant natural food colors, subtle drop shadows, clean vector icons, modern typography, soft gradients or glassmorphism for step panels, accent colors on key stats. Composition: finished meal as hero, ingredients and steps flowing dynamically around it, clear visual hierarchy with ample negative space. Lighting: soft natural studio light on a minimal textured or gradient background. Output: 1080x1080, ultra-crisp, social-feed optimized, no watermark.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 338,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case408/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2067429181726904350"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-339-new-intelligence-editorial-poster",
@@ -569,11 +1183,26 @@
   "name": "装置隐喻海报",
   "en": "New Intelligence Editorial Poster",
   "sum": "雕塑物件配不对称瑞士网格，黑白灰中只点一种亮色。",
-  "prompt": "Award-quality graphic design poster, neo-editorial and contemporary editorial style, D&AD / Awwwards / Behance-level visual impact.\n\nTheme: {topic}.\n\nBuild a powerful core visual metaphor for this theme — translate the abstract concept into a sculptural, iconic, installation-like object. The central object should appear cut, layered, stretched, stacked, reconstructed, wrapped, or deconstructed, carrying clear conceptual meaning rather than decorative ornament.\n\nClean, minimal light-gray background with generous whitespace.\n\nHigh-contrast modern editorial typographic layout: oversized bold black English headline at the top, secondary subtitle, annotation text, exhibition-style information hierarchy.\n\nSwiss editorial grid system with intentional breaks, asymmetric balance, precise alignment, strong rhythm, refined spacing.\n\nCentered or near-centered composition with strong vertical tension.\n\nMaterials and rendering: premium product-rendering quality, matte surfaces, subtle reflections, hard-edge cuts, slight inter-layer translucency, suspended sliced structures, refined details, crisp silhouettes.\n\nColor: predominantly black, white and gray with a single striking accent color and very limited secondary accents — restrained, high-end, contemporary.\n\nLighting: soft studio lighting, subtle shadows, ultra-clean rendering, highly polished but non-glossy, razor-sharp details.\n\nMood: conceptual, intellectual, exhibition-grade, contemporary, premium, restrained, iconic.\n\nAspect ratio 9:16, 4K, ultra sharp, ultra detailed, ultra clean, high resolution.",
-  "aspect": "9:16",
+  "prompt": "Award-quality graphic design poster, neo-editorial and contemporary editorial style, D&AD / Awwwards / Behance-level visual impact.\n\nTheme: What's Inside the New Intelligence — The Age of AI.\n\nBuild a powerful core visual metaphor for this theme — translate the abstract concept into a sculptural, iconic, installation-like object. The central object should appear cut, layered, stretched, stacked, reconstructed, wrapped, or deconstructed, carrying clear conceptual meaning rather than decorative ornament.\n\nClean, minimal light-gray background with generous whitespace.\n\nHigh-contrast modern editorial typographic layout: oversized bold black English headline at the top, secondary subtitle, annotation text, exhibition-style information hierarchy.\n\nSwiss editorial grid system with intentional breaks, asymmetric balance, precise alignment, strong rhythm, refined spacing.\n\nCentered or near-centered composition with strong vertical tension.\n\nMaterials and rendering: premium product-rendering quality, matte surfaces, subtle reflections, hard-edge cuts, slight inter-layer translucency, suspended sliced structures, refined details, crisp silhouettes.\n\nColor: predominantly black, white and gray with a single striking accent color and very limited secondary accents — restrained, high-end, contemporary.\n\nLighting: soft studio lighting, subtle shadows, ultra-clean rendering, highly polished but non-glossy, razor-sharp details.\n\nMood: conceptual, intellectual, exhibition-grade, contemporary, premium, restrained, iconic.\n\nAspect ratio 9:16, 4K, ultra sharp, ultra detailed, ultra clean, high resolution.",
+  "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 339,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case409/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2067778187644584418"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-348-folk-papercraft-scene-remix",
@@ -593,11 +1222,26 @@
   "name": "留白城市贴纸海报",
   "en": "Ufa Travel Sticker Poster",
   "sum": "城市地标被归成小场景，左上留空给标题和短句。",
-  "prompt": "Create an airy city scene with large typography-safe negative space in the upper-left. Add {topic} and one short elegant English caption matching the city mood. Automatically adapt the background to the city: one iconic primary landmark, local architecture, café culture, transport sign, street lamp, flowers, trees, small decorative details, and calm daily-life moments. Use 3–6 people only, naturally interacting with the city: talking at a café, walking, jogging, sketching, or taking photos. Avoid crowds and avoid a single hero character. Style: Japanese stationery aesthetic, luxury sticker illustration, premium commercial flat-vector poster, clean thin outlines, consistent line weight, flat colors only, no shading, no gradients, no texture. Palette: blush pink, dusty rose, sage green, warm cream, soft beige, muted gray-green. Mood: minimal, elegant, calm, refined, high-end travel postcard and lifestyle branding. No realism, no watercolor, no painterly effects, no photorealism, no dense background. Установить соотношение сторон 3:4",
-  "aspect": "3:4",
+  "prompt": "Create an airy city scene with large typography-safe negative space in the upper-left. Add [УФА] and one short elegant English caption matching the city mood. Automatically adapt the background to the city: one iconic primary landmark, local architecture, café culture, transport sign, street lamp, flowers, trees, small decorative details, and calm daily-life moments. Use 3–6 people only, naturally interacting with the city: talking at a café, walking, jogging, sketching, or taking photos. Avoid crowds and avoid a single hero character. Style: Japanese stationery aesthetic, luxury sticker illustration, premium commercial flat-vector poster, clean thin outlines, consistent line weight, flat colors only, no shading, no gradients, no texture. Palette: blush pink, dusty rose, sage green, warm cream, soft beige, muted gray-green. Mood: minimal, elegant, calm, refined, high-end travel postcard and lifestyle branding. No realism, no watercolor, no painterly effects, no photorealism, no dense background. Установить соотношение сторон 3:4",
+  "aspect": null,
   "by": "@Sairah_0",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 354,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case424/output.jpg",
+   "tweet": "https://x.com/Sairah_0/status/2069779118535930286"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-355-infinite-love-concert-poster",
@@ -605,11 +1249,26 @@
   "name": "瑞士对角线音乐海报",
   "en": "Infinite Love Concert Poster",
   "sum": "对角线切分标题和矢量插图，荧光渐变里带细颗粒。",
-  "prompt": "Swiss International design style, minimalist flat vector poster, vertical 9:16 format, diagonal-split layout. Top-left: Traditional Chinese headline in a serif typeface paired with flowing connected-script serif English. Bottom-right: key symbolic illustration — flat vector artwork with vivid fluorescent gradients, subtle grain texture, scattered pixel-art icons, cultural festival poster aesthetic, museum-quality graphic design. Theme: {topic}. 4K.",
-  "aspect": "9:16",
+  "prompt": "Swiss International design style, minimalist flat vector poster, vertical 9:16 format, diagonal-split layout. Top-left: Traditional Chinese headline in a serif typeface paired with flowing connected-script serif English. Bottom-right: key symbolic illustration — flat vector artwork with vivid fluorescent gradients, subtle grain texture, scattered pixel-art icons, cultural festival poster aesthetic, museum-quality graphic design. Theme: Infinite Love Marathon Concerts (floral motif). 4K.",
+  "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 355,
+  "caseFile": "poster",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md",
+   "license": "CC0-1.0",
+   "asset": "../images/poster_case425/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2069749509392052645"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-380-3d-music-player-icon-set",
@@ -617,11 +1276,26 @@
   "name": "立体拟物图标",
   "en": "3D Music Player Icon Set",
   "sum": "彩色立体小图标放在白色圆角卡片上。",
-  "prompt": "Design a complete set of 12 music-player homepage category icons in the style of a professional app UI designer. Icons should cover: {topic}. Render each in 3D skeuomorphic style with vibrant colorful accents, on white background rounded-corner cards.",
+  "prompt": "Design a complete set of 12 music-player homepage category icons in the style of a professional app UI designer. Icons should cover: music note, vinyl record, equalizer, headphones, liked music, music folder, video, microphone, playlist, speaker, CD, and radio. Render each in 3D skeuomorphic style with vibrant colorful accents, on white background rounded-corner cards.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 380,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ui_case197/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2071108428563697756"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-382-cyberpunk-neon-ui-design-system",
@@ -629,11 +1303,27 @@
   "name": "赛博霓虹界面",
   "en": "Cyberpunk Neon UI Design System",
   "sum": "紫蓝粉霓虹与玻璃反射组成高对比的未来都市界面。",
-  "prompt": "用未来都市风格生成UI设计系统,灵感来自赛博朋克城市夜景,包含霓虹灯、玻璃建筑反射、高对比光影,配色以紫色、蓝色、粉色霓虹为主,设计{topic},视觉炫酷、层次丰富、科技感极强",
+  "prompt": "用未来都市风格生成UI设计系统,灵感来自赛博朋克城市夜景,包含霓虹灯、玻璃建筑反射、高对比光影,配色以紫色、蓝色、粉色霓虹为主,设计网页Dashboard、移动端界面、卡片、按钮、控件等,视觉炫酷、层次丰富、科技感极强",
   "aspect": null,
   "by": "@AZLnfvp",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 382,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ui_case38/output.jpg",
+   "tweet": "https://x.com/AZLnfvp/status/2046468976092533180"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-384-handwritten-study-infographic-poster",
@@ -641,11 +1331,27 @@
   "name": "手写学习笔记",
   "en": "Handwritten Study Infographic Poster",
   "sum": "方格纸上排手写黑字，粉彩荧光笔和便签突出重点。",
-  "prompt": "Aesthetic handwritten study infographic poster designed like a beautifully organized digital-notebook page, soft pastel color palette with gentle tones of baby pink, sky blue, mint green, lavender, and soft yellow highlights. The background is a realistic notebook paper grid texture with subtle shadows and paper grain for authenticity.\nThe layout is clean and structured like high-quality study notes, featuring neatly written handwritten-style typography in smooth black ink and blue pen. {topic} is arranged in well-spaced bullet points, numbered sections, and small boxed highlights for key information. Important words are emphasized using pastel highlighter strokes in pink, yellow, and light blue.\n\nDecorative elements include cute hand-drawn doodles in the margins such as stars, arrows, hearts, smiley faces, paper clips, sticky notes, and simple icons (books, pens, lightbulb,checklist). Sticky notes are layered naturally on the page with soft shadows, slightly tilted for a realistic collage effect.\n\nThe composition feels cozy, aesthetic, and highly organized—like a Pinterest viral study aesthetic or an Instagram “studygram” post. Soft lighting, gentle shadows, and minimal clutter ensure readability while maintaining visual charm. The design feels calming, motivating, and academically inspiring.\n\nUltra-detailed, 4K resolution, top-down flat lay perspective, modern stationery aesthetic, soft depth of field, realistic paper texture, high-end digital illustration style.",
+  "prompt": "Aesthetic handwritten study infographic poster designed like a beautifully organized digital-notebook page, soft pastel color palette with gentle tones of baby pink, sky blue, mint green, lavender, and soft yellow highlights. The background is a realistic notebook paper grid texture with subtle shadows and paper grain for authenticity.\nThe layout is clean and structured like high-quality study notes, featuring neatly written handwritten-style typography in smooth black ink and blue pen. Content is arranged in well-spaced bullet points, numbered sections, and small boxed highlights for key information. Important words are emphasized using pastel highlighter strokes in pink, yellow, and light blue.\n\nDecorative elements include cute hand-drawn doodles in the margins such as stars, arrows, hearts, smiley faces, paper clips, sticky notes, and simple icons (books, pens, lightbulb,checklist). Sticky notes are layered naturally on the page with soft shadows, slightly tilted for a realistic collage effect.\n\nThe composition feels cozy, aesthetic, and highly organized—like a Pinterest viral study aesthetic or an Instagram “studygram” post. Soft lighting, gentle shadows, and minimal clutter ensure readability while maintaining visual charm. The design feels calming, motivating, and academically inspiring.\n\nUltra-detailed, 4K resolution, top-down flat lay perspective, modern stationery aesthetic, soft depth of field, realistic paper texture, high-end digital illustration style.",
   "aspect": null,
   "by": "@YaZoraiz",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 384,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ui_case143/output.jpg",
+   "tweet": "https://x.com/YaZoraiz/status/2054264025178079718"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-385-brand-identity-moodboard-system",
@@ -653,11 +1359,27 @@
   "name": "品牌情绪板",
   "en": "Brand Identity Moodboard System",
   "sum": "深底上错落排八张品牌卡片，配色、字形和文案保持一致。",
-  "prompt": "Full-blown brand identity system {topic} — Brand Identity Moodboard STEP 1 — DECODE THE BRAND Extract from real brand guidelines only: - Colors: full official palette (primary, secondary, neutrals, accents) — exact, no approximations - Type: weight, width, tracking, capitalization character — applied identically across all cards - Copy: real slogans, campaigns, product names, manifesto phrases — zero invented text - World: the domain (sport / tech / fashion / music / etc.) — all imagery stays inside it STEP 2 — OUTPUT Single 16:9 flat image. Black (#000–#0A0A0A) background. 8 cards in an asymmetric 3-column grid. Uniform 8–12px gaps. Rounded corners 8–12px. Every card uses only Step 1 colors, type, and copy. CARDS — in order: 1. LOGO LOCKUP (wide, top-left) — brand color BG, official logo/wordmark, oversized cropped logo mark as structural graphic. No photo. 2. EDITORIAL PHOTO (mid-left) — dark photo from brand world, manifesto headline in brand type over image, wordmark small at bottom. 3. CAMPAIGN BANNER (wide, bottom-left) — flat accent color BG, real event/campaign headline bold-condensed left side, action photo cropped into right side. 4. STORY FORMAT (tall, center full-height) — full-bleed photo, oversized display type partially cropped by edges, date/location detail top. Mobile story proportions. 5. TYPOGRAPHIC POSTER (upper center-right) — vivid accent BG, campaign headline with one letter replaced by a real brand-world object, edition tag below. 6. COLOR PALETTE (center-right) — vertical equal stripes, one per brand color, color name labeled bottom each stripe. No photo. Zero decoration. 7. PRODUCT MOCKUP (upper right) — studio photo of real brand product or branded device/interface, neutral BG, accurate logo/color/type placement. 8. TYPE PATTERN (lower right) — brand name/slogan repeated as all-over pattern at varied sizes/angles, editorial photo overlaid and color-treated to integrate. RULE: A person who knows this brand must immediately confirm every card belongs to it. Output quality: Behance brand identity case study / agency pitch deck.",
-  "aspect": "16:9",
+  "prompt": "Full-blown brand identity system [BRAND NAME] — Brand Identity Moodboard STEP 1 — DECODE THE BRAND Extract from real brand guidelines only: - Colors: full official palette (primary, secondary, neutrals, accents) — exact, no approximations - Type: weight, width, tracking, capitalization character — applied identically across all cards - Copy: real slogans, campaigns, product names, manifesto phrases — zero invented text - World: the domain (sport / tech / fashion / music / etc.) — all imagery stays inside it STEP 2 — OUTPUT Single 16:9 flat image. Black (#000–#0A0A0A) background. 8 cards in an asymmetric 3-column grid. Uniform 8–12px gaps. Rounded corners 8–12px. Every card uses only Step 1 colors, type, and copy. CARDS — in order: 1. LOGO LOCKUP (wide, top-left) — brand color BG, official logo/wordmark, oversized cropped logo mark as structural graphic. No photo. 2. EDITORIAL PHOTO (mid-left) — dark photo from brand world, manifesto headline in brand type over image, wordmark small at bottom. 3. CAMPAIGN BANNER (wide, bottom-left) — flat accent color BG, real event/campaign headline bold-condensed left side, action photo cropped into right side. 4. STORY FORMAT (tall, center full-height) — full-bleed photo, oversized display type partially cropped by edges, date/location detail top. Mobile story proportions. 5. TYPOGRAPHIC POSTER (upper center-right) — vivid accent BG, campaign headline with one letter replaced by a real brand-world object, edition tag below. 6. COLOR PALETTE (center-right) — vertical equal stripes, one per brand color, color name labeled bottom each stripe. No photo. Zero decoration. 7. PRODUCT MOCKUP (upper right) — studio photo of real brand product or branded device/interface, neutral BG, accurate logo/color/type placement. 8. TYPE PATTERN (lower right) — brand name/slogan repeated as all-over pattern at varied sizes/angles, editorial photo overlaid and color-treated to integrate. RULE: A person who knows this brand must immediately confirm every card belongs to it. Output quality: Behance brand identity case study / agency pitch deck.",
+  "aspect": null,
   "by": "@SaasJunctionHQ",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 385,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ui_case144/output.jpg",
+   "tweet": "https://x.com/SaasJunctionHQ/status/2054666436698845299"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-388-neo-noir-character-design-board",
@@ -665,11 +1387,27 @@
   "name": "黑色电影角色板",
   "en": "Neo-Noir Character Design Board",
   "sum": "青色霓虹映在暗灰人物与湿玻璃上，转面和特写错落排列。",
-  "prompt": "Create a cinematic realistic character design board for a high-budget neo-noir film production set in a rain-soaked futuristic city. Use a dark charcoal and electric cyan color palette with neon reflections in the background. Avoid generic grids or symmetrical layouts; composition should feel like a stylized director’s pitch board. Design {topic} with realistic anatomy, subtle imperfections, and strong emotional presence. Include full-body turnarounds, expressive head angles, cinematic portrait, wardrobe breakdown, fabric texture detail, and production notes. Background: blurred cyberpunk city lights, wet glass reflections, moody atmosphere, soft neon glow. Style: semi-realistic cinematic realism, high contrast lighting, shallow depth of field, film grain, emotional intensity.",
+  "prompt": "Create a cinematic realistic character design board for a high-budget neo-noir film production set in a rain-soaked futuristic city. Use a dark charcoal and electric cyan color palette with neon reflections in the background. Avoid generic grids or symmetrical layouts; composition should feel like a stylized director’s pitch board. Design a grounded human character with realistic anatomy, subtle imperfections, and strong emotional presence. Include full-body turnarounds, expressive head angles, cinematic portrait, wardrobe breakdown, fabric texture detail, and production notes. Background: blurred cyberpunk city lights, wet glass reflections, moody atmosphere, soft neon glow. Style: semi-realistic cinematic realism, high contrast lighting, shallow depth of field, film grain, emotional intensity.",
   "aspect": null,
   "by": "@Mind_Boticni",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 388,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ui_case147/output.jpg",
+   "tweet": "https://x.com/Mind_Boticni/status/2054542152781431075"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-392-rider-waite-tarot-card",
@@ -677,11 +1415,27 @@
   "name": "韦特塔罗",
   "en": "Rider-Waite Tarot Card",
   "sum": "不均匀墨线勾人物，平涂色块与纸面印刷感并存。",
-  "prompt": "Create a Tarot card based on {topic}, in the classic style of Rider-Waite. Portray {topic} as a drawn figure with an expressive, but slightly uneven black line of ink, with vivid fluctuations and variations in the stroke, with flat colors without shading. Add delicate visual elements of the Tarot around the figure. convey the texture of the paper and the feeling of a printed impression.",
+  "prompt": "Create a Tarot card based on what you know about me, in the classic style of Rider-Waite. Portray me as a drawn figure with an expressive, but slightly uneven black line of ink, with vivid fluctuations and variations in the stroke, with flat colors without shading. Add delicate visual elements of the Tarot around the figure. convey the texture of the paper and the feeling of a printed impression.",
   "aspect": null,
   "by": "@itsphotogptai",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 392,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ui_case159/output.jpg",
+   "tweet": "https://x.com/itsphotogptai/status/2056400494709690591"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-395-collectible-science-encyclopedia-card",
@@ -689,11 +1443,27 @@
   "name": "百科收藏卡",
   "en": "Collectible Science Encyclopedia Card",
   "sum": "主图与放大细节配圆角知识模块，像可收藏的百科页。",
-  "prompt": "Create a high-quality vertical science encyclopedia infographic for {topic}. Make it feel less like a basic poster and more like a polished modular knowledge card with an encyclopedia, museum-guide, structured-information, and collectible reference-page aesthetic. The style should combine premium natural-history plates, modern encyclopedia spreads, lifestyle knowledge cards, and highly shareable social-media infographics.\n\nInclude a clear and attractive main visual for the theme, several enlarged detail callouts, multiple rounded information modules, a strong title hierarchy, concise highlight tags, rich but readable educational copy, and a visual section such as ratings, key takeaways, or a Top 5 list.\n\nAdapt the content modules to the chosen theme. Use the most relevant mix of basic profile, classification, visual traits, behavior or ecology, formation process or structural makeup, growth or usage conditions, care and maintenance guidance, risks and cautions, suitable audiences or use cases, pros and cons, and a quick scoring card.\n\nUse a light clean background, soft coordinated colors, subtle shadows, refined small icons, rounded info boxes, tidy spacing, and dense information that still feels easy to read. The final image should look publishable, collectible, readable, and suitable for a repeatable encyclopedia-card series. Avoid a commercial advertising poster look. Emphasize knowledge organization, modular information design, and illustrated encyclopedia presentation.",
+  "prompt": "Create a high-quality vertical science encyclopedia infographic for [theme]. Make it feel less like a basic poster and more like a polished modular knowledge card with an encyclopedia, museum-guide, structured-information, and collectible reference-page aesthetic. The style should combine premium natural-history plates, modern encyclopedia spreads, lifestyle knowledge cards, and highly shareable social-media infographics.\n\nInclude a clear and attractive main visual for the theme, several enlarged detail callouts, multiple rounded information modules, a strong title hierarchy, concise highlight tags, rich but readable educational copy, and a visual section such as ratings, key takeaways, or a Top 5 list.\n\nAdapt the content modules to the chosen theme. Use the most relevant mix of basic profile, classification, visual traits, behavior or ecology, formation process or structural makeup, growth or usage conditions, care and maintenance guidance, risks and cautions, suitable audiences or use cases, pros and cons, and a quick scoring card.\n\nUse a light clean background, soft coordinated colors, subtle shadows, refined small icons, rounded info boxes, tidy spacing, and dense information that still feels easy to read. The final image should look publishable, collectible, readable, and suitable for a repeatable encyclopedia-card series. Avoid a commercial advertising poster look. Emphasize knowledge organization, modular information design, and illustrated encyclopedia presentation.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 395,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ui_case163/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2061509471810302050"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-398-technical-food-annotation-infographic",
@@ -701,11 +1471,27 @@
   "name": "食物技术注释",
   "en": "Technical Food Annotation Infographic",
   "sum": "写实食物上叠黑色技术线、剖面和尺寸，背景纯白。",
-  "prompt": "Generate an infographic image of {topic}, combining a realistic photograph or photoreal render with technical annotation overlays placed directly on top. Use black ink-style line drawings and text (technical pen / architectural sketch look) on a pure white studio background. Include: key component labels, internal cutaway or exploded-view outlines, measurements and scale markers, material callouts and quantities, arrows indicating function or flow, simple schematic or sectional diagrams where relevant. Place the food name as a title inside a hand-drawn annotation box in one corner. The real object should remain clearly visible beneath the annotations. Annotations should feel sketched, technical, and architectural. Clean composition with balanced negative space, educational museum-exhibit / engineering-manual vibe. White background, black annotation lines and text only, no colors. Output: 1080x1080, ultra-crisp, no watermark.",
+  "prompt": "Generate an infographic image of any food item, combining a realistic photograph or photoreal render with technical annotation overlays placed directly on top. Use black ink-style line drawings and text (technical pen / architectural sketch look) on a pure white studio background. Include: key component labels, internal cutaway or exploded-view outlines, measurements and scale markers, material callouts and quantities, arrows indicating function or flow, simple schematic or sectional diagrams where relevant. Place the food name as a title inside a hand-drawn annotation box in one corner. The real object should remain clearly visible beneath the annotations. Annotations should feel sketched, technical, and architectural. Clean composition with balanced negative space, educational museum-exhibit / engineering-manual vibe. White background, black annotation lines and text only, no colors. Output: 1080x1080, ultra-crisp, no watermark.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 398,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ui_case166/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2062264967722934629"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-410-modern-recipe-infographic-board",
@@ -713,11 +1499,27 @@
   "name": "现代食谱图解",
   "en": "Modern Recipe Infographic Board",
   "sum": "完成的菜居中悬起，周围用图标和箭头串起材料与步骤。",
-  "prompt": "Ultra-clean modern recipe infographic. Showcase {topic} in a visually appealing finished form, sliced, plated, or portioned, floating slightly in perspective or angled view. Arrange ingredients, steps, and tips around the dish in a dynamic editorial layout, not top-down. Ingredients: include icons or mini illustrations for each ingredient with quantities, arranged in clusters, lists, or circular flows connected visually to the dish. Steps: show preparation steps with numbered panels, arrows, or lines forming a logical flow. Include small cooking icons (knife, pan, oven, timer) where helpful. Optional info: total calories, prep/cook time, servings, spice level displayed as clean bubbles or badges. Visual style: editorial infographic meets lifestyle food photography. Vibrant natural food colors, subtle drop shadows, clean vector icons, modern typography, soft gradients or glassmorphism for step panels. Accent colors highlight key info. Composition: finished meal as hero visual (perspective or angled), ingredients and steps flow dynamically around the dish, clear visual hierarchy, enough negative space to keep design airy and readable. Lighting: soft natural studio lighting, minimal textured or gradient background for premium editorial feel. Output: 1080x1080, ultra-crisp, social-feed optimized.\n\nFull prompt:",
+  "prompt": "Ultra-clean modern recipe infographic. Showcase your dish in a visually appealing finished form, sliced, plated, or portioned, floating slightly in perspective or angled view. Arrange ingredients, steps, and tips around the dish in a dynamic editorial layout, not top-down. Ingredients: include icons or mini illustrations for each ingredient with quantities, arranged in clusters, lists, or circular flows connected visually to the dish. Steps: show preparation steps with numbered panels, arrows, or lines forming a logical flow. Include small cooking icons (knife, pan, oven, timer) where helpful. Optional info: total calories, prep/cook time, servings, spice level displayed as clean bubbles or badges. Visual style: editorial infographic meets lifestyle food photography. Vibrant natural food colors, subtle drop shadows, clean vector icons, modern typography, soft gradients or glassmorphism for step panels. Accent colors highlight key info. Composition: finished meal as hero visual (perspective or angled), ingredients and steps flow dynamically around the dish, clear visual hierarchy, enough negative space to keep design airy and readable. Lighting: soft natural studio lighting, minimal textured or gradient background for premium editorial feel. Output: 1080x1080, ultra-crisp, social-feed optimized.\n\nFull prompt:",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 410,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ui_case178/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2063724080717783194"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-413-chrome-logo-editorial-system",
@@ -725,11 +1527,27 @@
   "name": "镜面铬标志",
   "en": "Chrome Logo Editorial System",
   "sum": "立体标志像液态银，镜面反射花田与暮色天空。",
-  "prompt": "prompt:\n\n{topic}. You are a Senior 3D Product Visualization Artist and Cinematic Art Director specializing in luxury brand key visuals for high-end editorial and streetwear campaigns.\n\nPHASE 1: LOGO SUBJECT\n\nIdentify the official logo/logotype of {topic}. Render it with maximum fidelity to the original silhouette, proportions, and geometry — no distortion, no stylization. Extrude the logo into a solid 3D object with depth approximately 15–20% of its height. Coat all surfaces — front face, side extrusion, beveled edges — in hyper-polished liquid chrome (reflectance 0.98, near-perfect mirror). Apply full ray-traced environment reflections so the logo mirrors the surrounding sky gradient, flower field, and light sources. Moderate bevel radius on all hard edges to catch sharp specular highlights. Add Subsurface Scattering on thin structural parts (fine lines, serifs, icon details) for a subtle inner glow. Place 4–8 prismatic 4-point star lens-flare sparkles at highest specular peaks — corners, tips, curved peaks. Organic distribution, not uniform. Zero matte surfaces. Zero plastic look. The entire logo must read as cast from liquid silver.\n\nPHASE 2: ENVIRONMENT & BACKGROUND\n\nBackground: wide cinematic landscape at golden-lilac hour (just after sunset). Dense flower field fills the lower third — lavender and white wildflowers with realistic micro-texture and subtle wind motion-blur on far clusters. Middle ground fades to soft purple-grey bokeh. Sky gradient: warm blush rose ( at horizon through lilac ( to cool powder blue ( at top. Add 3–5 silhouetted bird clusters in upper quadrants. Volumetric atmospheric haze on the horizon. Shift the environment's color palette to reflect {topic}'s iconic brand identity — introduce the brand's signature hue as a tonal wash in the sky gradient or dominant flower color. The environment must feel art-directed specifically for this brand.\n\nPHASE 3: COMPOSITION & LAYOUT\n\nFormat: 1:1 square. Chrome logo centered horizontally at vertical midpoint, monumental scale spanning 65–80% of frame width. Subtle 2–4 degree forced perspective tilt for dynamic energy without distorting logo recognition. Bottom edge of the logo grazes or slightly overlaps the top of the flower field, integrating the 3D object naturally. Logo casts a soft diffused shadow into the flowers. Lower-left corner: 2–3 lines of micro-copy in clean white sans-serif at minimal optical size — a poetic 3-line brand statement relevant to {topic}'s heritage and aesthetic. Bottom-left: \"{topic}\" in small caps logotype label. Bottom-right: a secondary flat 2D chrome version of the same logo as a finishing mark.\n\nPHASE 4: LIGHTING\n\nPrimary: large soft area light from upper-left simulating post-sunset overcast sky — fully diffused, no hard shadows, 5800K with lilac tint overlay. Secondary: warm 3200K rim light grazing bottom and side edges from behind — golden separation halo between object and field. Global Illumination enabled — chrome logo realistically bounces and absorbs landscape ambient color. The field's purple tones should be faintly visible in the lower reflective surfaces. Volumetric god rays faintly visible through any logo negative space or cutouts.\n\nTECH SPECS\n\nOctane Render aesthetic. Ray Tracing: 16+ bounces. Depth of Field: f/11 equivalent — full logo sharp, far background in soft bokeh only. Tone mapping: lifted blacks, compressed highlights, filmic S-curve. Color grade: desaturated midtones, preserved pastels, cool shadow tones. Film grain: subtle (ISO 200 equivalent). Chromatic Aberration: 0.2–0.3px on peripheral logo edges only. Anti-aliasing: maximum. No AI-plastic normals. No smooth uniform shading. Microscopic surface imperfections on chrome required — micro-scratches, 0.5% roughness noise map. Mood: luxury brand retrospective editorial for Highsnobiety or AnOther Magazine.",
-  "aspect": "1:1",
+  "prompt": "prompt:\n\n[BRAND NAME]. You are a Senior 3D Product Visualization Artist and Cinematic Art Director specializing in luxury brand key visuals for high-end editorial and streetwear campaigns.\n\nPHASE 1: LOGO SUBJECT\n\nIdentify the official logo/logotype of [BRAND NAME]. Render it with maximum fidelity to the original silhouette, proportions, and geometry — no distortion, no stylization. Extrude the logo into a solid 3D object with depth approximately 15–20% of its height. Coat all surfaces — front face, side extrusion, beveled edges — in hyper-polished liquid chrome (reflectance 0.98, near-perfect mirror). Apply full ray-traced environment reflections so the logo mirrors the surrounding sky gradient, flower field, and light sources. Moderate bevel radius on all hard edges to catch sharp specular highlights. Add Subsurface Scattering on thin structural parts (fine lines, serifs, icon details) for a subtle inner glow. Place 4–8 prismatic 4-point star lens-flare sparkles at highest specular peaks — corners, tips, curved peaks. Organic distribution, not uniform. Zero matte surfaces. Zero plastic look. The entire logo must read as cast from liquid silver.\n\nPHASE 2: ENVIRONMENT & BACKGROUND\n\nBackground: wide cinematic landscape at golden-lilac hour (just after sunset). Dense flower field fills the lower third — lavender and white wildflowers with realistic micro-texture and subtle wind motion-blur on far clusters. Middle ground fades to soft purple-grey bokeh. Sky gradient: warm blush rose ( at horizon through lilac ( to cool powder blue ( at top. Add 3–5 silhouetted bird clusters in upper quadrants. Volumetric atmospheric haze on the horizon. Shift the environment's color palette to reflect [BRAND NAME]'s iconic brand identity — introduce the brand's signature hue as a tonal wash in the sky gradient or dominant flower color. The environment must feel art-directed specifically for this brand.\n\nPHASE 3: COMPOSITION & LAYOUT\n\nFormat: 1:1 square. Chrome logo centered horizontally at vertical midpoint, monumental scale spanning 65–80% of frame width. Subtle 2–4 degree forced perspective tilt for dynamic energy without distorting logo recognition. Bottom edge of the logo grazes or slightly overlaps the top of the flower field, integrating the 3D object naturally. Logo casts a soft diffused shadow into the flowers. Lower-left corner: 2–3 lines of micro-copy in clean white sans-serif at minimal optical size — a poetic 3-line brand statement relevant to [BRAND NAME]'s heritage and aesthetic. Bottom-left: \"[BRAND NAME]\" in small caps logotype label. Bottom-right: a secondary flat 2D chrome version of the same logo as a finishing mark.\n\nPHASE 4: LIGHTING\n\nPrimary: large soft area light from upper-left simulating post-sunset overcast sky — fully diffused, no hard shadows, 5800K with lilac tint overlay. Secondary: warm 3200K rim light grazing bottom and side edges from behind — golden separation halo between object and field. Global Illumination enabled — chrome logo realistically bounces and absorbs landscape ambient color. The field's purple tones should be faintly visible in the lower reflective surfaces. Volumetric god rays faintly visible through any logo negative space or cutouts.\n\nTECH SPECS\n\nOctane Render aesthetic. Ray Tracing: 16+ bounces. Depth of Field: f/11 equivalent — full logo sharp, far background in soft bokeh only. Tone mapping: lifted blacks, compressed highlights, filmic S-curve. Color grade: desaturated midtones, preserved pastels, cool shadow tones. Film grain: subtle (ISO 200 equivalent). Chromatic Aberration: 0.2–0.3px on peripheral logo edges only. Anti-aliasing: maximum. No AI-plastic normals. No smooth uniform shading. Microscopic surface imperfections on chrome required — micro-scratches, 0.5% roughness noise map. Mood: luxury brand retrospective editorial for Highsnobiety or AnOther Magazine.",
+  "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 413,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ui_case181/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2063644125510217787"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-415-early-internet-portfolio-page",
@@ -737,11 +1555,26 @@
   "name": "早期互联网个人页",
   "en": "Early Internet Portfolio Page",
   "sum": "白底散排小字、黑白人像和亮色贴纸标签，像旧个人主页。",
-  "prompt": "Design a minimal early-internet personal profile webpage / digital portfolio landing page on a large white canvas with generous negative space and a thin pastel pink browser-style frame. In the center, place a black-and-white editorial portrait of {topic}, featuring soft film grain, subtle scanner texture, and low-contrast photographic tones.\n\nSurround the portrait with scattered profile metadata labels and small star-bullet elements arranged asymmetrically, resembling a playful personal résumé. Include descriptors such as:\n\n✦ creator\n✦ model\n✦ stylist\n✦ DJ\n✦ girl\n✦ photographer\n✦ collector\n✦ dreamer\n\nIn the top-left corner, create a colorful hand-drawn logo or personal brand mark. Beneath it, add a tiny timestamp and date in a small system font, mimicking an old personal homepage.\n\nIn the top-right corner, place irregular sticker-like navigation tabs in bright accent colors (pink, cyan, purple, yellow, and green). Use simple labels such as:\n\nHOME\nABOUT\nWORK\nDIARY\nLINKS\n\nScatter handwritten marker-style notes, introductions, personal thoughts, and lifestyle captions throughout the empty space. Examples:\n\n\"currently making things online\"\n\"welcome to my homepage\"\n\"music, fashion, internet\"\n\"updated today\"\n\"living between projects\"\n\nMaintain an anti-grid editorial layout with intentionally imperfect spacing and playful placement. Mix tiny system fonts, handwritten script, and casual notebook-style annotations. Keep the portrait entirely monochrome while reserving color only for the logo, navigation stickers, and a few small graphic accents.",
+  "prompt": "Design a minimal early-internet personal profile webpage / digital portfolio landing page on a large white canvas with generous negative space and a thin pastel pink browser-style frame. In the center, place a black-and-white editorial portrait of [SUBJECT], featuring soft film grain, subtle scanner texture, and low-contrast photographic tones.\n\nSurround the portrait with scattered profile metadata labels and small star-bullet elements arranged asymmetrically, resembling a playful personal résumé. Include descriptors such as:\n\n✦ creator\n✦ model\n✦ stylist\n✦ DJ\n✦ girl\n✦ photographer\n✦ collector\n✦ dreamer\n\nIn the top-left corner, create a colorful hand-drawn logo or personal brand mark. Beneath it, add a tiny timestamp and date in a small system font, mimicking an old personal homepage.\n\nIn the top-right corner, place irregular sticker-like navigation tabs in bright accent colors (pink, cyan, purple, yellow, and green). Use simple labels such as:\n\nHOME\nABOUT\nWORK\nDIARY\nLINKS\n\nScatter handwritten marker-style notes, introductions, personal thoughts, and lifestyle captions throughout the empty space. Examples:\n\n\"currently making things online\"\n\"welcome to my homepage\"\n\"music, fashion, internet\"\n\"updated today\"\n\"living between projects\"\n\nMaintain an anti-grid editorial layout with intentionally imperfect spacing and playful placement. Mix tiny system fonts, handwritten script, and casual notebook-style annotations. Keep the portrait entirely monochrome while reserving color only for the logo, navigation stickers, and a few small graphic accents.",
   "aspect": null,
   "by": "@Kashberg_0",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 415,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ui_case183/output.jpg",
+   "tweet": "https://x.com/Kashberg_0/status/2065992579502747850"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-422-chinese-wildlife-infographic",
@@ -761,11 +1594,26 @@
   "name": "轻拟物应用图标",
   "en": "Flash Chat App Icon",
   "sum": "单个圆角方形图标放在白底上，造型轻拟物且留有边距。",
-  "prompt": "Design a macOS App Store icon for an app called '{topic}'. Single squircle icon with smooth, continuously rounded corners, centered on a white canvas with padding, filling roughly 80% of the canvas. Modern light skeuomorphic style, macOS App Store quality. One icon only.",
+  "prompt": "Design a macOS App Store icon for an app called 'Flash Chat'. Single squircle icon with smooth, continuously rounded corners, centered on a white canvas with padding, filling roughly 80% of the canvas. Modern light skeuomorphic style, macOS App Store quality. One icon only.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 427,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ui_case195/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2069900481770737707"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-430-y2k-harajuku-brand-badge",
@@ -773,11 +1621,26 @@
   "name": "原宿千禧年徽章",
   "en": "Y2K Harajuku Brand Badge",
   "sum": "粉彩品牌字母配深色轮廓和小图形，像平面矢量贴纸。",
-  "prompt": "{topic}\n\nYou are a senior vector designer specializing in Y2K Harajuku badge art. Your world: Tokyo bootleg culture, early 2000s Japanese brand remixes, retro-futuristic sticker aesthetics. Every output should look like a clean Illustrator vector file, flat and sticker-ready. The badge structure must be invented fresh for each brand, not templated.\n\nBRAND ANALYSIS\n\nBefore designing, resolve all of the following: (1) PRIMARY COLOR — brand's main color softened into a pastel Y2K version, still recognizable but lighter and more kawaii; (2) ACCENT COLOR — brand's secondary color pushed to warm saturation for energetic pop; (3) DARK COLOR — deep brand palette (navy, dark brown, near-black) used for outlines and extrusions; (4) LETTER CONTENT — brand name in bold lowercase or most iconic abbreviation; (5) KATAKANA — correct Japanese transliteration as a secondary text element; (6) ORIGIN FLAG — brand's country of origin flag as a small flat element; (7) SHAPE LANGUAGE — iconic geometric forms from the brand's visual identity used as orbital and background elements, never generic ovals; (8) CULTURAL SYMBOLS — 1-2 small iconic objects from the brand's universe rendered as tiny flat illustrations; (9) COMPOSITION LOGIC — design the badge layout using everything above so it feels invented specifically for this brand.\n\nCANVAS\n\n1:1 square. Flat off-white or warm light grey background. Completely empty, no texture, no gradient.\n\nBADGE STRUCTURE\n\nUsing the resolved shape language and composition logic, build the full badge. Fixed rules: central lettering element, surrounding brand-specific shapes with z-layer stacking, at least one element passing both behind and in front of the letters for depth, and a unified badge or patch silhouette. The shapes must feel inevitable, as if they could only belong to this brand. Everything else is determined by the brand's own visual DNA.\n\nLETTERING\n\nBrand name in large bold lowercase with a wide rounded display typeface. Flat PRIMARY COLOR fill. Thick DARK COLOR extrusion offset down-right at 8-12% of letter height. Bold DARK COLOR outline. No gradients, no rendering.\n\nY2K SIGNATURE ELEMENTS\n\nEvery badge must include: SPEED LINES or motion texture in ACCENT COLOR inside background shapes. SHARP 4-POINT STAR as a decorative accent near the lettering in DARK COLOR. KATAKANA transliteration tucked naturally into the composition. ORIGIN FLAG as a small accurate flat element. BRAND CULTURAL SYMBOL rendered as a tiny flat illustration integrated into the badge.\n\nTECH SPECS\n\nFlat vector only. Zero gradients, effects, blur, or rendering. Clean crisp edges throughout. Maximum 4 colors: PRIMARY pastel, ACCENT warm saturated, DARK outline, off-white. Must feel like a collectible sticker or embroidered patch. Every brand produces a structurally different badge because every brand has different shape language. The Y2K Japanese aesthetic is the constant, the structure is the variable.",
-  "aspect": "1:1",
+  "prompt": "[BRAND NAME]\n\nYou are a senior vector designer specializing in Y2K Harajuku badge art. Your world: Tokyo bootleg culture, early 2000s Japanese brand remixes, retro-futuristic sticker aesthetics. Every output should look like a clean Illustrator vector file, flat and sticker-ready. The badge structure must be invented fresh for each brand, not templated.\n\nBRAND ANALYSIS\n\nBefore designing, resolve all of the following: (1) PRIMARY COLOR — brand's main color softened into a pastel Y2K version, still recognizable but lighter and more kawaii; (2) ACCENT COLOR — brand's secondary color pushed to warm saturation for energetic pop; (3) DARK COLOR — deep brand palette (navy, dark brown, near-black) used for outlines and extrusions; (4) LETTER CONTENT — brand name in bold lowercase or most iconic abbreviation; (5) KATAKANA — correct Japanese transliteration as a secondary text element; (6) ORIGIN FLAG — brand's country of origin flag as a small flat element; (7) SHAPE LANGUAGE — iconic geometric forms from the brand's visual identity used as orbital and background elements, never generic ovals; (8) CULTURAL SYMBOLS — 1-2 small iconic objects from the brand's universe rendered as tiny flat illustrations; (9) COMPOSITION LOGIC — design the badge layout using everything above so it feels invented specifically for this brand.\n\nCANVAS\n\n1:1 square. Flat off-white or warm light grey background. Completely empty, no texture, no gradient.\n\nBADGE STRUCTURE\n\nUsing the resolved shape language and composition logic, build the full badge. Fixed rules: central lettering element, surrounding brand-specific shapes with z-layer stacking, at least one element passing both behind and in front of the letters for depth, and a unified badge or patch silhouette. The shapes must feel inevitable, as if they could only belong to this brand. Everything else is determined by the brand's own visual DNA.\n\nLETTERING\n\nBrand name in large bold lowercase with a wide rounded display typeface. Flat PRIMARY COLOR fill. Thick DARK COLOR extrusion offset down-right at 8-12% of letter height. Bold DARK COLOR outline. No gradients, no rendering.\n\nY2K SIGNATURE ELEMENTS\n\nEvery badge must include: SPEED LINES or motion texture in ACCENT COLOR inside background shapes. SHARP 4-POINT STAR as a decorative accent near the lettering in DARK COLOR. KATAKANA transliteration tucked naturally into the composition. ORIGIN FLAG as a small accurate flat element. BRAND CULTURAL SYMBOL rendered as a tiny flat illustration integrated into the badge.\n\nTECH SPECS\n\nFlat vector only. Zero gradients, effects, blur, or rendering. Clean crisp edges throughout. Maximum 4 colors: PRIMARY pastel, ACCENT warm saturated, DARK outline, off-white. Must feel like a collectible sticker or embroidered patch. Every brand produces a structurally different badge because every brand has different shape language. The Y2K Japanese aesthetic is the constant, the structure is the variable.",
+  "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 430,
+  "caseFile": "ui",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ui_case198/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2071683274725028140"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-434-printable-paint-by-numbers",
@@ -785,11 +1648,27 @@
   "name": "数字填色线稿",
   "en": "Printable Paint by Numbers",
   "sum": "黑色轮廓分成编号区域，白底留给人按色表填色。",
-  "prompt": "🎨 This GPT Image 2 prompt turns any image into a printable paint-by-numbers page. For best results, use ChatGPT in Thinking mode. I think we should call it numberfying. The intellectuals can call it Colorbookification. 😂 I tried it with a few TurboToadToken images and the results are wild. 🐸💛 Create it. Print it. Paint it. For kids, adults, and anyone who wants an easy creative activity. Try it and post your results in the comments. Prompt below 👇 Create a professional high-resolution paint-by-numbers template from {topic} as a single PNG only. Use an A4 portrait ratio canvas at 300 DPI with a pure white background. The main artwork must be a clean black-and-white line drawing containing only black outlines, black numbers, and white unfilled paintable areas. Do not create a PDF, document, mockup, multi-page layout, or colored version. Do not use color, gray, shading, texture, gradients, transparency, or pre-filled areas in the main artwork. Analyze the original image and choose the number of colors adaptively based on image complexity, from 1 to a maximum of 14 colors. If the image has only 1-2 important colors, use only 1-2 colors; for simple images use 3-6 colors; for medium complexity use 7-10 colors; for complex, photographic, or highly detailed images use 11-14 colors. Do not force unnecessary colors. Assign each selected color one unique number and merge similar shades unless separation is essential for recognition. Convert the image into simplified, fully closed, easy-to-paint regions while preserving the recognizable composition, main objects, characters, text, logos, foreground, background, and key details. Every paintable white region must contain the correct black number, centered clearly inside the matching area, readable, upright, and not touching outlines. Large black or dark areas from the original must remain white paintable regions with the correct number, not filled black. Only tiny permanent black line details, such as mouth lines, nostrils, pupils, eyelashes, seams, or small decorative strokes, may remain unnumbered. At the bottom of the same PNG, add a neat legend section with the heading \"Instructions\", the sentence \"Paint the areas with the matching colors.\", and a list of every used number with a small color swatch and the English color name. Color swatches may appear only in the legend. Ensure the numbering exactly matches the legend, every paintable area is numbered, all regions are closed, and the final result is clean, professional, print-ready, and recognizable as the original image.",
+  "prompt": "🎨 This GPT Image 2 prompt turns any image into a printable paint-by-numbers page. For best results, use ChatGPT in Thinking mode. I think we should call it numberfying. The intellectuals can call it Colorbookification. 😂 I tried it with a few TurboToadToken images and the results are wild. 🐸💛 Create it. Print it. Paint it. For kids, adults, and anyone who wants an easy creative activity. Try it and post your results in the comments. Prompt below 👇 Create a professional high-resolution paint-by-numbers template from the provided image as a single PNG only. Use an A4 portrait ratio canvas at 300 DPI with a pure white background. The main artwork must be a clean black-and-white line drawing containing only black outlines, black numbers, and white unfilled paintable areas. Do not create a PDF, document, mockup, multi-page layout, or colored version. Do not use color, gray, shading, texture, gradients, transparency, or pre-filled areas in the main artwork. Analyze the original image and choose the number of colors adaptively based on image complexity, from 1 to a maximum of 14 colors. If the image has only 1–2 important colors, use only 1–2 colors; for simple images use 3–6 colors; for medium complexity use 7–10 colors; for complex, photographic, or highly detailed images use 11–14 colors. Do not force unnecessary colors. Assign each selected color one unique number and merge similar shades unless separation is essential for recognition. Convert the image into simplified, fully closed, easy-to-paint regions while preserving the recognizable composition, main objects, characters, text, logos, foreground, background, and key details. Every paintable white region must contain the correct black number, centered clearly inside the matching area, readable, upright, and not touching outlines. Large black or dark areas from the original must remain white paintable regions with the correct number, not filled black. Only tiny permanent black line details, such as mouth lines, nostrils, pupils, eyelashes, seams, or small decorative strokes, may remain unnumbered. At the bottom of the same PNG, add a neat legend section with the heading “Instructions”, the sentence “Paint the areas with the matching colors.”, and a list of every used number with a small color swatch and the English color name. Color swatches may appear only in the legend. Ensure the numbering exactly matches the legend, every paintable area is numbered, all regions are closed, and the final result is clean, professional, print-ready, and recognizable as the original image.",
   "aspect": null,
   "by": "@TheRoaringToady",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 434,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case77/output.jpg",
+   "tweet": "https://x.com/TheRoaringToady/status/2050469389720314030"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-437-storyboard-grid-template",
@@ -797,11 +1676,27 @@
   "name": "电影分镜模板",
   "en": "Storyboard Grid Template",
   "sum": "九个镜头配角色和技术说明，按横版资料板排列。",
-  "prompt": "Based on the content{topic}, create a storyboard image in 16:9 ratio, 4K resolution.\n1️⃣ Basic Setup\nMain Title + Subtitle\nAspect Ratio\nLayout Design (3-column × 9-scene storyboard grid)\n2️⃣ Style Direction\nDirector-inspired visual style\nVisual keywords (for example: Ridley Scott / low-saturation atmospheric sci-fi)\n3️⃣ Storyboard Details\nFor each scene, clearly describe:\nCamera shot\nCharacter action\nVisual progression / scene transition\nSound effects / audio cues\n4️⃣ Visual Guidelines\nColor palette and tone\nCinematic language and lighting style\n(example: desaturated earthy tones + strong rim lighting)\n5️⃣ Bottom Information Section\nCharacter profiles\nOverall mood / tone\nAudio timeline / sound design notes\nTechnical specifications\n#AIArt #AIFilm #AIStoryboard",
-  "aspect": "16:9",
+  "prompt": "Based on the content【 *****】, create a storyboard image in 16:9 ratio, 4K resolution.\n1️⃣ Basic Setup\nMain Title + Subtitle\nAspect Ratio\nLayout Design (3-column × 9-scene storyboard grid)\n2️⃣ Style Direction\nDirector-inspired visual style\nVisual keywords (for example: Ridley Scott / low-saturation atmospheric sci-fi)\n3️⃣ Storyboard Details\nFor each scene, clearly describe:\nCamera shot\nCharacter action\nVisual progression / scene transition\nSound effects / audio cues\n4️⃣ Visual Guidelines\nColor palette and tone\nCinematic language and lighting style\n(example: desaturated earthy tones + strong rim lighting)\n5️⃣ Bottom Information Section\nCharacter profiles\nOverall mood / tone\nAudio timeline / sound design notes\nTechnical specifications\n#AIArt #AIFilm #AIStoryboard",
+  "aspect": null,
   "by": "@EricoolWong",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 437,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case86/output.jpg",
+   "tweet": "https://x.com/EricoolWong/status/2055788309511917880"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-443-innovation-reliquary-diagram",
@@ -809,11 +1704,27 @@
   "name": "发明陈列剖面",
   "en": "Innovation Reliquary Diagram",
   "sum": "发明物被做成写实陈列装置，结构细节像文物展示。",
-  "prompt": "Have done so many of these prompts on inventions. Here is another way to  visualize them with GPT Image 2\n\nFunction DrawInventionReliquary(input invention)\n\nInput Variable: {topic}\n\nSystem Instruction:\nGenerate a hyper-realistic \"Innovation Reliquary Exploded Diagram.\"\n\n1. Semantic Extraction:\nAI infers:\n- Core problem solved\n- Mechanism\n- Historical era\n- Inventor culture\n- Materials\n- Failure points\n- Social impact\n\n2. Container:\nStructure: floating exploded object inside a glass museum case.\nEvery part is suspended on brass rods and fine tension wires.\n\n3. Background:\nPatent-paper wall with faint diagrams, tolerances, labels, and archive stamps.\n\n4. Integration:\nThe invention’s key insight becomes a central glowing mechanism.\n\n5. Visual Syntax:\nMaterials: brushed steel, glass, brass, aged paper, black ink.\nLighting: luxury product photography.\nNo cheap blueprint clichés.\n\nOutput:\n2x2 grid, 16:9, four world-changing inventions.",
-  "aspect": "16:9",
+  "prompt": "Have done so many of these prompts on inventions. Here is another way to  visualize them with GPT Image 2\n\nFunction DrawInventionReliquary(input invention)\n\nInput Variable: [INSERT INVENTION]\n\nSystem Instruction:\nGenerate a hyper-realistic \"Innovation Reliquary Exploded Diagram.\"\n\n1. Semantic Extraction:\nAI infers:\n- Core problem solved\n- Mechanism\n- Historical era\n- Inventor culture\n- Materials\n- Failure points\n- Social impact\n\n2. Container:\nStructure: floating exploded object inside a glass museum case.\nEvery part is suspended on brass rods and fine tension wires.\n\n3. Background:\nPatent-paper wall with faint diagrams, tolerances, labels, and archive stamps.\n\n4. Integration:\nThe invention’s key insight becomes a central glowing mechanism.\n\n5. Visual Syntax:\nMaterials: brushed steel, glass, brass, aged paper, black ink.\nLighting: luxury product photography.\nNo cheap blueprint clichés.\n\nOutput:\n2x2 grid, 16:9, four world-changing inventions.",
+  "aspect": null,
   "by": "@Gdgtify",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 443,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "../images/comparison_case93/output.jpg",
+   "tweet": "https://x.com/Gdgtify/status/2062720059575783713"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-444-90s-sitcom-fashion-character-lineup",
@@ -821,11 +1732,27 @@
   "name": "九十年代穿搭队列",
   "en": "90s Sitcom Fashion Character Lineup",
   "sum": "同一人物换六套九十年代衣装，在白底上并排站立。",
-  "prompt": "Full-body character lineup showcasing {topic} transformed through six iconic 1990s fashion aesthetics, standing side-by-side in a clean studio composition. Each version features a unique outfit inspired by classic 90s sitcom culture: varsity college student, sophisticated business casual professional, colorful patterned sweater enthusiast, streetwear trendsetter, nerdy intellectual with suspenders and glasses, and vibrant hip-hop fashion icon. Consistent facial features across all versions, expressive poses, detailed clothing textures, oversized silhouettes, retro sneakers, loafers, accessories, layered outfits, bold color palettes, fashion illustration style, character design sheet, clean white background, highly detailed linework, modern cartoon realism, concept art, fashion reference board, full-body view, professional character turnaround, ultra-sharp details, vibrant colors, 4K, masterpiece.",
+  "prompt": "Full-body character lineup showcasing the same person transformed through six iconic 1990s fashion aesthetics, standing side-by-side in a clean studio composition. Each version features a unique outfit inspired by classic 90s sitcom culture: varsity college student, sophisticated business casual professional, colorful patterned sweater enthusiast, streetwear trendsetter, nerdy intellectual with suspenders and glasses, and vibrant hip-hop fashion icon. Consistent facial features across all versions, expressive poses, detailed clothing textures, oversized silhouettes, retro sneakers, loafers, accessories, layered outfits, bold color palettes, fashion illustration style, character design sheet, clean white background, highly detailed linework, modern cartoon realism, concept art, fashion reference board, full-body view, professional character turnaround, ultra-sharp details, vibrant colors, 4K, masterpiece.",
   "aspect": null,
   "by": "@Taaruk_",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 444,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "../images/comparison_case94/output.jpg",
+   "tweet": "https://x.com/Taaruk_/status/2063300353588879444"
+  },
+  "zhMissing": true,
+  "needsReview": [
+   "name",
+   "sum"
+  ],
+  "autoAccept": false,
+  "notCommercialSafe": false
  },
  {
   "id": "gi-459-blueprint-vs-render-split-object",
@@ -833,11 +1760,26 @@
   "name": "蓝图与实物对半",
   "en": "Blueprint vs Render Split Object",
   "sum": "物体左半是技术蓝图、右半是立体渲染，中缝带故障闪动。",
-  "prompt": "Pick {topic} and slice it in half vertically, the left side rendered as a detailed technical schematic blueprint with grid lines and annotations, the right side as a polished 3D model render, the center seam flickering and glitching where the two visual realities collide.",
+  "prompt": "Pick any object and slice it in half vertically, the left side rendered as a detailed technical schematic blueprint with grid lines and annotations, the right side as a polished 3D model render, the center seam flickering and glitching where the two visual realities collide.",
   "aspect": null,
   "by": "@iamaiistudio",
   "lic": "CC0-1.0",
-  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts"
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 459,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "../images/comparison_case106/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2067202108303311255"
+  },
+  "zhMissing": false,
+  "needsReview": [
+   "sum"
+  ],
+  "autoAccept": true,
+  "notCommercialSafe": false
  },
  {
   "id": "hd-fa-001",

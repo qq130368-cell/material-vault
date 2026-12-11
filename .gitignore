@@ -7,6 +7,7 @@ __pycache__/
 # backup snapshots produced by the sync pipeline
 *.bak
 *.bak.*
+*.preglroll
 
 # OS noise
 Thumbs.db
