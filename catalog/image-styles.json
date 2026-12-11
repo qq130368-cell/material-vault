@@ -79,7 +79,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -134,7 +134,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -161,7 +161,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -556,7 +556,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -583,7 +583,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1066,7 +1066,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1093,7 +1093,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1120,7 +1120,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1147,7 +1147,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1174,7 +1174,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1201,7 +1201,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1240,7 +1240,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1267,7 +1267,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1294,7 +1294,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1573,7 +1573,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1612,7 +1612,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1639,7 +1639,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -1778,7 +1778,7 @@
   "needsReview": [
    "sum"
   ],
-  "autoAccept": true,
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {

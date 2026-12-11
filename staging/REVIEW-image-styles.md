@@ -1,7 +1,7 @@
 # 待审核：image-styles
 
-生成时间：2026-12-12T01:26:06+08:00
-新增 **595** 条。这些条目已能自动生成 id/分类/英文名/许可，但缺中文名等人工字段（见「待补」列）。
+生成时间：2026-12-12T01:27:54+08:00
+新增 **698** 条。这些条目已能自动生成 id/分类/英文名/许可，但缺中文名等人工字段（见「待补」列）。
 
 补齐后执行 `python -m sync.sync --accept image`。
 
@@ -602,3 +602,106 @@
 | `gi-411-inner-signal-brand-poster-series` | 界面与社交媒体样机 | INNER SIGNAL Brand Poster Series | name,sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
 | `gi-412-industrial-packaging-design-sheet` | 界面与社交媒体样机 | Industrial Packaging Design Sheet | name,sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
 | `gi-414-skincare-ugc-storyboard-board` | 界面与社交媒体样机 | Skincare UGC Storyboard Board | name,sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-031-kv` | 广告创意 | 可口可乐百事雪碧品牌 KV 对比 | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-032-luxury-sneaker-editorial-grid` | 广告创意 | Luxury Sneaker Editorial Grid | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-033-wireless-earbuds-lifestyle-ad` | 广告创意 | Wireless Earbuds Lifestyle Ad | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-034-kinder-joy-swing-chair-scene` | 广告创意 | Kinder Joy Swing Chair Scene | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-035-invisible-shield-sunscreen-ad` | 广告创意 | Invisible Shield Sunscreen Ad | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-037-splash-liquid-logo-fashion-poster` | 广告创意 | SPLASH Liquid Logo Fashion Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-038-obsidian-coffee-brand-campaign` | 广告创意 | OBSIDIAN Coffee Brand Campaign | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-039-coconut-paradise-skincare-ad` | 广告创意 | Coconut Paradise Skincare Ad | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-041-grape-reveal-can-product-shot` | 广告创意 | Grape Reveal Can Product Shot | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-042-ray-ban-giant-aviator-ad` | 广告创意 | Ray-Ban Giant Aviator Ad | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-043-noir-elixir-perfume-ad` | 广告创意 | Noir Elixir Perfume Ad | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-044-fluorescent-foam-logo-hero` | 广告创意 | Fluorescent Foam Logo Hero | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-045-glossier-brand-world-collage` | 广告创意 | Glossier Brand World Collage | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-046-starkidz-cosmic-telescope-ad` | 广告创意 | STARKIDZ Cosmic Telescope Ad | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-047-monumental-timepiece-fashion-ad` | 广告创意 | Monumental Timepiece Fashion Ad | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-048-doodle-escape-studio-sprint` | 广告创意 | Doodle Escape Studio Sprint | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-049-metro-cctv-thriller-frame` | 广告创意 | Metro CCTV Thriller Frame | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md |
+| `gi-360-cozy-lifestyle-sticker-grid` | 角色与概念设计 | Cozy Lifestyle Sticker Grid | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-361-1990s-anime-rebel-portrait` | 角色与概念设计 | 1990s Anime Rebel Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-362-world-cup-bobblehead-figure` | 角色与概念设计 | World Cup Bobblehead Figure | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-370-3d-cg` | 角色与概念设计 | 雨中灵姬东方幻想 3D CG 角色 | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-371-surreal-cartoon-portrait-template` | 角色与概念设计 | Surreal Cartoon Portrait Template | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-372-korean-dance-motion-sheet` | 角色与概念设计 | Korean Dance Motion Sheet | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-373-luminant-archivist-character-poster` | 角色与概念设计 | Luminant Archivist Character Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-374-visual-novel-character-profile` | 角色与概念设计 | Visual Novel Character Profile | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-375-medieval-alchemist-character-sheet` | 角色与概念设计 | Medieval Alchemist Character Sheet | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-376-pixar-banana-hero-character` | 角色与概念设计 | Pixar Banana Hero Character | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-377-pastel-kawaii-animal-companions` | 角色与概念设计 | Pastel Kawaii Animal Companions | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-379-diamond-grillz-caricature-figure` | 角色与概念设计 | Diamond Grillz Caricature Figure | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md |
+| `gi-453-weightless-morning-storyboard` | 对比与社区示例 | Weightless Morning Storyboard | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md |
+| `gi-454-pretzel-maker-storyboard` | 对比与社区示例 | Pretzel Maker Storyboard | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md |
+| `gi-455-bird-nest-chair-concept-board` | 对比与社区示例 | Bird Nest Chair Concept Board | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md |
+| `gi-458-coin-math-editing-test` | 对比与社区示例 | Coin Math Editing Test | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md |
+| `gi-460-pergola-blueprint-build-split` | 对比与社区示例 | Pergola Blueprint Build Split | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md |
+| `gi-461-dog-bone-spacecraft-morph` | 对比与社区示例 | Dog Bone Spacecraft Morph | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md |
+| `gi-462-pencil-shaving-diorama-grid` | 对比与社区示例 | Pencil Shaving Diorama Grid | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md |
+| `gi-004-d-ner-commercial-food-photography-set` | 电商 | Döner Commercial Food Photography Set | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ecommerce.md |
+| `gi-013-floral-serum-product-shot` | 电商 | Floral Serum Product Shot | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ecommerce.md |
+| `gi-014-ingredient-callout-ice-cream-ad` | 电商 | Ingredient Callout Ice Cream Ad | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ecommerce.md |
+| `gi-015-spicy-chili-chutney-product-shot` | 电商 | Spicy Chili Chutney Product Shot | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ecommerce.md |
+| `gi-429-volt-rush-citrus-burst` | 电商 | VOLT Rush Citrus Burst | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ecommerce.md |
+| `gi-050-monochrome-studio-portrait-grid` | 人像与摄影 | Monochrome Studio Portrait Grid | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-051-coastal-daydream-film-portrait` | 人像与摄影 | Coastal Daydream Film Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-079-fashion-blueprint-editorial-sheet` | 人像与摄影 | Fashion Blueprint Editorial Sheet | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-080-joyful-street-portrait-with-drink` | 人像与摄影 | Joyful Street Portrait with Drink | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-081-portrait-collage-film-strip-poster` | 人像与摄影 | Portrait Collage Film Strip Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-084-travel-selfie-portrait-reference` | 人像与摄影 | Travel Selfie Portrait Reference | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-085-ultra-realistic-phone-style-portrait` | 人像与摄影 | Ultra-Realistic Phone-Style Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-160-stylish-woman-outside-cozy-caf-portrait` | 人像与摄影 | Stylish Woman Outside Cozy Café Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-174-needle-felted-wool-miniature` | 人像与摄影 | Needle-Felted Wool Miniature | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-175-airy-japanese-window-portrait` | 人像与摄影 | Airy Japanese Window Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-176-park-bench-iced-coffee-portrait` | 人像与摄影 | Park Bench Iced Coffee Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-177-curtain-bang-close-up-portrait` | 人像与摄影 | Curtain Bang Close-Up Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-178-cyborg-prosthetic-close-up` | 人像与摄影 | Cyborg Prosthetic Close-Up | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-179-mediterranean-alley-sunlit-portrait` | 人像与摄影 | Mediterranean Alley Sunlit Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-180-toy-camera-balcony-candid` | 人像与摄影 | Toy Camera Balcony Candid | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-185-top-down-aerial-studio-portrait` | 人像与摄影 | Top-Down Aerial Studio Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-186-forced-perspective-sneaker-portrait` | 人像与摄影 | Forced-Perspective Sneaker Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-187-cloud-bloom-editorial-portrait` | 人像与摄影 | Cloud-Bloom Editorial Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-188-fujifilm-couple-portrait` | 人像与摄影 | Fujifilm Couple Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-189-lantern-hiker-studio-portrait` | 人像与摄影 | Lantern Hiker Studio Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-356-moody-gq-beach-cover` | 人像与摄影 | Moody GQ Beach Cover | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-357-chrome-visor-side-profile` | 人像与摄影 | Chrome Visor Side Profile | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/portrait.md |
+| `gi-190-samsung-galaxy-s25-infographic-poster` | 海报与插画 | Samsung Galaxy S25 Infographic Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-191-graffiti-breakthrough-poster` | 海报与插画 | Graffiti Breakthrough Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-193-tea-estate-storybook-collage` | 海报与插画 | Tea Estate Storybook Collage | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-219-3d-cg` | 海报与插画 | 星河入梦 3D CG 插画 | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-230-vintage-1960s-beer-ad-poster` | 海报与插画 | Vintage 1960s Beer Ad Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-232-viral-food-infographic-poster` | 海报与插画 | Viral Food Infographic Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-234-physics-infographic-code-prompt` | 海报与插画 | Physics Infographic Code Prompt | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-324-sony-a7-exploded-diagram` | 海报与插画 | Sony A7 Exploded Diagram | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-325-biomechanical-organ-product-render` | 海报与插画 | Biomechanical Organ Product Render | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-326-solar-storm-wpa-poster` | 海报与插画 | Solar Storm WPA Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-330-blockbuster-action-movie-shot` | 海报与插画 | Blockbuster Action Movie Shot | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-331-editorial-ink-illustration-template` | 海报与插画 | Editorial Ink Illustration Template | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-332-isometric-landmark-diorama` | 海报与插画 | Isometric Landmark Diorama | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-333-wind-up-miniature-world` | 海报与插画 | Wind-Up Miniature World | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-334-jellyfish-city-above-the-dunes` | 海报与插画 | Jellyfish City Above the Dunes | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-335-tilt-shift-city-map-travel-poster` | 海报与插画 | Tilt-Shift City Map Travel Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-336-ai-music-bootcamp-event-poster` | 海报与插画 | AI Music Bootcamp Event Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-340-lion-camel-ridge-demon-court` | 海报与插画 | Lion-Camel Ridge Demon Court | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-341-moscow-swiss-editorial-poster` | 海报与插画 | Moscow Swiss Editorial Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-342-whispers-in-the-crowd-poster` | 海报与插画 | Whispers in the Crowd Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-343-red-dress-editorial-portrait` | 海报与插画 | Red Dress Editorial Portrait | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-344-golden-halo-fashion-poster` | 海报与插画 | Golden Halo Fashion Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-350-isometric-machine-cutaway-diorama` | 海报与插画 | Isometric Machine Cutaway Diorama | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-351-cozy-japanese-lifestyle-illustration` | 海报与插画 | Cozy Japanese Lifestyle Illustration | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-352-guangzhou-silk-ribbon-poster` | 海报与插画 | Guangzhou Silk Ribbon Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-353-ronaldo-topographic-poster` | 海报与插画 | Ronaldo Topographic Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-358-watercolor-summer-city-romance` | 海报与插画 | Watercolor Summer City Romance | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-359-cmyk-ronaldo-collector-poster` | 海报与插画 | CMYK Ronaldo Collector Poster | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/poster.md |
+| `gi-416-colored-pencil-photo-transformation` | 界面与社交媒体样机 | Colored Pencil Photo Transformation | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-417-mascot-brand-identity-sheet` | 界面与社交媒体样机 | Mascot Brand Identity Sheet | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-418-architectural-product-catalog-page` | 界面与社交媒体样机 | Architectural Product Catalog Page | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-419-the-king-still-breathes-masthead` | 界面与社交媒体样机 | The King Still Breathes Masthead | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-420-douyin-livestream-screenshot` | 界面与社交媒体样机 | Douyin Livestream Screenshot | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-421-ar-grocery-overlay-pov` | 界面与社交媒体样机 | AR Grocery Overlay POV | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-423-scandinavian-cookbook-recipe-spread` | 界面与社交媒体样机 | Scandinavian Cookbook Recipe Spread | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-424-modular-brand-icon-system` | 界面与社交媒体样机 | Modular Brand Icon System | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-425-expedition-planning-command-board` | 界面与社交媒体样机 | Expedition Planning Command Board | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-426-livestream-commerce-ui-mockup` | 界面与社交媒体样机 | Livestream Commerce UI Mockup | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-428-nine-frame-product-campaign` | 界面与社交媒体样机 | Nine-Frame Product Campaign | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |
+| `gi-431-nostalgic-memory-grid-layout` | 界面与社交媒体样机 | Nostalgic Memory Grid Layout | sum | https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ui.md |

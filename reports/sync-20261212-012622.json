@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-12T01:26:22+08:00",
+ "results": [
+  {
+   "source": "shotcraft",
+   "dataset": "motions",
+   "upstreamSha": "",
+   "checked": true
+  },
+  {
+   "source": "gongnyang",
+   "dataset": "motion-styles",
+   "upstreamSha": null,
+   "upstreamSize": null,
+   "checked": true
+  },
+  {
+   "source": "evo",
+   "dataset": "image-styles",
+   "upstreamSha": "",
+   "checked": true
+  },
+  {
+   "source": "lemomo",
+   "dataset": "make",
+   "upstreamSha": "",
+   "checked": true
+  },
+  {
+   "source": "handraw",
+   "dataset": "image-styles",
+   "upstreamSha": null,
+   "upstreamSize": null,
+   "checked": true
+  },
+  {
+   "source": "guanmo",
+   "dataset": "video-cases",
+   "upstreamSha": null,
+   "upstreamSize": null,
+   "checked": true
+  }
+ ]
+}
