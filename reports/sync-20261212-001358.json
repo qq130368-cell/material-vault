@@ -1,0 +1,21 @@
+{
+ "at": "2026-12-12T00:13:58+08:00",
+ "results": [
+  {
+   "accept": "image-styles",
+   "error": "91 条仍缺 name，先补齐或加 --force",
+   "ids": [
+    "hd-fb-035",
+    "hd-fb-036",
+    "hd-fb-037",
+    "hd-fb-038",
+    "hd-fb-039",
+    "hd-fb-040",
+    "hd-fb-041",
+    "hd-fb-042",
+    "hd-fb-043",
+    "hd-fb-044"
+   ]
+  }
+ ]
+}

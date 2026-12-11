@@ -1,0 +1,103 @@
+name: sync-materials
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "忽略条数骤降护栏"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-materials
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MATERIALS_GH_TOKEN: ${{ secrets.MATERIALS_GH_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 同步并重建 manifest
+        run: |
+          set -e
+          EXTRA=""
+          if [ "${{ inputs.force }}" = "true" ]; then EXTRA="--force"; fi
+          python -m sync.sync --all --manifest $EXTRA
+
+      - name: 产物护栏
+        run: |
+          set -e
+          python - <<'PY'
+          import json, os, sys
+          bad = []
+          for f in ("image-styles","motion-styles","motions","make","video-cases"):
+              p = f"catalog/{f}.json"
+              if not os.path.isfile(p):
+                  bad.append(f"{f}: 文件缺失"); continue
+              d = json.load(open(p, encoding="utf-8"))
+              recs = d.get("cards") if isinstance(d, dict) else d
+              if not recs: bad.append(f"{f}: 空数组")
+              if any(not r.get("id") for r in recs): bad.append(f"{f}: 存在空 id")
+          m = json.load(open("manifest.json", encoding="utf-8")) if os.path.isfile("manifest.json") else {}
+          if not m.get("datasets"): bad.append("manifest: 无数据集")
+          print("护栏通过" if not bad else "护栏失败: " + "; ".join(bad))
+          sys.exit(1 if bad else 0)
+          PY
+
+      - name: 提交（有待审条目则开 PR，否则直接入 main）
+        run: |
+          set -e
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+            echo "无变更，跳过"; exit 0
+          fi
+          git config user.name "materials-bot"
+          git config user.email "materials-bot@users.noreply.github.com"
+          PENDING=$(ls staging/REVIEW-*.md 2>/dev/null || true)
+          if [ -n "$PENDING" ]; then
+            BRANCH="sync/review-$(date +%Y%m%d-%H%M)"
+            git checkout -b "$BRANCH"
+            git add -A && git commit -m "sync: 素材库增量更新，含待审核条目"
+            git push origin "$BRANCH"
+            {
+              echo "自动同步产出，新增条目缺中文名，需人工补齐后再合并。"
+              echo
+              cat staging/REVIEW-*.md
+            } > .pr-body.md
+            gh pr create --base main --head "$BRANCH" \
+              --title "素材库同步（需审核）：$(date +%F)" \
+              --body-file .pr-body.md
+          else
+            git add -A
+            git commit -m "sync: 素材库增量更新 $(date +%F)"
+            git push origin HEAD:main
+          fi
+
+      - name: 摘要
+        if: always()
+        run: |
+          ls -1 reports/ 2>/dev/null | tail -1 || true
+          python -c "
+import json,glob
+f=sorted(glob.glob('reports/sync-*.json'))
+if f:
+    d=json.load(open(f[-1],encoding='utf-8'))
+    for r in d['results']:
+        print(r.get('source'), '→', r.get('dataset'), '新增', r.get('added'), '变更', r.get('updated'))
+" || true

@@ -1,0 +1,19 @@
+# runtime caches / probes (machine-local, never shared)
+.cache/
+.probe/
+__pycache__/
+*.py[cod]
+
+# backup snapshots produced by the sync pipeline
+*.bak
+*.bak.*
+
+# OS noise
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# local env
+.env
+.venv/
+venv/
