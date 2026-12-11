@@ -107,11 +107,4 @@ jobs:
         if: always()
         run: |
           ls -1 reports/ 2>/dev/null | tail -1 || true
-          python -c "
-import json,glob
-f=sorted(glob.glob('reports/sync-*.json'))
-if f:
-    d=json.load(open(f[-1],encoding='utf-8'))
-    for r in d['results']:
-        print(r.get('source'), '→', r.get('dataset'), '新增', r.get('added'), '变更', r.get('updated'))
-" || true
+          python -c "import json,glob;fs=sorted(glob.glob('reports/sync-*.json'));d=json.load(open(fs[-1],encoding='utf-8')) if fs else {'results':[]};[print(r.get('source'),r.get('dataset'),r.get('added'),r.get('updated')) for r in d['results']]" || true
