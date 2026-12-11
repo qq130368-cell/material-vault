@@ -4886,15 +4886,11 @@
    "asset": "effects/blinds-reveal/clip.mp4",
    "poster": "effects/blinds-reveal/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -4945,15 +4941,11 @@
    "asset": "effects/blur-reveal/clip.mp4",
    "poster": "effects/blur-reveal/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5004,15 +4996,11 @@
    "asset": "effects/fade-slide/clip.mp4",
    "poster": "effects/fade-slide/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5055,15 +5043,11 @@
    "asset": "effects/flip-reveal/clip.mp4",
    "poster": "effects/flip-reveal/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5114,15 +5098,11 @@
    "asset": "effects/scale-pop/clip.mp4",
    "poster": "effects/scale-pop/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5161,15 +5141,11 @@
    "asset": "effects/circumscribe/clip.mp4",
    "poster": "effects/circumscribe/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5212,15 +5188,11 @@
    "asset": "effects/kinetic-type-sweep/clip.mp4",
    "poster": "effects/kinetic-type-sweep/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5271,15 +5243,11 @@
    "asset": "effects/blur-dissolve/clip.mp4",
    "poster": "effects/blur-dissolve/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5330,15 +5298,11 @@
    "asset": "effects/flash-transition/clip.mp4",
    "poster": "effects/flash-transition/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5389,15 +5353,11 @@
    "asset": "effects/scale-swap/clip.mp4",
    "poster": "effects/scale-swap/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5448,15 +5408,11 @@
    "asset": "effects/grid-flip/clip.mp4",
    "poster": "effects/grid-flip/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5495,15 +5451,11 @@
    "asset": "effects/morph-match-cut/clip.mp4",
    "poster": "effects/morph-match-cut/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5554,15 +5506,11 @@
    "asset": "effects/noise-dissolve/clip.mp4",
    "poster": "effects/noise-dissolve/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5601,15 +5549,11 @@
    "asset": "effects/shader-wipe/clip.mp4",
    "poster": "effects/shader-wipe/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5652,15 +5596,11 @@
    "asset": "effects/zoom-wipe/clip.mp4",
    "poster": "effects/zoom-wipe/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5699,15 +5639,11 @@
    "asset": "effects/giant-mask-reveal/clip.mp4",
    "poster": "effects/giant-mask-reveal/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5750,15 +5686,11 @@
    "asset": "effects/bar-chart-race/clip.mp4",
    "poster": "effects/bar-chart-race/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5809,15 +5741,11 @@
    "asset": "effects/progress-ring/clip.mp4",
    "poster": "effects/progress-ring/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5864,15 +5792,11 @@
    "asset": "effects/radar-morph/clip.mp4",
    "poster": "effects/radar-morph/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5911,15 +5835,11 @@
    "asset": "effects/stacked-grouped-transition/clip.mp4",
    "poster": "effects/stacked-grouped-transition/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -5958,15 +5878,11 @@
    "asset": "effects/waterfall-accumulation/clip.mp4",
    "poster": "effects/waterfall-accumulation/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6017,15 +5933,11 @@
    "asset": "effects/accordion-expand/clip.mp4",
    "poster": "effects/accordion-expand/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6076,15 +5988,11 @@
    "asset": "effects/chat-thread/clip.mp4",
    "poster": "effects/chat-thread/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6135,15 +6043,11 @@
    "asset": "effects/drag-and-drop/clip.mp4",
    "poster": "effects/drag-and-drop/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6194,15 +6098,11 @@
    "asset": "effects/layout-reflow/clip.mp4",
    "poster": "effects/layout-reflow/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6253,15 +6153,11 @@
    "asset": "effects/modal-lift/clip.mp4",
    "poster": "effects/modal-lift/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6312,15 +6208,11 @@
    "asset": "effects/graph-build/clip.mp4",
    "poster": "effects/graph-build/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6355,15 +6247,11 @@
    "asset": "effects/sequence-message-draw/clip.mp4",
    "poster": "effects/sequence-message-draw/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6398,15 +6286,11 @@
    "asset": "effects/source-result-mapping/clip.mp4",
    "poster": "effects/source-result-mapping/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6457,15 +6341,11 @@
    "asset": "effects/state-transition-walk/clip.mp4",
    "poster": "effects/state-transition-walk/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6500,15 +6380,11 @@
    "asset": "effects/vector-tip-to-tail/clip.mp4",
    "poster": "effects/vector-tip-to-tail/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6559,15 +6435,11 @@
    "asset": "effects/piece-assembly/clip.mp4",
    "poster": "effects/piece-assembly/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6630,15 +6502,11 @@
    "asset": "effects/outline-then-fill/clip.mp4",
    "poster": "effects/outline-then-fill/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6685,15 +6553,11 @@
    "asset": "effects/light-sweep/clip.mp4",
    "poster": "effects/light-sweep/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6728,15 +6592,11 @@
    "asset": "effects/particle-image-reveal/clip.mp4",
    "poster": "effects/particle-image-reveal/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6775,15 +6635,11 @@
    "asset": "effects/particle-assemble/clip.mp4",
    "poster": "effects/particle-assemble/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6818,15 +6674,11 @@
    "asset": "effects/card-flip-stack/clip.mp4",
    "poster": "effects/card-flip-stack/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6869,15 +6721,11 @@
    "asset": "effects/coverflow/clip.mp4",
    "poster": "effects/coverflow/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6916,15 +6764,11 @@
    "asset": "effects/arc-spinner/clip.mp4",
    "poster": "effects/arc-spinner/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -6975,15 +6819,11 @@
    "asset": "effects/loading-dots/clip.mp4",
    "poster": "effects/loading-dots/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -7046,15 +6886,11 @@
    "asset": "effects/marquee/clip.mp4",
    "poster": "effects/marquee/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -7105,15 +6941,11 @@
    "asset": "effects/ripple-rings/clip.mp4",
    "poster": "effects/ripple-rings/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -7164,15 +6996,11 @@
    "asset": "effects/caption-takeover/clip.mp4",
    "poster": "effects/caption-takeover/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -7223,15 +7051,11 @@
    "asset": "effects/karaoke-caption/clip.mp4",
    "poster": "effects/karaoke-caption/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  },
  {
@@ -7270,15 +7094,11 @@
    "asset": "effects/word-pop-caption/clip.mp4",
    "poster": "effects/word-pop-caption/poster.jpg"
   },
-  "zhMissing": false,
-  "needsReview": [],
-  "autoAccept": false,
-  "_keep": [
-   "name",
-   "sum",
-   "refs",
-   "how"
+  "zhMissing": true,
+  "needsReview": [
+   "name"
   ],
+  "autoAccept": false,
   "notCommercialSafe": false
  }
 ]
