@@ -1,0 +1,46 @@
+id	cat	en	name	sum	hint
+aim-blinds-reveal	入场与出场	Blinds Reveal			Staggered strips open to assemble a complete image.
+aim-blur-reveal	入场与出场	Blur Reveal			Blurred text or imagery resolves into sharp focus.
+aim-fade-slide	入场与出场	Fade Slide			An element fades in while sliding into position.
+aim-flip-reveal	入场与出场	Flip Reveal			An edge-on element rotates around a 3D axis to face the viewer.
+aim-scale-pop	入场与出场	Scale Pop			An element grows from a small scale to its final size.
+aim-circumscribe	强调与注意	Circumscribe			A circle or rectangle is drawn around a target and then erased.
+aim-kinetic-type-sweep	文字排版	Kinetic Type Sweep			Three lines of 200px+ serif type sweep across the frame in opposite directions at differen
+aim-blur-dissolve	转场与剪辑	Blur Dissolve			Two scenes overlap while blurred, swap, and the new scene sharpens back into focus.
+aim-flash-transition	转场与剪辑	Flash Transition			A white flash covers the frame, the scene changes at the peak, and brightness recovers.
+aim-scale-swap	转场与剪辑	Scale Swap			The old element shrinks toward a pivot while the new one grows in to take its place.
+aim-grid-flip	转场与剪辑	Grid Flip			Rectangular tiles cut from the scene flip in sequence to reveal the next scene on their ba
+aim-morph-match-cut	转场与剪辑	Morph Match Cut			A vermilion circle hard-cuts to a serif letter O at the same position and size, then the O
+aim-noise-dissolve	转场与剪辑	Noise Dissolve Transition			Pixels whose noise value falls below the progress disappear first, so blotchy holes spread
+aim-shader-wipe	转场与剪辑	Shader Directional Warp Wipe			A soft, bent diagonal edge sweeps across the frame while both plates near the edge stretch
+aim-zoom-wipe	转场与剪辑	Zoom Wipe			Mid-zoom on the center, a straight edge moves across the frame and reveals the new scene.
+aim-giant-mask-reveal	虚拟镜头	Giant Mask Reveal			A frame-filling 939 acts as a window onto an editorial world, and the camera dives into a 
+aim-bar-chart-race	数据动画	Bar Chart Race			Bar lengths and vertical ranks interpolate between time steps.
+aim-progress-ring	数据动画	Progress Ring			A circular stroke fills to a target ratio with a synchronized label.
+aim-radar-morph	数据动画	Radar Chart Morph			Vertices move along fixed radial axes to form or update a radar profile.
+aim-stacked-grouped-transition	数据动画	Stacked-to-grouped Transition			Stacked segments spread sideways, then move onto a shared baseline.
+aim-waterfall-accumulation	数据动画	Waterfall Accumulation			Change bars appear from the preceding cumulative endpoint until a total bar is reached.
+aim-accordion-expand	界面演示	Accordion Expansion			A panel expands from a fixed edge while adjacent content moves aside.
+aim-chat-thread	界面演示	Chat Thread			Messages appear in sequence while the previous conversation shifts upward.
+aim-drag-and-drop	界面演示	Drag and Drop			Lift a translucent copy, carry it with the cursor, and settle it in a new slot.
+aim-layout-reflow	界面演示	Layout Reflow			Elements retain their identity as a layout changes position and size.
+aim-modal-lift	界面演示	Modal Lift			A dialog rises into focus as the backdrop dims.
+aim-graph-build	原理图解	Node-link Build			Reveal eight service nodes before their connecting edges.
+aim-sequence-message-draw	原理图解	Sequence Message Draw			Message arrows draw between actors in chronological order, highlighting each receiver.
+aim-source-result-mapping	原理图解	Source-to-result Mapping			The source remains visible as transformed code appears with linked corresponding tokens.
+aim-state-transition-walk	原理图解	State Transition Walk			A signal moves to the next node, which becomes the active state.
+aim-vector-tip-to-tail	原理图解	Vector Tip-to-tail Construction			Component vectors extend in sequence, then join tip to tail to form a resultant.
+aim-piece-assembly	图形与路径	Piece Assembly			Loose shapes move and rotate until they lock into a single logo or a gap-free arrangement.
+aim-outline-then-fill	图形与路径	Outline Then Fill			The outline or wireframe appears first, then the interior surfaces and color fill in.
+aim-light-sweep	纹理与画面风格	Light Sweep			A tilted band of light passes once through a giant number and title, only inside the glyph
+aim-particle-image-reveal	粒子与生成	Particle image reveal			Scattered particles gather into the shape and color of an image and reveal it.
+aim-particle-assemble	粒子与生成	Particle Scatter & Assemble			Hundreds of particles floating across the frame fly in and assemble into one large number.
+aim-card-flip-stack	三维与景深	3D Card Flip Stack			Five overlapping paper sheets flip in sequence and stack behind a frontal final card.
+aim-coverflow	三维与景深	Coverflow			Cards travel along a curved arrangement: the center card faces front and large, side cards
+aim-arc-spinner	循环与氛围	Arc Spinner			A rotating arc alternately lengthens and shortens.
+aim-loading-dots	循环与氛围	Loading Dots			Dots bounce or pulse with staggered phases.
+aim-marquee	循环与氛围	Marquee			Duplicated content flows continuously across the viewport.
+aim-ripple-rings	循环与氛围	Ripple Rings			Concentric rings expand and fade from a shared center.
+aim-caption-takeover	字幕与落款	Caption Takeover			The usual caption line swaps for a huge full-frame title for one beat, then returns to the
+aim-karaoke-caption	字幕与落款	Karaoke Caption			The caption line stays put while only the color or pill background of the spoken word move
+aim-word-pop-caption	字幕与落款	Word Pop Caption			Each spoken word pops in turn to form short caption groups.

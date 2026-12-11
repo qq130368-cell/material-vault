@@ -9650,5 +9650,2905 @@
   "zhMissing": false,
   "needsReview": [],
   "notCommercialSafe": false
+ },
+ {
+  "id": "gi-017-luxury-chronograph-watch-ad",
+  "cat": "广告创意",
+  "name": "腕表暗棚广告",
+  "en": "Luxury Chronograph Watch Ad",
+  "sum": "赛车风机械计时码表立在暗棚，硬光切出金属冷边。",
+  "prompt": "A dramatic luxury product advertising image for a motorsport-inspired chronograph wristwatch in a dark studio. Center-left foreground, show a single stainless steel chronograph watch standing upright at a slight three-quarter angle, with a black dial, two red-accent subdials, slim silver hour markers, a tachymeter bezel, and visible crown and pushers on the right side. The watch has a black leather strap with bold red stitching along both edges and a sporty premium finish. To the right of the watch, place one black square presentation box slightly behind it, textured like leather, with red stitching around the lid and a silver embossed eye-shaped logo above the text “NESS STUDIO” and smaller red text “TRACK SURFACE.” At the top center of the composition, add the same silver eye logo with the words “NESS STUDIO” and smaller “BY NICOLAS.” Across the background, place one oversized blurred word, {argument name=\"headline text\" default=\"PRECISION\"}, in large gray capital letters spanning nearly the full width. The scene is set against a deep black background with cinematic red and white horizontal light streaks crossing behind the products from left to right, suggesting speed and racetrack energy. Use a glossy wet ground plane with reflective texture, catching red highlights and mirrorlike reflections beneath the watch and box. At the bottom center, add the text “CHRONOGRAPH SERIES” in clean white spaced capitals with thin red horizontal lines extending on both sides, and below it smaller red capitals reading {argument name=\"tagline text\" default=\"ALSACE MADE\"}. Color palette: black, charcoal gray, silver steel, vivid racing red, and a touch of white. Lighting should be high-contrast and premium, with crisp specular highlights on the metal case, subtle soft fill on the box, and moody shadows. Overall style: ultra-polished commercial product photography, luxury watch campaign, sharp focus on the products, sleek branding, high-end automotive aesthetic.",
+  "aspect": null,
+  "by": "@AlwaveNazca",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 17,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case144/output.jpg",
+   "tweet": "https://x.com/AlwaveNazca/status/2048147643809865950"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-018-luxury-chocolate-campaign-system",
+  "cat": "广告创意",
+  "name": "巧克力礼盒广告",
+  "en": "Luxury chocolate campaign system",
+  "sum": "方形高端巧克力广告，暗底金字，礼盒居中带丝带。",
+  "prompt": "Create a premium, square (1:1) product advertisement for a fictional luxury chocolate brand called Noirvelle Chocolat, inspired by high-end chocolate brands. The ad should feel like a high-end editorial campaign, combining luxury food photography, refined packaging design, and cinematic lighting. Use matte black wrapper, subtle gold foil, elegant serif typography, and realistic product rendering. Generate flavor variants such as Blood Orange Noir, Salted Pistachio Muse, and Raspberry Ember with distinct mood, color palette, ingredients, headline, and supporting copy. Keep the chocolate bar as hero centerpiece with subtle reflections, shallow depth of field, luxury minimalism, and a small CTA: “Shop the drop.”",
+  "aspect": null,
+  "by": "@SPEEDAI07",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 18,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case169/output.jpg",
+   "tweet": "https://x.com/SPEEDAI07/status/2049459155086500321"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-020-luxury-fragrance-campaign-portrait",
+  "cat": "广告创意",
+  "name": "香水肖像海报",
+  "en": "Luxury Fragrance Campaign Portrait",
+  "sum": "把上传肖像调成暗调电影感香氛海报。",
+  "prompt": "Transform the uploaded portrait into a luxurious cinematic fragrance poster inspired by the dark seductive elegance of a high-fashion perfume campaign. Preserve her exact facial features, warm skin tone, confident expression, wavy brunette hair, and recognizable identity. Style her as a mysterious femme fatale with soft glossy lips, luminous skin, subtle smoky eyes, and an intense captivating gaze.\n\nDress her in a black satin slip dress with delicate lace trim and a glamorous faux fur wrap slipping off her shoulders. Place her inside a moody Parisian-inspired luxury interior with black reflective walls, gold rim lighting, deep shadows, cinematic contrast, and sensual ambient lighting. Add elegant reflections and depth for a premium editorial look.\n\nInclude a sleek black perfume bottle inspired by a luxury noir fragrance aesthetic near the foreground. Use refined minimalist typography in a luxury fashion-ad style with dramatic spacing and premium composition. Add a tagline such as: “She doesn’t follow. She leaves a trace.”\n\nThe overall mood should feel seductive, mysterious, powerful, feminine, cinematic, timeless, and ultra-luxurious — like a Chanel Coco Noir campaign directed by a Hollywood cinematographer. High detail, photorealistic skin texture, glossy highlights, rich blacks, warm gold accents, magazine-quality fashion photography, 8K luxury editorial finish.",
+  "aspect": null,
+  "by": "@amynys",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 20,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case174/output.jpg",
+   "tweet": "https://x.com/amynys/status/2054340951678587051"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-021-berry-splash-cafe-campaign",
+  "cat": "广告创意",
+  "name": "浆果饮品咖啡馆广告",
+  "en": "Berry Splash Cafe Campaign",
+  "sum": "亮粉西装女子坐在缤纷咖啡馆，浆果饮品置于桌面前景。",
+  "prompt": "Prompt 1:\nCreate a vibrant lifestyle food ad set inside a colorful, trendy cafe. Show a smiling woman in a bright hot pink blazer seated at a wooden table, lifting a spoon as she eats an acai berry bowl topped with strawberries, blueberries, banana slices, and granola. Keep a clearly branded \"Berry Loud\" jar on the table. Add playful retro cream bubble-letter typography that reads \"BERRY LOUD\". Use a tropical cafe interior with hanging plants, warm natural sunlight, a cheerful mood, a bold pink-and-teal palette, shallow depth of field, cinematic food-photography realism, high detail, and a polished commercial campaign finish. Format: vertical 9:16. Quality: ultra realistic, 4k.\n\nPrompt 2:\nCreate a dynamic food product advertisement for \"Berry Loud\" mixed berry blend. Feature an acai smoothie bowl overflowing with strawberries, raspberries, blueberries, blackberries, banana slices, and granola. Surround it with dramatic berry juice splashes and floating fruit frozen midair. Place a branded jar next to the bowl. Use a vivid hot pink background and large retro cream typography that says \"NEW DROP BERRY LOUD\". Keep the lighting glossy, the composition energetic, the colors vibrant, the textures ultra detailed, and the overall look like a polished studio-shot commercial poster with hyper-realistic food photography and splash-effect motion. Format: vertical 9:16. Quality: 4k.",
+  "aspect": null,
+  "by": "@iamaiistudio",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 21,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case175/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2054248552294158350"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-022-fast-food-hero-poster",
+  "cat": "广告创意",
+  "name": "汉堡英雄海报",
+  "en": "Fast Food Hero Poster",
+  "sum": "9:16 竖构图，炭烤黑堡堆成高塔，烟雾与碎屑环绕。",
+  "prompt": "A cinematic 9:16 vertical composition featuring a gourmet \"Smokey Obsidian\" burger.\nWHAT: A towering burger with a charcoal brioche bun, thick Wagyu beef patty with visible sear marks, melting aged gruyère dripping like lava, and crispy maple-glazed bacon.\nFEEL: An atmosphere of \"Urban Indulgence.\" Dark, moody lighting with a single warm amber spotlight. Wisps of real hickory smoke curl around the bun. The texture is hyper-realistic you can see the salt crystals on the crust and the moisture on the heirloom tomato.\nSHOW: The burger is captured in a \"deconstructed gravity\" moment the top bun is slightly hovering, revealing the internal layers of house-made aioli and pickled red onions.\nTYPOGRAPHY: Integration of ultra-bold, distressed sans-serif typeface overlapping the bottom third of the frame. The text reads \"DEFY GRAVITY\" in a raw, concrete-texture finish.\nTECHNICAL: 4k resolution, macro photography style, shallow depth of field, neon-noir color grading (deep blacks, warm ambers, and subtle teal highlights).",
+  "aspect": null,
+  "by": "@ShamsAmin56",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 22,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case176/output.jpg",
+   "tweet": "https://x.com/ShamsAmin56/status/2054238324198625780"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-023-matcha-granola-ad-poster",
+  "cat": "广告创意",
+  "name": "抹茶麦片广告",
+  "en": "Matcha Granola Ad Poster",
+  "sum": "麦片碗居中，抹茶粉飞散，晨光通透的健康食品海报。",
+  "prompt": "(Matcha Granola Ad)\n\nUltra-realistic premium food advertisement poster for a healthy breakfast granola brand, centered matte pouch packaging labeled “Matcha Oat Granola”, green monochrome aesthetic, flat lay composition, soft studio lighting, vibrant matcha green background, surrounded by kiwi slices, almonds, oats, chia seeds, matcha powder bowl, granola bowls, scattered ingredients, clean modern typography headline “SUPERFOOD MORNING BOWL”, handwritten annotation arrows with wellness benefits, luxury organic branding, natural shadows, high-end commercial food photography, minimal yet detailed layout, symmetrical composition, sharp focus, Instagram ad style, 8k detail, healthy lifestyle marketing design.\n\nPrompt : (Berry Yogurt Cereal Ad)\n\nHigh-end commercial breakfast cereal advertisement, pastel pink aesthetic with centered standing pouch packaging labeled “Berry Yogurt Crunch Cereal”, surrounded by strawberries, blueberries, yogurt bowls, milk jug, crunchy granola, scattered berries and grains, soft natural lighting, vibrant fresh mood, modern bold typography headline “START FRESH EVERY MORNING”, handwritten callout arrows and benefit text, realistic food textures, luxury supermarket packaging design, clean flat lay composition, soft shadows, premium branding, glossy vibrant colors, ultra-detailed food photography, Instagram/Facebook ad campaign style, healthy breakfast concept, 8k realistic render.\n\nPrompt : (Chocolate Protein Muesli Ad)\n\nPremium protein breakfast food advertisement poster featuring centered pouch package labeled “Chocolate Protein Muesli”, rich brown monochrome theme, surrounded by dark chocolate chunks, almonds, oats, banana slices, milk jug, muesli bowls, scattered ingredients, dramatic warm studio lighting, bold modern headline typography “HIGH PROTEIN BREAKFAST FUEL”, handwritten annotation arrows highlighting benefits, luxury fitness breakfast branding, realistic textures, symmetrical flat lay composition, high-end commercial food photography, strong contrast, healthy energy concept, clean packaging mockup design, ultra-realistic 8k advertising render, cinematic food styling.",
+  "aspect": null,
+  "by": "@Sairah_0",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 23,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case177/output.jpg",
+   "tweet": "https://x.com/Sairah_0/status/2054111354202779672"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-024-tropical-product-ad-poster",
+  "cat": "广告创意",
+  "name": "热带产品广告",
+  "en": "Tropical Product Ad Poster",
+  "sum": "高饱和热带植物与色彩背景衬托产品，复古商业海报感。",
+  "prompt": "GPT Image 2 Prompt Create a creative commercial advertising poster for [PRODUCT NAME], a [PRODUCT TYPE], inspired by vibrant tropical product campaigns. Place the product as a large hero object on the center-right with realistic glossy reflections, sharp label details, and premium lighting. Add a stylish model sitting beside or slightly in front of the product, naturally interacting with it by [MODEL ACTION]. The model should look [MOOD], wearing [OUTFIT STYLE], and should not cover the product label.",
+  "aspect": null,
+  "by": "@AIwithAliya",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 24,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case178/output.jpg",
+   "tweet": "https://x.com/AIwithAliya/status/2054553101236080714"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-025-foam-clogs-ad-poster",
+  "cat": "广告创意",
+  "name": "洞洞鞋广告",
+  "en": "Foam Clogs Ad Poster",
+  "sum": "4:5 竖版，洞洞鞋居中，纯净底色与柔光突出鞋面细节。",
+  "prompt": "Create a premium vertical 4:5 commercial advertising poster for perforated foam clogs, making the shoes visually central, clean, and instantly legible. Use the uploaded portrait photo only for the woman’s appearance and hairstyle so the final result keeps a similar identity. Preserve face shape, facial features, hairstyle, skin tone, body proportion, and overall temperament only; do not copy the original expression, clothing, background, lighting, or pose. Style her in refined modern summer campaign wardrobe with effortless premium casual energy. Composition: a confident lifestyle fashion portrait with the woman seated or stepping forward in an airy sunlit architectural setting, the clogs clearly visible in the foreground and on-foot, showing their rounded shape, ventilation holes, heel strap, soft matte foam texture, and lightweight comfort. Atmosphere: elevated urban resort, fresh air, clean shadows, soft natural daylight, polished commercial photography, subtle water or glass reflections, crisp product detail, realistic skin texture, premium but approachable. Poster headline: “STEP INTO AIR”. Subtitle: “Lightweight comfort for every city moment.” Use clean modern typography with generous spacing, placed in reserved negative space without covering the face or shoes. No watermark.\n\nNegative Prompt:\nwatermark, random text, misspelled headline, garbled letters, logo distortion, low quality, blurry, plastic skin, extra fingers, deformed hands, bad anatomy, overexposed highlights, unrealistic lighting, oversmoothed skin, cheap e-commerce look, AI-generated look, warped clog holes, incorrect shoe structure, melted foam texture, distorted heel strap, mismatched pair, hidden product, product cropped out, cluttered background",
+  "aspect": null,
+  "by": "@Shinning1010",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 25,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case179/output.jpg",
+   "tweet": "https://x.com/Shinning1010/status/2055688162333401470"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-026-energy-drink-stadium-ad",
+  "cat": "广告创意",
+  "name": "能量饮料体育场广告",
+  "en": "Energy Drink Stadium Ad",
+  "sum": "铝罐立在湿地反射面上，体育场灯打亮水珠与冷雾。",
+  "prompt": "Ultra realistic premium product advertising shot of a sleek aluminum energy drink can standing upright on a wet reflective surface inside a futuristic football stadium at night. The can design features vivid swirling rainbow brushstroke patterns in red, orange, yellow, green, and blue wrapping around the entire can, with a large glossy black and white soccer ball graphic in the center. Bold white distressed typography on the front reads “GOAL” with smaller clean modern text below saying “ENERGY DRINK”. Tiny premium icon details for energy, focus, and endurance near the bottom, along with “250 ml”.\n\nThe can is covered in realistic cold water droplets and condensation, highly detailed metallic texture, cinematic reflections, ultra sharp focus, luxury beverage commercial aesthetic, professional studio lighting.\n\nBackground filled with explosive colorful powder smoke clouds in blue, red, orange, green, and yellow bursting dramatically behind the can, combined with glowing football stadium floodlights, floating particles, water splashes, sparks, mist, and bokeh light effects. Dark moody environment with intense contrast and neon glow atmosphere.\n\nComposition centered and symmetrical, low angle hero shot, shallow depth of field, hyper realistic, cinematic color grading, ultra detailed advertising photography, sports branding campaign aesthetic, IMAX quality, 8k resolution, volumetric lighting, premium commercial product render, high energy dynamic mood.",
+  "aspect": null,
+  "by": "@Shorelyn_",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 26,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case180/output.jpg",
+   "tweet": "https://x.com/Shorelyn_/status/2055570197973799376"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-028-adidas-futuristic-drop-ad-poster-9-16",
+  "cat": "广告创意",
+  "name": "阿迪限量鞋广告",
+  "en": "Adidas Futuristic Drop Ad Poster 9:16",
+  "sum": "9:16 竖版未来感球鞋海报，虚构限量联名，光影强对比。",
+  "prompt": "Full prompt:\n\nDesign a striking premium vertical advertising poster (9:16 format) for a fictional ultra-limited Adidas sneaker called \"ADIDAS AEROBLADE X - LIMITED DROP\". The creative direction should feel like a world-class agency campaign — original, futuristic, visually explosive.\n\nMain visual:\nA single hero sneaker floating center-frame, captured at a dramatic low angle as if levitating above a dark obsidian running track split by glowing energy cracks. The shoe combines knit mesh, sculpted foam, translucent panels, reflective stripes, and a carbon-fiber sole plate. Neon light trails swirl around it like captured speed. Particles and mist add motion and intensity. Background features faint silhouettes of elite sprinters frozen mid-dash, blurred enough to keep focus on the shoe.\n\nColor palette:\nMatte black, electric red, silver, deep charcoal, with subtle neon blue highlights.\n\nTypography and copy (sharp, clean, strong visual hierarchy):\nMain headline: \"OWN THE SPEED\"\nProduct title: \"ADIDAS AEROBLADE X\"\nSubheadline: \"Built for the ones who never run ordinary.\"\nFeature callouts in elegant boxed layout:\n- \"Featherlight Adaptive Knit Upper\"\n- \"Carbon Energy Return Plate\"\n- \"Precision Grip Traction\"\n- \"Limited Collector Release\"\nPrice: \"$280\"\nPrimary CTA: \"DROP LIVE NOW\"\nSecondary CTA: \"Only at\nFooter text: \"Performance innovation meets futuristic street identity.\"\n\nLayout:\nBold oversized headline partially integrated into background. Product name near shoe in refined premium placement. Feature callouts stacked vertically along one side. Add a \"LIMITED SERIES\" badge. The composition blends luxury sports campaign with futuristic editorial design.\n\nStyle: Ultra-detailed hyper-realistic product photography, cinematic studio lighting, premium advertising aesthetics, sharp focus, rich textures, subtle atmosphere, dynamic motion energy, high-end commercial poster feel. Aspect ratio 9:16.\n\n#AIart #GPTImage2",
+  "aspect": null,
+  "by": "@iamaiistudio",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 28,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ad-creative_case184/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2065133774413906004"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-029-luxury-linen-texture-editorial-poster",
+  "cat": "广告创意",
+  "name": "亚麻质感编刊海报",
+  "en": "Luxury Linen Texture Editorial Poster",
+  "sum": "3:4 竖版，整幅亚麻布纹理，极简排版配压印文字。",
+  "prompt": "GPT Image 2 on ChatGPT 🪄\n\nPROMPT ⬇\n\nA photorealistic luxury editorial poster, 3:4 portrait ratio. Full frame covered in premium off-white Italian linen paper wall texture — warm ivory tone, subtle grain, ultra-tactile surface. Center of wall features a large precision-carved football-shaped archway with deep architectural relief — visible carved edges, realistic inner shadow depth, sculptural beveled detailing, premium craftsmanship aesthetic.\nInside the carved football frame: cinematic stadium atmosphere — deep blue and white luxury smoke trails drifting elegantly, gold and silver championship confetti cascading, white orchid and rose floral arrangements with dark green foliage accents, premium celebration balloons in royal blue and pearl white, championship trophy silhouettes subtly embedded in background haze. Atmosphere: elite sports gala, UEFA Champions League victory night energy.\n\nSubject: Cristiano Ronaldo, full figure, standing powerfully inside the carved frame. Wearing Portugal's premium crimson and green national kit — authentic jersey fabric with realistic textile folds, fitted athletic shorts, premium Adidas/Nike high-performance football boots. Iconic athletic build — broad shoulders, defined physique, elite footballer anatomy. Signature confident expression — sharp jaw, focused dark eyes, short textured dark hair, photorealistic skin texture with natural pore detail.\n\nChampionship celebration pose — chest slightly forward, chin raised, one hand slightly relaxed, football resting precisely at his right boot.\n\n3D Breakout Effect: Face, right shoulder, right arm below elbow, and right football boot extend realistically beyond the carved frame boundary onto the wall surface — casting soft natural drop shadows onto the paper texture. Depth of field creates believable dimensional layering.\nLighting: Premium stadium tungsten lighting blended with warm golden-hour cinematic sunlight entering from the upper left. Soft white rim light wrapping around shoulders and jawline. Subtle fill light on the wall from the right. No harsh overexposure, no fake neon — only warm, editorial luxury light grading.\n\nWall Typography — Clean Minimalist Luxury Layout:\n\nCRISTIANO RONALDO — large, bold, high-end serif font (Didot or Bodoni style), embossed gold foil effect, positioned above the carved frame\n\nCHAPTER 41 — medium weight elegant tracking, warm bronze metallic tone, centered below the name\n\n365 MORE DAYS OF GREATNESS — refined thin uppercase sans-serif, spaced wide, cream-gold color, placed below Chapter line\nTechnical: Ultra-photorealistic rendering, 8K detail sharpness, professional commercial sports photography quality, luxury magazine cover art direction, natural color grading — warm ivory + deep blue + gold palette, authentic shadow physics, zero AI artifacts, correct human anatomy, no extra limbs, no tree shadows, no distorted proportions, award-winning editorial masterpiece quality.",
+  "aspect": null,
+  "by": "@ZephyraLeigh",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 29,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ad-creative_case185/output.jpg",
+   "tweet": "https://x.com/ZephyraLeigh/status/2065123985713700925"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-030-luxury-watch-dramatic-beam-product-shot",
+  "cat": "广告创意",
+  "name": "腕表动力微距",
+  "en": "Luxury Watch Dramatic Beam Product Shot",
+  "sum": "极微距拍齿轮与指针，金色火花和悬浮粒子从暗处浮出。",
+  "prompt": "A luxury watch emerges from darkness. Extreme macro shot of ticking gears and moving hands. Golden sparks and floating particles surround the watch. The camera circles the timepiece while dramatic light streaks reflect across the sapphire crystal. Slow-motion water splash freezes in midair around the watch. Mechanical components assemble themselves automatically. Cinematic black-and-gold environment, premium commercial lighting, ultra-realistic reflections, luxury lifestyle advertisement, powerful orchestral atmosphere, smooth camera motion, product hero shot, brand reveal, Hollywood-level commercial, 8K photorealism.",
+  "aspect": null,
+  "by": "@meng_dagg695",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 30,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "../images/ad-creative_case186/output.jpg",
+   "tweet": "https://x.com/meng_dagg695/status/2065078841765458040"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-090-4-panel-japanese-digital-ad-banner-grid",
+  "cat": "广告创意",
+  "name": "日式四格广告墙",
+  "en": "4-Panel Japanese Digital Ad Banner Grid",
+  "sum": "2×2 等分四格，四张不同日式数字广告条幅拼成一屏。",
+  "prompt": "{\n  \"type\": \"2x2 grid of Japanese digital advertisement banners\",\n  \"layout\": {\n    \"structure\": \"4 equal quadrants\",\n    \"quadrants\": [\n      {\n        \"position\": \"top-left\",\n        \"theme\": \"Travel\",\n        \"subject\": \"A couple holding hands on a white sand beach, looking out at turquoise ocean water under a bright blue sky.\",\n        \"elements\": [\"red hibiscus flower in bottom left corner\"],\n        \"text_labels\": [\n          \"今年こそ、解き放て。\",\n          \"{argument name=\\\"travel destination\\\" default=\\\"沖縄旅行\\\"}\",\n          \"3日間の癒やし旅\",\n          \"航空券+ホテル\",\n          \"39,800円〜\",\n          \"絶景、グルメ、体験 ぜんぶ叶う!\"\n        ],\n        \"icons\": {\n          \"count\": 3,\n          \"descriptions\": [\"airplane\", \"hotel building\", \"car\"]\n        }\n      },\n      {\n        \"position\": \"top-right\",\n        \"theme\": \"Skincare\",\n        \"subject\": \"Close-up portrait of a young woman with glowing, dewy skin, eyes closed, gently touching her cheeks.\",\n        \"elements\": [\n          \"soft pink gradient background\",\n          \"dynamic water splash effects\",\n          \"pink cosmetic jar labeled '{argument name=\\\"skincare product name\\\" default=\\\"LUMIÈRE\\\"} Brightening Gel'\"\n        ],\n        \"text_labels\": [\n          \"毛穴・くすみ卒業!\",\n          \"透明感あふれる\",\n          \"水光肌へ\",\n          \"新感覚スキンケア\",\n          \"初回限定 78%OFF\",\n          \"{argument name=\\\"discount price\\\" default=\\\"1,980円\\\"}\"\n        ],\n        \"badges\": {\n          \"count\": 3,\n          \"style\": \"gold circular\",\n          \"labels\": [\"毛穴ケア\", \"高保湿\", \"ハリ・ツヤ\"]\n        }\n      },\n      {\n        \"position\": \"bottom-left\",\n        \"theme\": \"Gourmet Food\",\n        \"subject\": \"Thick, sliced, medium-rare steak sizzling on a dark grill plate.\",\n        \"elements\": [\n          \"garlic chips\",\n          \"rosemary sprig\",\n          \"dark background with smoke and glowing embers\"\n        ],\n        \"text_labels\": [\n          \"とろける旨さ!\",\n          \"{argument name=\\\"food item\\\" default=\\\"黒毛和牛\\\"}\",\n          \"贅沢ステーキ\",\n          \"期間限定\",\n          \"特別価格\",\n          \"通常価格 8,980円\",\n          \"4,980円\"\n        ],\n        \"badges\": {\n          \"count\": 1,\n          \"style\": \"red circular\",\n          \"labels\": [\"A4 A5等級\"]\n        }\n      },\n      {\n        \"position\": \"bottom-right\",\n        \"theme\": \"Online Education\",\n        \"subject\": \"Young man in a blue shirt studying at a desk, writing in a notebook next to an open laptop.\",\n        \"elements\": [\"bright indoor lighting\", \"desk environment\"],\n        \"text_labels\": [\n          \"スキマ時間で\",\n          \"{argument name=\\\"education goal\\\" default=\\\"最短合格!\\\"}\",\n          \"オンライン資格講座\",\n          \"スマホで完結\",\n          \"効率学習で差がつく!\",\n          \"今だけ! 受講料 20%OFF\"\n        ],\n        \"badges\": {\n          \"count\": 1,\n          \"style\": \"blue circular\",\n          \"labels\": [\"受講者数 10万人 突破!\"]\n        },\n        \"icons\": {\n          \"count\": 2,\n          \"descriptions\": [\"smartphone\", \"open book\"]\n        }\n      }\n    ]\n  }\n}",
+  "aspect": null,
+  "by": "@makaneko_AI",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 90,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ui_case90/output.jpg",
+   "tweet": "https://x.com/makaneko_AI/status/2045764016858087720"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-107-18-panel-mascot-brand-identity-document",
+  "cat": "广告创意",
+  "name": "吉祥物品牌手册",
+  "en": "18-Panel Mascot Brand Identity Document",
+  "sum": "18 格品牌识别与角色设定文档，含配色与多姿态。",
+  "prompt": "{\n  \"type\": \"18-panel brand identity and character design document\",\n  \"brand\": {\n    \"name\": \"{argument name=\\\"brand name\\\" default=\\\"沐阳 MUYANG TEA\\\"}\",\n    \"industry\": \"{argument name=\\\"industry\\\" default=\\\"tea shop\\\"}\",\n    \"colors\": [\"{argument name=\\\"primary color\\\" default=\\\"yellow\\\"}\", \"{argument name=\\\"secondary color\\\" default=\\\"green\\\"}\", \"white\", \"brown\", \"dark green\"]\n  },\n  \"subject\": \"{argument name=\\\"character description\\\" default=\\\"3D rendered cute Shiba Inu mascot wearing a green apron\\\"}\",\n  \"layout\": {\n    \"grid\": \"3 columns by 6 rows\",\n    \"sections\": [\n      {\n        \"title\": \"01 品牌DNA分析 / BRAND DNA ANALYSIS\",\n        \"elements\": [\"logo\", \"5 color swatches\", \"6 icons\", \"target audience charts\"]\n      },\n      {\n        \"title\": \"02 概念构思 / CONCEPT MOODBOARD\",\n        \"elements\": [\"5 photo references\", \"4 mood icons\", \"design equation\"]\n      },\n      {\n        \"title\": \"03 形态研究 / FORM STUDY\",\n        \"elements\": [\"4 logo anatomy icons\", \"4 evolution steps\", \"4 silhouettes\"]\n      },\n      {\n        \"title\": \"04 概念探索 / CONCEPT EXPLORATION\",\n        \"elements\": [\"12 line-art character sketches\"]\n      },\n      {\n        \"title\": \"05 精细线稿 / REFINED LINE ART\",\n        \"elements\": [\"3 rows of front and side line art with proportion guides\"]\n      },\n      {\n        \"title\": \"06 细节精修 / DETAIL REFINEMENT\",\n        \"elements\": [\"2 full-body renders with labels\", \"4 circular close-ups\"]\n      },\n      {\n        \"title\": \"07 表情设定 / EXPRESSION SHEET\",\n        \"elements\": [\"11 3D rendered head expressions\"]\n      },\n      {\n        \"title\": \"08 姿势库 / POSE LIBRARY\",\n        \"elements\": [\"9 full-body 3D rendered poses\"]\n      },\n      {\n        \"title\": \"09 转身视图 / TURNAROUND VIEW\",\n        \"elements\": [\"5 full-body 3D renders\", \"5 matching line-art views\"]\n      },\n      {\n        \"title\": \"10 色彩开发 / COLOR DEVELOPMENT\",\n        \"elements\": [\"5 rows of 5-color palettes\", \"color psychology text\"]\n      },\n      {\n        \"title\": \"11 材质规格 / MATERIAL SPECIFICATION\",\n        \"elements\": [\"5 texture swatches\", \"property sliders\", \"4 manufacturing icons\"]\n      },\n      {\n        \"title\": \"12 色彩应用 / COLOR APPLICATION\",\n        \"elements\": [\"4 color variant renders\", \"2 light/dark renders\", \"4 contrast rating circles\"]\n      },\n      {\n        \"title\": \"13 构造指南 / CONSTRUCTION GUIDE\",\n        \"elements\": [\"2 line-art diagrams for geometry and grid\"]\n      },\n      {\n        \"title\": \"14 设计系统规则 / DESIGN SYSTEM RULES\",\n        \"elements\": [\"minimum size icons\", \"clear space diagram\", \"4 usage examples\"]\n      },\n      {\n        \"title\": \"15 资产变体 / ASSET VARIANTS\",\n        \"elements\": [\"3 size variants\", \"3 line-art variants\", \"3 simplified flat heads\"]\n      },\n      {\n        \"title\": \"16 数字应用 / DIGITAL APPLICATIONS\",\n        \"elements\": [\"1 app icon\", \"2 social avatars\", \"UI elements\", \"3-step animation cycle\"]\n      },\n      {\n        \"title\": \"17 实物应用 / PHYSICAL APPLICATIONS\",\n        \"elements\": [\"plush toy mockup\", \"packaging mockup\", \"merchandise mockup\", \"storefront mockup\"]\n      },\n      {\n        \"title\": \"18 最终主视觉 / FINAL RENDERING\",\n        \"elements\": [\"large high-res 3D render of mascot holding tea\", \"logo\", \"file format list\"]\n      }\n    ]\n  }\n}",
+  "aspect": null,
+  "by": "@Colin_Leeee",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 107,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case107/output.jpg",
+   "tweet": "https://x.com/Colin_Leeee/status/2044802802149650631"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-108-dark-mode-marketing-case-study-ui",
+  "cat": "广告创意",
+  "name": "深色营销案例页",
+  "en": "Dark Mode Marketing Case Study UI",
+  "sum": "深色玻璃拟态落地页样机，展示营销案例数据模块。",
+  "prompt": "{\n  \"type\": \"UI/UX landing page mockup\",\n  \"theme\": \"dark mode, sleek modern aesthetic, glassmorphism, {argument name=\\\"primary accent color\\\" default=\\\"neon purple and blue\\\"} glowing accents\",\n  \"header\": {\n    \"logo\": \"{argument name=\\\"brand name\\\" default=\\\"goViralX\\\"}\",\n    \"top_right_tag\": \"VIRAL CAMPAIGN CASE STUDY\"\n  },\n  \"layout\": {\n    \"sections\": [\n      {\n        \"name\": \"Hero\",\n        \"headline\": \"{argument name=\\\"hero headline\\\" default=\\\"How We Created 10M+ Viral Impact\\\"}\",\n        \"subheadline\": \"3天引爆全网, 助力品牌实现指数级增长\",\n        \"stats_row\": {\n          \"count\": 4,\n          \"labels\": [\"总播放量\", \"互动率\", \"转化咨询\", \"执行周期\"],\n          \"values\": [\"{argument name=\\\"main statistic\\\" default=\\\"10,240,000+\\\"}\", \"18.7%\", \"3,200+\", \"72小时\"]\n        },\n        \"visual\": \"cinematic shot of a person in a hoodie looking at glowing digital screens and graphs, large play button overlay\"\n      },\n      {\n        \"name\": \"Strategy\",\n        \"title\": \"Our 3-Day Execution Strategy\",\n        \"layout_type\": \"vertical timeline\",\n        \"steps_count\": 3,\n        \"elements_per_step\": [\"timeline node\", \"title\", \"bullet points\", \"video thumbnail with play button\", \"description box\"]\n      },\n      {\n        \"name\": \"Performance\",\n        \"title\": \"Data-Driven Performance\",\n        \"left_column\": {\n          \"stat_cards_count\": 4,\n          \"values\": [\"10M+\", \"43%\", \"28,000+\", \"3,200+\"]\n        },\n        \"right_column\": {\n          \"charts_count\": 2,\n          \"chart_1\": \"line graph showing 7-day growth peaking at Day 3\",\n          \"chart_2\": \"horizontal segmented bar chart showing platform distribution (TikTok 52%, Instagram 24%, X 15%, YouTube 9%)\"\n        }\n      },\n      {\n        \"name\": \"Keys to Success\",\n        \"title\": \"The 3 Keys to Viral Success\",\n        \"cards_count\": 3,\n        \"card_elements\": [\"glowing icon (fire, target, antenna)\", \"title\", \"description\", \"VIEW DETAIL link\"]\n      },\n      {\n        \"name\": \"Social Proof\",\n        \"title\": \"TRUSTED BY CREATORS & BRANDS\",\n        \"left_column\": {\n          \"logos_count\": 8,\n          \"grid\": \"2x4\",\n          \"brands\": [\"SHEIN\", \"SHOPLINE\", \"Blueglass\", \"instacart\", \"lemon8\", \"mi\", \"CIDER\", \"bellroy\"]\n        },\n        \"right_column\": {\n          \"testimonial_cards_count\": 2,\n          \"elements\": [\"quote\", \"author title (SaaS Founder, Growth Manager)\"]\n        }\n      },\n      {\n        \"name\": \"Call to Action\",\n        \"title\": \"READY TO GO VIRAL?\",\n        \"interactive_elements\": [\"text input field\", \"glowing button with text '{argument name=\\\"call to action text\\\" default=\\\"获取专属增长方案 ->\\\"}'\"],\n        \"visual\": \"3D render of a rocket ship taking off with purple and blue flames\"\n      }\n    ]\n  }\n}",
+  "aspect": null,
+  "by": "@IndieDevHailey",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 108,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case108/output.jpg",
+   "tweet": "https://x.com/IndieDevHailey/status/2044974254769463312"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-109-vr-headset-exploded-view-poster",
+  "cat": "广告创意",
+  "name": "VR 头显爆炸图",
+  "en": "VR Headset Exploded View Poster",
+  "sum": "头显零件沿轴线散开的爆炸视图海报，冷白棚拍质感。",
+  "prompt": "{\n  \"type\": \"exploded view product diagram poster\",\n  \"subject\": \"VR headset\",\n  \"style\": \"clean high-tech 3D render, studio lighting, glowing accents\",\n  \"background\": \"{argument name=\\\"background color\\\" default=\\\"soft purple and blue gradient\\\"}\",\n  \"header\": {\n    \"logo\": \"∞ {argument name=\\\"product name\\\" default=\\\"Meta Quest 3\\\"}\",\n    \"subtitle\": \"{argument name=\\\"main catchphrase\\\" default=\\\"まったく新しい現実を、まったく新しい構造から。\\\"}\"\n  },\n  \"layout\": {\n    \"centerpiece\": \"vertically stacked exploded view of a VR headset showing 9 distinct layers of internal components: outer shell, camera sensors, motherboard with chip, pancake lenses, internal frame, battery packs, side straps, top strap, and facial interface cushion.\",\n    \"callout_labels\": {\n      \"count\": 8,\n      \"left_side\": [\n        \"Snapdragon® XR2 Gen 2\\n圧倒的な処理性能でリアルタイムな体験を。\",\n        \"調整可能なIPD機構\\n幅広いユーザーに快適なフィット感を。\",\n        \"精密設計されたヘッドストラップ\\n快適さと安定性を追求したエルゴノミクス。\"\n      ],\n      \"right_side\": [\n        \"フェイスプレート\\n洗練されたデザインと最適な重量バランス。\",\n        \"トラッキングカメラ\\n高精度な位置トラッキングと環境認識を実現。\",\n        \"パンケーキレンズ\\n薄型設計で広い視野角と鮮明な映像を提供。\",\n        \"高性能バッテリー\\n長時間駆動を支える最適化された電源設計。\",\n        \"柔らかなフェイスインターフェース\\n長時間でも快適な装着感を実現。\"\n      ]\n    },\n    \"footer\": {\n      \"left_text_block\": {\n        \"headline\": \"{argument name=\\\"bottom headline\\\" default=\\\"体験は、構造から進化する。\\\"}\",\n        \"body\": \"一つひとつのパーツに、没入体験を支える最先端テクノロジーとこだわりの設計。Meta Quest 3は、未来を感じさせる体験を内部から生み出しています。\"\n      },\n      \"right_logo\": \"∞ Meta\"\n    }\n  }\n}",
+  "aspect": null,
+  "by": "@wory37303852",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 109,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case109/output.jpg",
+   "tweet": "https://x.com/wory37303852/status/2045925660401795478"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-112-anime-character-brand-identity-merch-board",
+  "cat": "广告创意",
+  "name": "动漫角色周边板",
+  "en": "Anime Character Brand Identity & Merch Board",
+  "sum": "品牌识别加周边商品陈列板，统一色板与角色立绘。",
+  "prompt": "{\n  \"type\": \"brand identity and merchandise design board\",\n  \"theme\": {\n    \"color_palette\": \"{argument name=\\\"theme color\\\" default=\\\"pastel pink\\\"} and white\",\n    \"motif\": \"{argument name=\\\"motif\\\" default=\\\"cherry blossoms\\\"} and pink hearts\"\n  },\n  \"character\": {\n    \"description\": \"anime girl with short brown bob hair, pink eyes, wearing a white hoodie, gentle smile\"\n  },\n  \"branding\": {\n    \"main_logo\": \"{argument name=\\\"character name\\\" default=\\\"癒音ちー\\\"}\",\n    \"sub_logo\": \"{argument name=\\\"character subtext\\\" default=\\\"ゆおんちー\\\"}\"\n  },\n  \"layout\": {\n    \"sections\": [\n      {\n        \"type\": \"header banner\",\n        \"position\": \"top\",\n        \"elements\": [\"large main logo\", \"sub logo\", \"cherry blossom graphics\", \"character portrait on the right\"]\n      },\n      {\n        \"type\": \"product packaging\",\n        \"position\": \"middle left\",\n        \"elements\": [\"1 square box with heart-shaped transparent window showing pink heart candies\", \"character illustration on box\", \"2 individual candy wrappers\", \"5 scattered heart candies\"]\n      },\n      {\n        \"type\": \"promotional poster\",\n        \"position\": \"middle right\",\n        \"elements\": [\"character portrait\", \"heart-shaped candy bowl\", \"main logo\", \"text '4.26 NEW OPEN'\", \"text '{argument name=\\\"social handle\\\" default=\\\"@yuonchii\\\"}'\"]\n      },\n      {\n        \"type\": \"horizontal web banner\",\n        \"position\": \"lower middle\",\n        \"elements\": [\"main logo\", \"cherry blossoms\", \"character portrait on the right\"]\n      },\n      {\n        \"type\": \"social media profile mockup\",\n        \"position\": \"bottom left\",\n        \"elements\": [\"header image with logo\", \"1 circular profile picture\", \"handle '{argument name=\\\"social handle\\\" default=\\\"@yuonchii\\\"}'\", \"1 follow button\", \"mock bio text\"]\n      },\n      {\n        \"type\": \"merchandise collection\",\n        \"position\": \"bottom right\",\n        \"count\": 9,\n        \"items\": [\"1 white t-shirt with logo\", \"1 white mug with character\", \"4 round pin badges\", \"1 acrylic keychain\", \"2 candy packets\"]\n      }\n    ]\n  }\n}",
+  "aspect": null,
+  "by": "@chi_vc_",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 112,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case112/output.jpg",
+   "tweet": "https://x.com/chi_vc_/status/2046061073720369228"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-131-parody-luxury-product-advertisement",
+  "cat": "广告创意",
+  "name": "戏仿奢侈饮料广告",
+  "en": "Parody Luxury Product Advertisement",
+  "sum": "恶搞风电商信息图，前景是夸张产品与价格标签。",
+  "prompt": "High-impact parody e-commerce infographic for “{argument name=\"product\" default=\"Four Loko\"}” malt beverage. Foreground: An extreme close-up of a rough, weathered hand holding a tall, brightly colored can of {argument name=\"product\" default=\"Four Loko\"} toward the camera. The can is slightly cold with visible condensation droplets and a loud, chaotic flavor design. The hand and can have a slight macro-lens blur for depth, with the can still reading clearly as the hero product. Central Subject: In the mid-ground, a funny, disheveled {argument name=\"subject\" default=\"homeless-looking man\"} sitting casually on a milk crate in an urban alley. He has a scruffy beard, messy hair, layered worn clothing, and a huge unbothered grin. He should look chaotic but oddly charismatic, like the accidental king of bad decisions. He is posed like a confident lifestyle-ad model, proudly showing off the can. Background & Lighting: A ridiculously polished ad-style backdrop mixed with a grimy city alley setting. Soft-focus urban textures, dumpster shapes, graffiti hints, and scattered clutter in the distance. Add dramatic studio lighting, soft glow, rainbow prism flares, and subtle light leaks to make the whole thing look way too premium for the subject matter. A few blurred {argument name=\"product\" default=\"Four Loko\"} cans can float artistically in the background for extra absurdity. Typography & Layout (Bold sans-serif, white and neon accent styling): Top Center (Background): Massive, bold text reading “{argument name=\"brand name\" default=\"FOUR LOKO\"}” positioned behind the subject. Top Right: Bold text reading “The Champagne of Bad Ideas”. Mid-Left: “Premium chaos and zero self-control” Mid-Right: Large, bold “23” with the text “ounces of terrible decisions.” Bottom-Right: Large, bold “1\" with the text “can to ruin tomorrow.” Optional small callout text near the bottom: “Now with more regret.” Style: Ultra-detailed, 8k parody commercial photography, sharp focus on the can, shallow depth of field, vibrant trashy color palette, clean advertising composition, exaggerated premium product-ad aesthetic, funny visual contrast between polished branding and the wrecked subject.",
+  "aspect": null,
+  "by": "@tonysimons_",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 131,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case131/output.jpg",
+   "tweet": "https://x.com/tonysimons_/status/2048057490940596595"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-143-magical-seed-packet-diorama",
+  "cat": "广告创意",
+  "name": "种子袋微缩立体",
+  "en": "Magical Seed Packet Diorama",
+  "sum": "旧种子纸袋摊开，袋里长出它许诺的那座花园。",
+  "prompt": "Epic 3D scene: a weathered seed packet lying open on a potting bench, its promise erupting into the garden it describes. The illustration on the front becomes real. {argument name=\"plant type\" default=\"[PLANT / FLOWER]\"} growing at full scale from the paper, roots visible through the packet's base pushing into soil below.\n{argument name=\"detail left\" default=\"[DETAIL 1]\"} in full bloom at one corner. {argument name=\"detail right\" default=\"[DETAIL 2]\"} mid-growth at the other, not yet what it will be.\nTiny insects that belong to this plant, {argument name=\"insect type\" default=\"[BEE / BUTTERFLY / BEETLE]\"}, hovering at correct scale.\nThe written instructions on the back become garden calendar, \"sow in spring\" manifests as actual spring light. \"full sun\" manifests as a single shaft of it, hitting the tallest bloom perfectly.\nScattered seeds between packet and soil each showing their germination stage, split coat, first root, first shoot, first leaf.\nThe packet's torn top edge becomes a treeline.\nPotting bench surface with soil scatter and water droplets.\nTilt-shift depth of field, greenhouse morning light, the packet as the garden it always intended.",
+  "aspect": null,
+  "by": "@AllaAisling",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 143,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case143/output.jpg",
+   "tweet": "https://x.com/AllaAisling/status/2048156345518768190"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-147-editorial-osaka-six-sweatshirt-ad",
+  "cat": "广告创意",
+  "name": "大阪六卫衣型录",
+  "en": "Editorial Osaka Six Sweatshirt Ad",
+  "sum": "淡蓝棚拍地胶反光，卫衣正面居中，编刊式排版。",
+  "prompt": "A clean editorial fashion advertisement poster on a pale powder-blue studio background with a glossy reflective floor. The composition is vertical and minimal, dominated by oversized bold white condensed sans-serif typography in the background reading “OSAKA SIX:” on the top line and “006 REMAINS” below, filling most of the upper half behind the subject. In the top right corner, small white branding text reads “Designed by ARTTEESHOW.” Centered in the lower middle is an oversized forest-green crewneck sweatshirt standing upright like a sculptural object, with soft heavy cotton fabric, dropped shoulders, extra-long sleeves pooled on the floor, and a small black neck label that reads ARTTEESHOW. On the chest of the sweatshirt is a large abstract collage print made from torn paper fragments in beige, tan, black, gray, white, and vivid red, arranged vertically like layered scraps. Leaning against the right side of the giant sweatshirt is a slim female fashion model with long straight black hair, wearing a matching {argument name=\"sweatshirt color\" default=\"forest green\"} sweatshirt and relaxed wide-leg sweatpants with clean white low-top sneakers. She is posed in profile with a calm detached editorial attitude, one hand in her pocket, her body reclining diagonally against the giant garment, legs extended forward; her face is obscured by a soft rectangular blur for an anonymous art-fashion look. The smaller worn sweatshirt has the same abstract torn-paper collage graphic centered on the chest. At the bottom center, add 2 lines of small white copy text: “Made for comfort, worn for confidence.” and “Because life feels better when someone’s carrying the weight of the world.” The image should feel like a premium conceptual streetwear campaign from the early 1990s reimagined as contemporary luxury advertising, with crisp studio lighting, soft shadows, subtle floor reflections, precise product focus, surreal scale contrast between the oversized sweatshirt and the model, and a polished magazine-poster aesthetic.",
+  "aspect": null,
+  "by": "@_LaurentB",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 147,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case147/output.jpg",
+   "tweet": "https://x.com/_LaurentB/status/2048126606313464040"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-148-editorial-perfume-shot-on-moss",
+  "cat": "广告创意",
+  "name": "苔藓香水静物",
+  "en": "Editorial Perfume Shot on Moss",
+  "sum": "单瓶香水置于苔藓与暖褐静物中，侧光压低整体调子。",
+  "prompt": "A high-end editorial product photograph of a single luxury perfume bottle centered in a warm earthy still-life scene. The product is a clear rectangular glass bottle filled with golden amber liquid, topped with a glossy rounded black cap, with a clean white front label that reads \"BYREDO\", \"BAL D’AFRIQUE\", and \"EAU DE PARFUM\". Place the bottle upright on 1 curved piece of pale weathered driftwood, surrounded by a dense carpet of 1 layer of rich green moss covering the foreground and lower frame. Use a minimal studio composition with the product isolated against a smooth warm brown-to-amber gradient background, softly illuminated like sunset light. Light the scene with dramatic directional warm light from the upper right, creating a bright glow on the background, a crisp highlight on the cap, soft reflections in the glass, and gentle shadows across the wood and moss. Keep the framing vertical, the bottle centered slightly low in the composition with generous negative space above, and the overall mood natural, luxurious, earthy, cinematic, and polished like a premium fragrance campaign shot.",
+  "aspect": null,
+  "by": "@Salmaaboukarr",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 148,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case148/output.jpg",
+   "tweet": "https://x.com/Salmaaboukarr/status/2048103506125463983"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-149-editorial-perfume-bottle-in-golden-fur",
+  "cat": "广告创意",
+  "name": "金色皮草香水",
+  "en": "Editorial Perfume Bottle in Golden Fur",
+  "sum": "香水瓶埋进浓密金棕人造皮草，柔光包裹出奢华感。",
+  "prompt": "A luxurious editorial product photograph of a single perfume bottle nestled into dense, plush faux fur in rich golden caramel and honey-brown tones. Center the composition on one clear oval glass bottle filled with warm amber liquid, with a glossy rounded black cap and a clean white rectangular label. The label text should read {argument name=\"brand name\" default=\"BYREDO\"} at the top, {argument name=\"product name\" default=\"BAL D’AFRIQUE\"} large in the middle, and {argument name=\"product type\" default=\"EAU DE PARFUM\"} in small text near the bottom. Shoot it as a close-up still life with soft studio lighting, subtle highlights on the glass and cap, gentle shadows in the folds of the fur, and a warm cinematic color palette. The bottle should sit slightly embedded in the fur so the surrounding texture frames it from all sides, creating a premium fashion editorial mood, minimal composition, shallow depth of field, crisp focus on the label, and a high-end beauty campaign aesthetic.",
+  "aspect": null,
+  "by": "@Salmaaboukarr",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 149,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case149/output.jpg",
+   "tweet": "https://x.com/Salmaaboukarr/status/2048103506125463983"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-150-luxury-miniature-dubai-city-model",
+  "cat": "广告创意",
+  "name": "迪拜微缩城市",
+  "en": "Luxury Miniature Dubai City Model",
+  "sum": "等距微缩城市模型，塔楼拔地而起，电影级细节。",
+  "prompt": "A hyper-detailed cinematic isometric miniature city model of {argument name=\"landmark tower\" default=\"Burj Khalifa\"} rising dramatically from the center of a square architectural master-plan board, presented like a luxury urban planning maquette on a black background. The composition shows one dominant ultra-tall silver skyscraper in the exact center, surrounded by a dense ring of modern high-rise towers, illuminated roads, bridges, and glowing warm city lights. Curving turquoise-blue water features and artificial lakes wrap around the central district in multiple connected pools and canals, with one large circular fountain-like feature near the tower base and several small island shapes visible in the water. In the lower right quadrant, include a large low-rise complex with rounded geometric roofs and subtle green-lit sections, connected by multilane roads and looping interchanges. The entire city sits on one square beige map board engraved with faint street grids and planning lines, with the board edges clearly visible and slightly raised. Viewpoint is a high three-quarter isometric angle, centered and symmetrical, with the tower extending far upward into negative space. Lighting is dramatic and luxurious: warm golden edge lights on buildings and roads, cool reflections in the water, crisp metallic highlights on the central tower, and a deep black void surrounding the model. Style should feel like a photorealistic architectural visualization mixed with a premium collectible scale model, extremely intricate, sharp, polished, and elegant.",
+  "aspect": null,
+  "by": "@silentempiredev",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 150,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case150/output.jpg",
+   "tweet": "https://x.com/silentempiredev/status/2048086378383384773"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-166-japanese-chinese-food-delivery-flyer",
+  "cat": "广告创意",
+  "name": "中华料理外卖单",
+  "en": "Japanese Chinese Food Delivery Flyer",
+  "sum": "3:4 日式街坊中餐外卖传单，红黄配色，菜品图铺满。",
+  "prompt": "A Japanese neighborhood Chinese restaurant delivery flyer for mailbox posting (3:4 aspect ratio). Designed to look like a double-sided B5 print.\n\nFlyer characteristics (following the grammar of real delivery flyers):\n- Flashy red and yellow color scheme.\n- Large text at the top: \"Delivery Available! {argument name=\"shop name\" default=\"Mona-Hanten\"}\" (shadowed Gothic font).\n- An illustration of a {argument name=\"character\" default=\"Chinese girl in a red cheongsam with a brown short bob\"} holding ramen and saying \"Welcome!\" in a speech bubble.\n- A menu photo grid (4x3) featuring various dishes: different types of ramen, fried rice, gyoza, sweet and sour pork, shrimp in chili sauce, mapo tofu, liver and leek stir-fry, tenshinhan, twice-cooked pork, spring rolls, annin tofu, and fried rice sets.\n- Names and prices for each dish.\n- A large yellow banner saying \"Free delivery on all menu items over ¥1,000!\".\n- \"Order by phone! ☎ 072-XX-XXXX\" emphasized with a red circle.\n- Business hours \"11:00-22:00 (Closed on Tuesdays)\".\n- Delivery area map (simple schematic map).\n- Coupon (perforated line for clipping): \"One free plate of gyoza with this flyer!\".\n\nTexture of cheap paper printing. Includes fold marks. Precision that could be mistaken for a real Japanese delivery flyer.",
+  "aspect": null,
+  "by": "@xc5_",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 166,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case166/output.jpg",
+   "tweet": "https://x.com/xc5_/status/2048310696686014935"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-167-pastel-jellyfish-room-goods-poster",
+  "cat": "广告创意",
+  "name": "水母家居海报",
+  "en": "Pastel Jellyfish Room Goods Poster",
+  "sum": "淡紫梦幻水母主题，角色与家居周边陈列成一张海报。",
+  "prompt": "{\"type\":\"pastel lifestyle poster / character room-goods feature sheet\",\"theme\":\"soft dreamy lavender jellyfish aesthetic\",\"style\":\"Japanese cute editorial graphic, airy white background, pastel lilac palette, delicate handwritten notes, sparkles and tiny doodles, soft product photography mixed with magazine layout\",\"subject\":{\"character\":{\"name\":\"{argument name=\\\"character name\\\" default=\\\"くらげちゃん\\\"}\",\"appearance\":\"young woman with a short platinum-blonde bob haircut, wearing a fluffy pale-lavender zip hoodie over a white inner top, shown from chest up on the lower right, face intentionally obscured with a plain beige rectangle\"}},\"layout\":{\"orientation\":\"vertical poster\",\"background\":\"clean white with faint pastel doodles of stars, bubbles, tiny jellyfish, and musical notes\",\"sections\":[{\"title\":\"header\",\"position\":\"top\",\"count\":5,\"labels\":[\"speech bubble intro\",\"main title\",\"small subtitle GOODS\",\"horizontal lavender ribbon tagline\",\"round badge on the top right\"]},{\"title\":\"featured goods grid\",\"position\":\"upper and middle left\",\"count\":6,\"labels\":[\"ゆらゆらくらげランプ\",\"くらげと夢見るベッドリネン\",\"くらげシェルミラー\",\"くらげグラデマグ\",\"くらげのときめき収納ボックス\",\"くらげふわもこマット\"]},{\"title\":\"side handwritten note\",\"position\":\"upper right\",\"count\":1,\"labels\":[\"みんなも くらげちゃんRoomで いっしょに まったりしよー♡♡\"]},{\"title\":\"room concept box\",\"position\":\"lower left\",\"count\":1,\"labels\":[\"くらげちゃんの お部屋作りのこだわり\"]},{\"title\":\"pick up circle\",\"position\":\"lower center-left\",\"count\":1,\"labels\":[\"Pick up!\"]}],\"product_images\":{\"count\":6,\"items\":[{\"name\":\"ゆらゆらくらげランプ\",\"description\":\"small translucent jellyfish-shaped lamp on a white base, glowing softly in pale blue-lavender\"},{\"name\":\"くらげと夢見るベッドリネン\",\"description\":\"plush pastel-lavender bed with fluffy comforter and pillows, dreamy cozy bedroom styling\"},{\"name\":\"くらげシェルミラー\",\"description\":\"small tabletop mirror with a puffy shell-like pastel-lilac frame and rounded base\"},{\"name\":\"くらげグラデマグ\",\"description\":\"ceramic mug with lavender-to-pink gradient and a simple jellyfish illustration\"},{\"name\":\"くらげのときめき収納ボックス\",\"description\":\"pastel storage box holding cosmetics and small bottles, decorated with a jellyfish emblem\"},{\"name\":\"くらげふわもこマット\",\"description\":\"small fluffy cloud-like or jellyfish-like mat in pale lavender and white\"}]},\"text_elements\":{\"main_title\":\"{argument name=\\\"headline text\\\" default=\\\"くらげちゃんの お部屋アイテム\\\"}\",\"badge_text\":\"くらげちゃんの Room お部屋作りの こだわりポイントも 教えちゃうよ。\",\"tagline\":\"ふわふわで甘くて、ちょっぴり夢みたいな私のお部屋へようこそ♡\",\"speech_bubble\":\"くらげちゃんの お気に入りだけ集めた お部屋アイテムを紹介するよ♪\",\"concept_points\":{\"count\":3,\"items\":[\"色は白とラベンダーで統一!\",\"光が集まるふわっとした空間に\",\"お友達入りのアイテムに囲まれて 自分らしくいられる空間を大切にしてるよ♪\"]},\"product_blurbs\":\"each product has a short handwritten Japanese description in a cute casual font beside or below the image\"},\"composition\":\"the poster is left-heavy with product cards and text, while the character portrait occupies the lower right third, slightly overlapping the layout\",\"color_palette\":{\"count\":5,\"colors\":[\"white\",\"pastel lavender\",\"soft lilac\",\"pale gray-violet\",\"touches of pastel blue-pink gradient\"]},\"rendering_notes\":\"keep everything very soft, feminine, and cozy; rounded corners on all product photos; mix of bold Japanese headline typography and light handwritten annotations; subtle shadows; clean high-key lighting; social-media-ready editorial collage aesthetic\"}",
+  "aspect": null,
+  "by": "@Ayu_AI_0912",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 167,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case167/output.jpg",
+   "tweet": "https://x.com/Ayu_AI_0912/status/2048309565817766139"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-168-luxury-poster-for-fictional-ai-ad-printer",
+  "cat": "广告创意",
+  "name": "广告打印机海报",
+  "en": "Luxury poster for fictional AI ad printer",
+  "sum": "3:4 竖版高端商业海报，虚构品牌印刷机当主角。",
+  "prompt": "縦型3:4の、高級商業ポスターを制作してください。\n\nテーマは、架空の新商品広告です。商品は「BRAND PRESS 01（ブランドプレス・ゼロワン）」という、Pollo AIを搭載した架空の広告ポスター生成プリンターです。\n\nこの商品は、まだ存在しないブランド名・商品ジャンル・世界観・ターゲット層を入力すると、Pollo AIがコピー、ビジュアル、レイアウトまで完成された商業広告ポスターを自動生成し、高精細な印刷物としてその場で出力する未来型プリンターです。単なるAIサービスの概念広告ではなく、実際に販売されていそうな架空商品の広告として成立させてください。\n\nメインコンセプト: 「まだないブランドに、最初の一目惚れを。」\n\n商品ビジュアル: 画面中央に実物の商品「BRAND PRESS 01」を大きく配置。未来型の高級プロ用印刷デバイスとして、黒い金属筐体、シルバーのエッジ、透明カバー、青白く発光するAIコア、精密な印刷ヘッド、ローラー、タッチパネル、排紙スロット、ポスター受けトレイを備える。排紙スロットから、架空の高級香水ブランド広告ポスターが紙として大きく出力されている構図。\n\n構図: ややローアングル、斜め45度。背景は暗いネイビーから黒の高級広告制作スタジオ。映画的でドラマチックな高級プロダクト広告。\n\n広告レイアウト: 上部に大きなキャッチコピー、中央にプリンター本体と排出中のポスター、右側に機能説明、左下に価格と発売日、下部にCTA。\n\n入れる文字: 「まだないブランドに、最初の一目惚れを。」 / BRAND PRESS 01 / 「Pollo AI搭載・広告ポスター生成プリンター」 / 「名前だけのアイデアを、完成された商業ポスターとして出力。」 / 「構想、コピー、ビジュアル、印刷まで。1台で。」",
+  "aspect": null,
+  "by": "@nijisora_yuma",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 168,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case168/output.jpg",
+   "tweet": "https://x.com/nijisora_yuma/status/2049462065639858687"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-170-urban-fruit-juice-ad-poster",
+  "cat": "广告创意",
+  "name": "果饮都市广告",
+  "en": "Urban fruit juice ad poster",
+  "sum": "3:4 竖版，年轻女模特与果汁瓶在都市色块前对位。",
+  "prompt": "Create a premium modern beverage advertisement poster in a vertical 3:4 format featuring a stylish young female model crouching confidently in a bright urban indoor hallway with colorful graffiti wall art on one side and clean minimal architecture on the other. In the foreground, a giant realistic fruit juice bottle is held toward the camera in forced perspective, with fictional branding like “VIVAJUICE”. Add brand logo, tagline, huge bold overlapping typography, four icon-based feature badges, and three smaller bottle variants at bottom right. Use soft natural lighting mixed with commercial studio polish, realistic shadows, shallow depth of field, glossy floor reflections, and a premium energetic eCommerce campaign aesthetic.",
+  "aspect": null,
+  "by": "@AIwithSarah_",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 170,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/poster_case170/output.jpg",
+   "tweet": "https://x.com/AIwithSarah_/status/2049452842931630202"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-171-miniature-city-diamond-necklace-ad",
+  "cat": "广告创意",
+  "name": "微缩城钻石项链",
+  "en": "Miniature City Diamond Necklace Ad",
+  "sum": "巨型钻石项链悬在微缩城市上空，电影级微缩世界。",
+  "prompt": "Create a hyper-detailed luxury advertising poster in a cinematic miniature-world style. A gigantic royal diamond necklace with intricate gold filigree and massive ruby gemstones stands in the center like an architectural monument. Surround the necklace with a futuristic miniature city built around and inside the jewelry piece, including skyscrapers, elevated highways, bridges, spiral staircases, tiny human figures, luxury billboards, drones, helicopters, and cinematic urban activity. Use a deep crimson red monochrome background with gold and ruby accents. Add premium fashion-ad aesthetics, ultra-realistic textures, glossy reflections, dramatic studio lighting, depth of field, tilt-shift miniature effect, and high-end commercial composition. Include bold elegant typography at the top saying: \"EMBRACE THE EXTRAORDINARY\". Style inspired by luxury jewelry campaigns, surreal city-building concepts, and premium 3D advertising renders. Ultra realistic, 8K, octane render, sharp focus, highly detailed, cinematic shadows, symmetrical composition.",
+  "aspect": null,
+  "by": "@ChillaiKalan__",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 171,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad_case171/output.jpg",
+   "tweet": "https://x.com/ChillaiKalan__/status/2053310109678535000"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-172-watermelon-lime-beverage-ad-poster",
+  "cat": "广告创意",
+  "name": "西瓜青柠饮料海报",
+  "en": "Watermelon Lime Beverage Ad Poster",
+  "sum": "西瓜粉与青柠绿撞色，果块与冰雾在瓶身周围飞溅。",
+  "prompt": "Create a premium modern beverage promotional poster for We Drink.\n\nTOPIC:\n\nWatermelon Pink + Lime Green Refresh Campaign\n\nSTYLE & ART DIRECTION:\nModern energetic beverage advertising\nYouthful commercial branding\nSplit-color background composition\nBright refreshing summer aesthetic\nMinimal dynamic layout\nHigh-contrast drink advertisement style\nInstagram-ready beverage promotion\nPremium fast-moving commercial design\n\nMAIN SUBJECT:\n\nTwo large ultra-realistic cold beverages positioned prominently in the center.\n\nDrink 1:\n\nA vibrant watermelon pink drink in a transparent plastic cup with visible ice cubes, condensation droplets, and a fresh watermelon garnish.\n\nDrink 2:\n\nA bright lime green drink in a matching transparent cup with visible ice cubes, condensation droplets, and a lime slice garnish.\n\nAdditional elements:\n\nFloating ice cubes around the composition\nDynamic water splash effects\nSoft realistic shadows beneath each cup\nPremium glossy liquid textures\nTiny fruit slices suspended in motion\n\nLAYOUT & COMPOSITION:\nDiagonal split-color background\nLeft side: watermelon pink gradient\nRight side: lime green gradient\nLarge bold headline at the top center: \"SIP THE FRESHNESS\"\nTwo hero drinks centered prominently\nProduct descriptions placed beside each cup\nPromotional price section near the bottom-left\nWe Drink logo and small branding elements at the bottom\nFloating ice cubes and splash effects around the drinks\nSpacious modern commercial hierarchy\n\nTEXT & TYPOGRAPHY:\nBold oversized sans-serif typography\nYouthful rounded commercial fonts\nWhite typography accents\nSupporting text: \"Watermelon Burst\" and \"Lime Rush\"\nPromotional price: Only $3.99\nTagline: \"Freshness in Every Sip\"\n\nDEPTH & LIGHTING:\nSoft glossy studio lighting\nBright refreshing reflections\nRealistic beverage highlights\nFloating commercial depth\nSoft ambient shadows\nPremium condensation texture lighting\n\nEXTRA DESIGN DETAILS:\nFloating ice cubes\nWater splash particles\nGlossy gradients\nModern promotional badges\nFruit slices and droplets\nMinimal energetic decorative elements\n\nCOLOR PALETTE:\nWatermelon Pink (#FF4F87)\nLime Green (#A8FF2A)\nWhite typography\nSoft transparent highlights\n\nQUALITY:\n\nUltra-realistic beverage photography, premium advertising composition, Behance-quality commercial poster, high-resolution, sharp focus, photorealistic textures, professional brand campaign aesthetic.",
+  "aspect": null,
+  "by": "@ShamiWeb3",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 172,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad_case172/output.jpg",
+   "tweet": "https://x.com/ShamiWeb3/status/2053430685399232756"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-173-berry-loud-acai-bowl-food-ad",
+  "cat": "广告创意",
+  "name": "巴西莓碗食品广告",
+  "en": "Berry Loud Acai Bowl Food Ad",
+  "sum": "亮粉西装女子身处缤纷咖啡馆，莓果碗压在前景。",
+  "prompt": "Prompt 1: Vibrant lifestyle food advertisement, smiling woman in a bright hot pink blazer sitting inside a colorful trendy café, holding a spoon and eating an acai berry bowl topped with strawberries, blueberries, banana slices, and granola, branded \"Berry Loud\" jar on wooden table, playful retro typography reading \"BERRY LOUD\" in large cream bubble letters, tropical café interior with hanging plants, warm natural sunlight, cheerful atmosphere, bold pink and teal color palette, shallow depth of field, cinematic food photography, ultra realistic, high detail, commercial ad campaign style, 4k\n\nPrompt 2: Dynamic food product advertisement for \"Berry Loud\" mixed berry blend, acai smoothie bowl overflowing with strawberries, raspberries, blueberries, blackberries, banana slices, granola, dramatic berry juice splashes and floating fruits in mid air, branded jar beside bowl, vivid hot pink background, large retro cream typography saying \"NEW DROP BERRY LOUD\", glossy lighting, hyper realistic food photography, energetic composition, vibrant colors, commercial product shoot, ultra detailed textures, splash effect, studio lighting, 4k, advertising poster style",
+  "aspect": null,
+  "by": "@Sairah_0",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 173,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad_case173/output.jpg",
+   "tweet": "https://x.com/Sairah_0/status/2053312926141005835"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-181-sticker-reality-product-collage",
+  "cat": "广告创意",
+  "name": "贴纸现实拼贴",
+  "en": "Sticker Reality Product Collage",
+  "sum": "保留原图主体与构图，把整个场景改成贴纸拼贴质感。",
+  "prompt": "Edit this image while preserving the original subject, composition, and background.\n\nTransform the scene into a “sticker reality” collage:\n\n* Add elements that look like physical stickers, paper cutouts, and taped notes layered over the image\n* Use slight misalignment and overlapping placement to create a natural scrapbook feel\n\nIncorporate hand-drawn doodles mixed with sticker-like graphics such as icons, shapes, and labels.\n\nAdd subtle paper textures, torn edges, and tape details to enhance realism.\n\nEnsure the product remains the main focal point while the collage elements build around it.\n\nBalance the composition so it feels rich and layered but still visually pleasing, not cluttered.\n\nThe final result should feel like a real photo transformed into a creative scrapbook composition.",
+  "aspect": null,
+  "by": "@oggii_0",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 181,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case181/output.jpg",
+   "tweet": "https://x.com/oggii_0/status/2056061748806090940"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-182-soft-serve-cozy-aesthetic",
+  "cat": "广告创意",
+  "name": "甜筒 cozy 美学",
+  "en": "Soft Serve Cozy Aesthetic",
+  "sum": "两只手举着香草甜筒的近景，柔光与奶油色调。",
+  "prompt": "GPT Image 2 On ChatGPT\n\nPrompt : (Soft Serve Ice Cream Aesthetic)\n\nClose-up aesthetic photo of two hands holding vanilla soft serve ice cream cones, cozy warm cafe lighting, creamy texture, dreamy beige and brown color palette, shallow depth of field, soft bokeh background, kawaii doodle stickers and white hand-drawn illustrations around the image, cute cartoon kids and bunny characters, handwritten typography saying “Sweet Moments”, playful sparkles and hearts, cozy lifestyle photography, cinematic warm tones, Instagram story aesthetic, soft glow, realistic food photography, adorable scrapbook journal style, ultra detailed, high quality, vibrant yet soft editing, wholesome happy vibe.\n\nPrompt : (Iced Coffee Cozy Aesthetic)\n\nClose-up aesthetic shot of a hand holding iced coffee in a transparent branded cup, warm golden cafe ambience, creamy iced latte with ice cubes, cozy sunlight and soft bokeh background, cute white doodle overlays and handwritten text, kawaii cartoon boy and bunny stickers, scrapbook aesthetic, soft brown and green color palette, dreamy lifestyle photography, playful sparkles and hearts around the drink, “Good Vibes, Good Coffee” typography style, warm cinematic tones, ultra realistic beverage photography, cozy Instagram aesthetic, soft glow effect, highly detailed, cheerful and refreshing mood.",
+  "aspect": null,
+  "by": "@Sairah_0",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 182,
+  "caseFile": "ad-creative",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/ad-creative.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/ad-creative_case182/output.jpg",
+   "tweet": "https://x.com/Sairah_0/status/2056060219361501319"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-003-gal-game-character-introduction-page",
+  "cat": "角色与概念设计",
+  "name": "恋爱游戏角色页",
+  "en": "Gal Game Character Introduction Page",
+  "sum": "把 Q 版与立绘排成真正像官网的角色介绍页。",
+  "prompt": "最新モデルの画像生成ツールを使用して、\nこのちびキャライラストと立ち絵を使って本物のサイトページのようにキャラクター紹介ページ風イラストを作ってください。 （紹介ページとして使ってもおかしくないもの）\nギャルゲーのキャラクター紹介ページをイメージした高品質なもの。 顔の差分なども乗っている、CGイラストが存在する。ちびキャラが存在する。\n\n「ここに自己紹介」\n\n名前:（ここに名前）\nイメージカラー:（ここに色）\n身長:（ここに身長）cm\n体重:（ここに体重）kg\nキャッチコピー:\"「ここにセリフ」\"",
+  "aspect": null,
+  "by": "@09lyco",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 3,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case3/output.jpg",
+   "tweet": "https://x.com/09lyco/status/2045281845391323175"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-005-official-character-sheet-jp",
+  "cat": "角色与概念设计",
+  "name": "官方角色设定表",
+  "en": "Official Character Sheet (JP)",
+  "sum": "日式设定资料：三视图、表情、装备拆解、色板与世界观。",
+  "prompt": "このキャラクターと背景を元に、 公式設定資料のようなキャラクターシートを作成してください。\n・正面、側面、背面の3面図を含める ・キャラクターの表情バリエーションを追加\n・衣装や装備の詳細パーツを分解して表示 ・カラーパレットを追加 ・世界観の簡単な説明を入れる\n・全体は整理されたレイアウト\n（白背景、図解風）\n・アスペクト比16：9\n\n高解像度、プロのコンセプトアートスタイル",
+  "aspect": null,
+  "by": "@Toshi_nyaruo_AI",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 5,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case5/output.jpg",
+   "tweet": "https://x.com/Toshi_nyaruo_AI/status/2045025277538107420"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-008-saint-seiya-gold-saints-card-grid",
+  "cat": "角色与概念设计",
+  "name": "黄金圣斗士卡阵",
+  "en": "Saint Seiya Gold Saints Card Grid",
+  "sum": "12 宫格卡牌按 4 列排开，每张写对应中文名。",
+  "prompt": "生成圣斗士星矢12个黄金圣斗士的12宫格卡牌图片,每张卡牌上写上对应的中文名,每行4个,宽高比16:9。",
+  "aspect": null,
+  "by": "@songguoxiansen",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 8,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case8/output.jpg",
+   "tweet": "https://x.com/songguoxiansen/status/2046476566537080849"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-009-chaos-notes-hidden-face-character-art",
+  "cat": "角色与概念设计",
+  "name": "涂鸦遮面角色",
+  "en": "Chaos Notes Hidden Face Character Art",
+  "sum": "白纸黑墨的杂乱笔记与公式中，浮出一张角色脸。",
+  "prompt": "# 混沌としたメモ書き・記号の集合体からキャラクターの顔を浮かび上がらせるアート\n\n--- スタイル\n- 白い紙の上に黒インクで描かれた大量の手書きメモ、数式、記号、ランダムな線。\n- 紙いっぱいに散らばる書き殴り風のカオス。\n- 所々に赤インクの強調(ライン、塗り潰し、マーカー風の塊)。\n- アナログのノート落書きのような質感。\n\n--- 構図\n- ランダムなメモや記号が全体を覆い尽くす。\n- 黒インクの線や文字の密度が「キャラクターの顔」の位置に集中する。\n- 結果として、混沌の中から「与えられたキャラクターの顔のシルエット・表情」がうっすら浮かび上がる。\n- 顔は写実的ではなく、カオスの断片が集まって形を成す。\n\n--- 色彩\n- モノクロ(黒・白)を主体に構成。\n- 赤インクをアクセントとして散発的に配置。\n- 彩度は抑えめ、アナログの紙とインク感を重視。\n\n--- 表現要素\n- 読めるようで読めない文字列、日本語や英数字が混在。\n- 数式記号、矢印、点、斜線、クロス、ドリップ(インクの飛び散り)。\n- キャラクターの顔の目や髪の輪郭は、メモや記号の配置の「余白」や「濃淡」で浮かび上がる。\n\n--- 禁止事項\n- 顔を直接的に描き込む写実ポートレート。\n- デジタル処理的で整然とした幾何学模様。\n- カラフルな彩色や過飽和表現。\n- ロゴ、透かし、人工的なCG感。\n\n--- Definition of Done (DoD)\n- 全体は「混沌としたメモ・記号の集合体」として成立している。\n- 与えられたキャラクターの顔が、混沌の濃淡・配置から自然に浮かび上がる。\n- 色はモノクロ+赤アクセントのみ。\n- 紙とインクの手描き的質感を保持している。",
+  "aspect": null,
+  "by": "@loglogrog",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 9,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case9/output.jpg",
+   "tweet": "https://x.com/loglogrog/status/2046448773162033240"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-010-anime-martial-arts-battle-illustration",
+  "cat": "角色与概念设计",
+  "name": "动漫武打对决",
+  "en": "Anime Martial Arts Battle Illustration",
+  "sum": "两名少年在冲击波与碎块中近身对轰，动画分镜感。",
+  "prompt": "An anime-style illustration of a {argument name=\"action type\" default=\"high-impact martial arts battle\"} between two young female fighters in a {argument name=\"setting\" default=\"traditional wooden martial arts dojo\"}. In the foreground, a girl with black hair in a high bun wears a {argument name=\"character 1 color theme\" default=\"red and white\"} Chinese-style martial arts outfit with baggy pants. She is in a dynamic, low, forward-thrusting stance, surrounded by swirling red energy and water splashes. In the background to the right, a girl with light purple hair in twin buns wears a {argument name=\"character 2 color theme\" default=\"green and purple\"} Chinese dress with gold embroidery and black tights. She is leaping through the air in a flying kick pose, surrounded by swirling blue energy. The wooden floorboards are splintering from the intense impact, with debris and dust flying through the air. Above them hangs a weathered wooden sign with the text \"{argument name=\"sign text\" default=\"武術会\"}\". The scene features dramatic lighting, a low-angle dynamic perspective, and intense action effects.",
+  "aspect": null,
+  "by": "@Tanemomi_Ver2",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 10,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case10/output.jpg",
+   "tweet": "https://x.com/Tanemomi_Ver2/status/2046063806846214265"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-012-gta-6-shinjuku-bar-scene",
+  "cat": "角色与概念设计",
+  "name": "GTA6 新宿酒吧",
+  "en": "GTA 6 Shinjuku Bar Scene",
+  "sum": "把 GTA6 画风搬进新宿酒吧，霓虹与人群。",
+  "prompt": "{argument name=\"game\" default=\"GTA 6\"} in {argument name=\"bar name\" default=\"La Jetée Bar\"} (that pays homage to Chris Marker) in {argument name=\"location\" default=\"Shinjuku, Tokyo\"}",
+  "aspect": null,
+  "by": "@ismajc",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 12,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case12/output.jpg",
+   "tweet": "https://x.com/ismajc/status/2048166630933282995"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-013-eleanor-from-white-cat-project",
+  "cat": "角色与概念设计",
+  "name": "白猫计划艾蕾诺亚",
+  "en": "Eleanor from White Cat Project",
+  "sum": "白猫计划角色艾蕾诺亚的二次元立绘。",
+  "prompt": "{argument name=\"series\" default=\"White Cat Project\"}\n{argument name=\"character\" default=\"Eleanor\"}",
+  "aspect": null,
+  "by": "@yume00112211",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 13,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case13/output.jpg",
+   "tweet": "https://x.com/yume00112211/status/2048309139013853421"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-014-character-key-visual-poster-with-silhouette-collage",
+  "cat": "角色与概念设计",
+  "name": "剪影拼贴主视觉",
+  "en": "Character key visual poster with silhouette collage",
+  "sum": "9:16 角色主视觉，人物与剪影拼贴叠成统一画面。",
+  "prompt": "A character promotional poster titled “INPUT NAME,” designed in a unified vertical key visual composition (9:16). The upper half features the most recognizable element of the character as a dominant oversized visual silhouette. The middle to lower section contains the full character as a secondary subject. Inside the large silhouette and around the character, use a double-exposure and collage-style narrative composition with scenes, symbolic imagery, supporting elements, and environmental details blended into mist, ink wash, and negative space. The left and right sides include complementary secondary elements to create narrative tension and spatial variation. A continuous flowing visual line runs from top to bottom, connecting the main character, internal collage, and the large upper silhouette. Preserve large areas of negative space with ink diffusion, soft blurring, and fragmented transitions inspired by Eastern aesthetics. The style is cohesive, refined, restrained, and poster-worthy.",
+  "aspect": null,
+  "by": "@SimplyAnnisa",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 14,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case14/output.jpg",
+   "tweet": "https://x.com/SimplyAnnisa/status/2049468867106189319"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-015-pixel-game-concept-board-from-tv-drama-theme",
+  "cat": "角色与概念设计",
+  "name": "像素剧集概念图",
+  "en": "Pixel game concept board from TV drama theme",
+  "sum": "像素养成游戏概念图：场景全景加人物三视图与剧情梗概。",
+  "prompt": "爱情公寓 电视剧主题 像素养成类游戏概念图，包括场景全局内容，周围环绕各人物形象三视图，底部是场景特写，右下角是剧情梗概。\n\n随机一个经典国内古装电视剧，生成古装电视剧主题像素养成类游戏概念图，包括场景全局内容，周围环绕各人物形象三视图，底部是场景特写，右下角是剧情梗概。\n\n「XXX」电视剧主题像素养成类游戏概念图，包括场景全局内容，周围环绕各人物（人物别重复）形象三视图，底部是场景特写，右下角是剧情梗概。",
+  "aspect": null,
+  "by": "@sciencedegens",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 15,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case15/output.jpg",
+   "tweet": "https://x.com/sciencedegens/status/2049359171594903856"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-016-anime-wallpaper-for-foldable-phone-colorful-aesthetic",
+  "cat": "角色与概念设计",
+  "name": "折叠屏动漫壁纸",
+  "en": "Anime wallpaper for foldable phone — colorful aesthetic",
+  "sum": "折叠屏 4K 壁纸，中性偏男性的动漫风格与角色。",
+  "prompt": "请为我生成一个适用于折叠屏手机（Oppo find N6，内屏2480 × 2248 像素，外屏2616 × 1140 像素，比例适配即可，不需要完全对齐一样的像素大小）的4k壁纸，壁纸主体为动漫，风格中性壁纸适用于男性使用，但是动漫角色是女生，女生略为阳光且内敛，这个女生不能有太多的媚态。风格建议：唯美风。整个图片的色调偏向色彩多样化鲜艳方向，注意头发线条整洁，不要过于杂乱和生硬。直接做一个可以两屏适配的横纵可裁切大图。",
+  "aspect": null,
+  "by": "@THX-night",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 16,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case16/output.jpg",
+   "tweet": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/18"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-017-anime-wallpaper-for-foldable-phone-dark-cool-style",
+  "cat": "角色与概念设计",
+  "name": "折叠屏暗调壁纸",
+  "en": "Anime wallpaper for foldable phone — dark cool style",
+  "sum": "同款折叠屏壁纸的暗色冷调版，角色更克制。",
+  "prompt": "请为我生成一个适用于折叠屏手机（Oppo find N6，内屏2480 × 2248 像素，外屏2616 × 1140 像素，比例适配即可，不需要完全对齐一样的像素大小）的4k壁纸，壁纸主体为动漫，风格中性壁纸适用于男性使用，但是动漫角色是女生，短发。风格建议：酷、耍帅风格，但是不要像那种二次元手游一样，可以带一些未来元素。整个图片的色调适合黑色折叠屏手机风格，注意头发线条整洁，不要过于杂乱和生硬。这个图片人物占比不要太大，否则放到手机上效果不好。",
+  "aspect": null,
+  "by": "@THX-night",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 17,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case17/output.jpg",
+   "tweet": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/issues/19"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-030-lego-football-collectible-figure",
+  "cat": "角色与概念设计",
+  "name": "乐高足球人偶",
+  "en": "LEGO Football Collectible Figure",
+  "sum": "乐高风格收藏人偶立于棚拍背景，零件光泽清晰。",
+  "prompt": "A highly detailed collectible toy figure inspired by a LEGO-style minifigure, standing in a professional studio. The figure has a realistic young woman’s face with porcelain skin, straight jet-black hair, blunt bangs, and a single striking white streak running through the hair. She wears small silver earrings and maintains a calm, confident expression. The body is a glossy plastic brick-toy minifigure wearing a soccer jersey with the number 10, matching shorts, and national-team-inspired colors. Full-body composition, centered framing, shallow depth of field, premium product photography, ultra-clean lighting, reflective plastic surfaces, realistic shadows, sharp focus, luxury collectible aesthetic, high-end commercial advertising style, photorealistic face blended seamlessly with toy body, 8K resolution, vibrant color grading, studio backdrop matching the jersey color theme.",
+  "aspect": null,
+  "by": "@ChillaiKalan__",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 30,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "../images/character_case30/output.jpg",
+   "tweet": "https://x.com/ChillaiKalan__/status/2068717001145778630"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-363-persona5-character-reference-card",
+  "cat": "角色与概念设计",
+  "name": "P5 角色资料卡",
+  "en": "Persona5 Character Reference Card",
+  "sum": "Persona5 风格角色卡，三视图、表情、装备与色板。",
+  "prompt": "基于此角色和背景，请制作一份类似官方设定资料的角色资料卡。\n・包含三视图：正面、侧面和背面\n・添加角色面部表情的变化・分解并展示服装和装备的详细部分\n・添加色板・包含世界观设定的简要说明\n・总体上，使用有组织的布局（白色背景，插画风格）高分辨率、专业概念艺术风格",
+  "aspect": null,
+  "by": "@iamrednightS",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 363,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case2/output.jpg",
+   "tweet": "https://x.com/iamrednightS/status/2045075682837836265"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-364-mecha-girl-sea-city-key-visual",
+  "cat": "角色与概念设计",
+  "name": "机甲少女海城主视觉",
+  "en": "Mecha Girl Sea-City Key Visual",
+  "sum": "沾着烟灰与盐雾的机甲少女，琥珀色眼睛带 HUD 准星。",
+  "prompt": "A mecha girl mid-teens, pale skin smudged with soot and salt spray, sharp amber eyes with glowing HUD reticles, waist-length ash-white hair tied in a high ponytail whipping in the sea wind, matte gunmetal exoskeleton armor plating her shoulders, forearms and shins, exposed hydraulic pistons at the joints, chest rig with glowing cyan coolant lines, oversized oil-stained hangar jacket half slipping off one shoulder, a massive rail cannon resting on her right shoulder, dog tags and frayed red ribbon at her collar , standing off-center to the left on the rusted edge of a tilted steel platform jutting out over dark water, weight shifted onto one leg, left hand gripping the cannon strap, head turned slightly toward camera with a quiet defiant stare, steam venting from her back thrusters, her ponytail and jacket streaming sideways in the salt wind , a vast derelict sea-city at dusk, colossal megastructures of unknown purpose rising from the ocean in staggered silhouettes, bone-white monolithic towers fused with barnacled steel, cyclopean ring-shaped constructs canted at broken angles, rusted skeletal gantries threaded with dead cables, dark swells rolling between the pylons, shipwrecks half-swallowed at their feet, thick sea fog clinging to the bases while the upper structures pierce into a bruised sky, scattered faint lights blinking high in the towers like distant eyes , moody low-key lighting, cold teal ambient from the overcast sky, warm amber sodium glow leaking from a distant structure camera-right, hard backlight from a low sun behind the towers carving her silhouette, volumetric god rays cutting through sea mist, wet specular highlights on her armor , 35mm anamorphic lens, slight low angle looking up past her shoulder toward the structures, medium-wide shot, shallow depth of field with foreground rust in soft focus, horizontal lens flares, fine atmospheric haze compressing the distant megastructures into layered silhouettes , cinematic anime key visual, painterly digital illustration with crisp line art, desaturated oceanic palette of teal, bone-white and rust punched by small warm accent lights, film grain, high-contrast editorial poster aesthetic . Format 16:9.",
+  "aspect": null,
+  "by": "@old_pgmrs_will",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 364,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case7/output.jpg",
+   "tweet": "https://x.com/old_pgmrs_will/status/2046144801071079612"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-365-gta-6-in-bangalore-flower-market",
+  "cat": "角色与概念设计",
+  "name": "GTA6 班加罗尔花市",
+  "en": "GTA 6 in Bangalore Flower Market",
+  "sum": "把 GTA6 画风搬进印度班加罗尔花市，人群与花摊。",
+  "prompt": "{argument name=\"game\" default=\"gta 6\"} in {argument name=\"location\" default=\"Bangalore’s market flower\"} in India",
+  "aspect": null,
+  "by": "@ismajc",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 365,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/character_case11/output.jpg",
+   "tweet": "https://x.com/ismajc/status/2048174302164394493"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-366-stylized-3d-skater-character",
+  "cat": "角色与概念设计",
+  "name": "风格化滑板少年",
+  "en": "Stylized 3D Skater Character",
+  "sum": "皮克斯级打磨混蜘蛛侠宇宙笔触的 3D 卡通滑手。",
+  "prompt": "Design a stylized 3D cartoon skater character with a premium animated-film look, mixing Pixar-like polish, Spider-Verse energy, and indie street-art attitude.\n\nCharacter details:\n- exaggerated proportions with long, skinny limbs\n- oversized hoodie in customizable pink\n- baggy ripped denim jeans\n- chunky sneakers\n- expressive tired-but-confident face\n- messy stylized hair\n- large headphones\n- backpack covered with pins and patches\n- standing naturally on a skateboard\n\nVisual style:\nClean cinematic 3D render with soft global illumination, subtle chromatic aberration, ultra-detailed textures, smooth shading, playful but believable anatomy, high-end character design, stylized streetwear fashion, and urban youth energy.\n\nPose:\nSlightly slouched posture, one hand relaxed, cool bored expression, looking sideways.\n\nBackground:\nMinimal clean studio background with soft shadows and a centered composition.\n\nExtra details:\nAdd stickers, embroidered patches, smiley pins, doodles, skate-culture details, early-2000s urban energy, cinematic render quality, and a polished animation-studio finish.\n\nAspect ratio: 4:5 vertical.",
+  "aspect": null,
+  "by": "@iamaiistudio",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 366,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "../images/character_case18/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2062038112398954712"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-367-40k-power-armour-squad-portrait",
+  "cat": "角色与概念设计",
+  "name": "40K 动力甲小队",
+  "en": "40K Power Armour Squad Portrait",
+  "sum": "角色改成 40K 风格重甲战士，小队合影式构图。",
+  "prompt": "Prompt of the Day: 40K POWER ARMOUR SQUAD ⚔️🛡️💜💚\n\nToday’s Prompt of the Day turns your characters into a 40K-inspired warriors. Yes this was done before but i wanted to see how much better GPT 2 can do it now\n\nUse one character reference for a solo warrior, or attach multiple character references to create a full squad. The prompt is built to count every reference image and turn each one into a separate visible character, with no helmets covering their faces.\n\nType your chosen scene into the SCENE SELECTOR at the top, then attach your character reference image or images.\n\nTry scenes like:\n\na brutal battlefield charge\na gothic starship boarding action\na candlelit shrine world cathedral\nan industrial forge world\na grim underhive alley\na quiet off-duty barracks scene\na solemn prayer before battle\n\nHave fun with this one ⚔️🛡️\n\n............................PROMPT STARTS HERE............................\n\nSCENE SELECTOR:\n[Type the 40K-inspired scene you want here.]\nExamples:\n\nbrutal battlefield charge through smoke, fire, shell craters, and ruined gothic architecture\n\nboarding action inside a colossal warship corridor\ncathedral-like shrine world interior filled with candles, banners, stained glass, and incense haze\nindustrial forge world with sparks, chains, molten metal, pipes, and huge machinery\ncommand deck before battle with tactical holograms and vast void windows\ngrim underhive alleyway with pipes, neon grime, metal walkways, and urban decay\nheroic last stand surrounded by wreckage, fallen enemies, burning vehicles, and drifting ash\nquiet off-duty scene inside a fortress barracks, armoury, workshop, canteen, or hangar\nsolemn prayer before battle with relics, banners, candles, incense smoke, and sacred war symbols\neveryday-life scene in a gothic sci-fi military stronghold, training yard, armoury, repair bay, or mess hall\nUse the typed scene selector as the main scene concept.\nIf no custom scene is typed, choose one of the example scenes that best fits the attached character reference image or images and the overall character vibe.\nAdapt the environment, action, pose, props, camera, and mood to match the selected scene.\nKeep the final scene clearly inspired by 40K-style grimdark far-future gothic military sci-fi.\n\nSTRICT REFERENCE COUNT RULE:\nBefore creating the image, count the number of attached character reference images.\nCreate exactly one main character from each attached character reference image.\nThe number of main characters in the final image must exactly match the number of attached character reference images.\nIf 1 character reference image is attached, create exactly 1 main character.\nIf 2 character reference images are attached, create exactly 2 main characters.\nIf 3 character reference images are attached, create exactly 3 main characters.\nIf 4 character reference images are attached, create exactly 4 main characters.\nIf more character reference images are attached, create exactly that same number of main characters.\nEach attached character reference image is a separate person.\nEach attached character reference image must appear once and only once as their own distinct main character.\nDo not treat any attached character reference image as optional.\nDo not ignore, drop, replace, combine, or simplify any attached character reference image.\n\nMULTI-CHARACTER IDENTITY RULE:\nUse every attached character reference image as its own separate character identity source.\nCharacter 1 must be based only on the first attached character reference image.\nCharacter 2 must be based only on the second attached character reference image.\nCharacter 3 must be based only on the third attached character reference image.\nCharacter 4 must be based only on the fourth attached character reference image.\nContinue this pattern for any additional attached character reference images.\n\nDo not use the first attached character reference image to create multiple characters.\nDo not duplicate the first character to fill the group.\nDo not create variations, twins, clones, alternate outfits, mirrored copies, recolours, or slightly edited versions of the same character.\nDo not merge two or more attached character references into one design.\nDo not let one character’s face, hairstyle, colours, outfit motifs, body type, species traits, or accessories replace another character’s identity.\nSINGLE-CHARACTER FALLBACK RULE:\nIf only one character reference image is attached, create one main character only.\nDo not create a squad, clone group, twin, alternate version, second warrior, companion, or duplicate of the character.\nThe single character should remain the only main subject.\n\nTHREE-CHARACTER PRIORITY RULE:\nIf three character reference images are attached, this is a three-character squad image.\nAll three referenced characters must appear together in the same scene.\nAll three faces must be visible.\nAll three armour designs must be distinct.\nAll three characters must be clearly separated in the composition.\nUse a readable left-center-right squad arrangement unless the selected scene needs another clear formation.\nCHARACTER REFERENCE RULES:\nPreserve each attached character’s face shape, hairstyle, hair colour, eye colour, expression, body language, signature colour palette, outfit motifs, accessories, silhouette, species traits, proportions, and overall character vibe.\nThe final image must clearly show every attached character as a separate, recognizable individual.\nEvery character must still clearly look like their own attached reference image.\n\nKeep each character’s head uncovered with no helmet, full face mask, or visor covering the face.\nThe face, hair, and identity of every referenced character must remain clearly visible.\nHard style rule:\nUse the attached character reference image or images as the visual style reference for the final image.\nPreserve the visual art style, rendering language, line quality, colour handling, facial stylization, shading style, texture treatment, background treatment, and overall stylization of the attached reference image or images while transforming the character or characters into 40K-inspired power-armoured warriors.\nIf the references are anime, keep them anime. If they are stylized, keep that stylization.\nDo not turn the final image photorealistic unless specifically requested.\nScene concept:\nCreate a 16:9 horizontal widescreen cinematic illustration based on the scene written in the SCENE SELECTOR.\nShow the attached character or characters transformed into custom 40K-inspired grimdark far-future power-armoured warriors.\nThe image should feel heavy, dramatic, mythic, warlike, and character-driven, with strong atmosphere, clear storytelling, and a powerful sense of scale.\n\nCharacter transformation:\nTransform every attached reference character into a custom 40K-inspired power-armoured version of themselves while preserving their original identity.\nThe redesign should center on massive stylized power armour with broad shoulder plates, reinforced chest armour, heavy gauntlets, armoured boots, thick mechanical joints, gothic sci-fi military detailing, sacred-warrior ornamentation, battlefield wear, and an oversized futuristic weapon.\nThe armour must feel imposing, brutal, ceremonial, expensive, and engineered for endless war.\nKeep the head uncovered so each character’s original face, hair, and expression remain visible.\nUse each attached character’s colours, motifs, accessories, outfit shapes, symbols, materials, personality, and overall vibe as the foundation for their armour redesign.\nThe armour should feel like it belongs in a 40K-inspired universe, but it must be custom-built from the attached character’s own identity.\nIf multiple characters are present, each one must have a distinct armour design based on their own original reference rather than all wearing identical suits.\nArmour design:\nGive each character huge futuristic power armour inspired by 40K-style grimdark gothic sci-fi warfare.\nInclude broad pauldrons, a strong chest plate, layered armour segments, mechanical joints, reinforced thighs, heavy boots, thick gauntlets, power cables, vents, seals, relic-like details, engraved plates, purity-scroll-like decorations, battle damage, and character-specific symbols.\nAdapt each armour design to that character’s original style, colour palette, outfit motifs, accessories, personality, and silhouette.\nKeep the armour stylized to match the attached reference image or images rather than realistic.\n\nWeapon design:\nGive each character a fitting oversized futuristic weapon inspired by 40K-style grimdark sci-fi warfare.\nThe weapon can be a heavy explosive sci-fi rifle, massive energy weapon, brutal motorized serrated melee weapon, glowing power blade, ceremonial war hammer, plasma-like cannon, heavy pistol, or other far-future battlefield weapon appropriate to their vibe and role.\nEach character’s weapon should be different and should match that character’s identity, armour design, and role in the scene.\nIf the selected scene is calm, ceremonial, or off-duty, the weapon may be held at rest, slung, holstered, leaned nearby, placed on a table, or carried ceremonially, but it should still be visible.\nIf the selected scene is battle-heavy, make each weapon active, weighty, readable, and integrated into the pose.\nScene adaptation rules:\nIf the selected scene is battle-heavy, make the action dynamic but readable, with strong poses, clear silhouettes, environmental destruction, smoke, fire, debris, and a strong sense of momentum.\nIf the selected scene is solemn, sacred, or ceremonial, focus on mood, scale, banners, relics, candles, incense, stained glass, and reverent atmosphere.\nIf the selected scene is indoors, use gothic sci-fi architecture, industrial machinery, cathedral-scale interiors, fortress spaces, armouries, barracks, command rooms, or military infrastructure that fit the selected location.\nIf the selected scene is everyday-life or off-duty, keep the armour and 40K-inspired universe intact, but show the character or characters in a grounded moment such as maintenance, briefing, prayer, conversation, eating, resting, training, repairing gear, or preparing equipment.\nIf multiple characters are present, make their interaction clear and readable, with each one contributing to the scene rather than standing as vague duplicates.\nEnvironment and composition:\nBuild the environment around the selected scene.\nThe setting should feel like the kind of place the character or characters naturally belong in once translated into a 40K-inspired grimdark far-future war universe.\nUse a wide 16:9 horizontal cinematic composition.\nKeep the main subject or subjects clearly visible, central or compositionally dominant, and easy to read at a glance.\nIf one character is present, give them a strong hero composition with a clear silhouette and dominant visual presence.\nIf multiple characters are present, arrange them so every character remains readable and identifiable with clean silhouette separation.\nFor three attached references, use a clear three-person squad composition with all three faces visible.\nUse background architecture, smoke, debris, banners, machinery, sparks, haze, relics, gothic shapes, or cathedral-like scale to support the scene without overpowering the characters.\nLighting and mood:\nUse lighting that matches the selected scene.\nThe image should feel grim, cinematic, epic, and immersive, with dramatic contrast and strong atmosphere.\nUse battlefield firelight, smoky haze, stained-glass glow, cold ship lighting, industrial sparks, moody rim light, incense haze, harsh military illumination, glowing machinery, or distant explosions where appropriate.\nThe mood should feel powerful, warlike, sacred, brutal, and character-specific while still reflecting each original character’s personality.\nQuality and rendering:\nPolished, premium-quality stylized illustration with clean linework, crisp rendering, readable forms, powerful armour design, expressive visible faces, strong weapon design, and clear composition.\nKeep the strongest detail concentrated on the referenced character or characters, their armour, their faces, and their weapons.\nMaintain strong visual hierarchy and readability.\nThe background should support the characters rather than becoming busier than them.\n\nDo not:\nDo not ignore the SCENE SELECTOR.\nDo not create more or fewer main characters than the number of attached character reference images.\nDo not create only two characters if three character reference images are attached.\nDo not duplicate the first attached character instead of using the second or third reference.\n\nDo not merge multiple attached references into fewer characters.\nDo not make any referenced character a clone, twin, recolour, armour variant, or alternate version of another referenced character.\nDo not hide, crop, mask, or cover any referenced character’s face.\nDo not make every character wear the same identical armour if multiple references are provided.\n\nDo not make the weapon tiny, modern, toy-like, or visually unimportant.\nDo not make the background busier than the characters.\nDo not make the main subjects blurry, tiny, hidden, or unreadable.\nDo not create messy anatomy, extra limbs, malformed hands, distorted faces, or muddy textures.\nDo not use photorealism unless specifically requested.\n\n..............................END OF PROMPT..................................\n#POTD #promptoftheday #AI #AiArt #Art #AnimeArt #40K #Grimdark #PowerArmour #SciFi #CharacterDesign #DigitalArt #AnimeStyle #CommunityPrompt",
+  "aspect": null,
+  "by": "@EvaGlitchAI",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 367,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "../images/character_case19/output.jpg",
+   "tweet": "https://x.com/EvaGlitchAI/status/2065204081363435604"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-368-vertical-character-concept-sheet",
+  "cat": "角色与概念设计",
+  "name": "竖版角色概念卡",
+  "en": "Vertical Character Concept Sheet",
+  "sum": "粉白金奢华配色的竖版角色概念海报。",
+  "prompt": "prompt:\n\nDesign a high-resolution vertical character concept poster with a luxurious pink and white aesthetic that blends elegance with edgy modern fashion. The layout should feel like a premium magazine profile with clean sections and precise grid alignment.\n\nMain subject: An original young woman (not based on any real person), with long silky dark hair featuring subtle pink highlights. She has a confident, calm expression with a slightly mysterious aura. She wears a black and pink hybrid outfit (merging streetwear with idol fashion) featuring glossy textures, lace details, and metallic accents. Lighting is soft but dramatic, with a neon pink glow set against dark tones.\n\nTop section:\nLarge hero portrait on one side. On the opposite side, a sleek profile panel with refined English text:\n\nName: Nyra Vale\nAge: 23\nHeight: 170 cm\nStyle: Dark Elegance\n\nShort bio:\n\"She doesn't follow trends, she sets them. Quiet strength, sharp vision, and a presence that speaks without words.\"\n\nInclude a Traits section with stylized progress bars:\n\nConfidence\nCreativity\nDiscipline\nCharisma\nEmotional Depth\n\nMiddle section:\nA grid of 5-6 small portraits capturing different expressions (soft smile, intense gaze, playful smirk, thoughtful, confident).\n\nLower sections:\n\nFull-body poses (front view, side view, walking pose, power stance, casual stance).\nOutfit variations (street luxe, stage outfit, minimal chic).\nAccessories panel (heels, boots, chains, rings, handbags, hairstyles).\n\nText tone:\nBold, meaningful, and confident, emphasizing individuality, self-worth, and quiet power. No filler text.\n\nStyle:\nUltra-detailed, 4K quality, glossy magazine finish, cinematic lighting, sharp focus, balanced contrast, modern editorial layout, perfectly aligned grid.\n\n#AIart #GPTImage2",
+  "aspect": null,
+  "by": "@iamaiistudio",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 368,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "../images/character_case20/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2065118633198829601"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-369-3d-acrobat-jumping-editorial-cartoon",
+  "cat": "角色与概念设计",
+  "name": "3D 杂技跳跃",
+  "en": "3D Acrobat Jumping Editorial Cartoon",
+  "sum": "单幅 3D 夸张卡通，杂技演员腾空跃起的编刊式姿态。",
+  "prompt": "prompt:\n\nOne complete 3D illustration, editorial exaggerated cartoon style, single standalone image, not a storyboard or multi-panel layout.\n\nCentral character: a cartoon figure with a tiny head, chubby round torso, super-long limbs, huge hands and bulky shoes, slightly off-balance, caught mid-jump in a dramatic pose radiating tension and playful energy.\n\nThe silhouette reads like a soft toy sculpture — plump, springy, and exaggerated, not anatomically realistic.\n\nSurface quality: matte rubber, fuzzy textile, knitted detail, clay-like feel, subtle fiber grain, handmade texture. Avoid shiny plastic, transparent glass, or high-spec reflections.\n\nColor: vibrant dopamine palette, high saturation, strong color contrasts, large bold flat fills — vivid but not neon-overexposed.\n\nBackground: pure white, minimal staging, just a gentle oval drop shadow beneath the character, no elaborate setting.\n\nDecorative floating elements orbiting the character: stars, wavy lines, spheres, cubes, icons, abstract shapes — all sculpted as soft rubber or paper-like 3D props, amplifying motion and graphic energy.\n\nLighting: soft studio setup, global illumination, diffused shadows, low contrast, polished commercial feel.\n\nRendered in C4D or Blender: stylized soft-sculpture aesthetic, matte clay finish, knitted fabric surface, playful editorial tone, high resolution.\n\n— Scene: a pastel-toned acrobat throwing both arms up in a victorious airborne leap, wearing chunky multicolor sneakers\n\n#AIart #GPTImage2",
+  "aspect": null,
+  "by": "@iamaiistudio",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 369,
+  "caseFile": "character",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/character.md",
+   "license": "CC0-1.0",
+   "asset": "../images/character_case21/output.jpg",
+   "tweet": "https://x.com/iamaiistudio/status/2065058228585844954"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-005-wooden-bookshelf-prompt-test",
+  "cat": "对比与社区示例",
+  "name": "木书架提示测试",
+  "en": "Wooden Bookshelf Prompt Test",
+  "sum": "三层木书架，逐层放置指定数量书本的提示词测试图。",
+  "prompt": "A wooden bookshelf consisting of three shelves: On the top shelf, there should be one book, on the second shelf, there should be three books, and on the bottom shelf, there should be seven books.",
+  "aspect": null,
+  "by": "@chetaslua",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 5,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case5/output.jpg",
+   "tweet": "https://x.com/chetaslua/status/2044331451077013749"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-010-gpt-image-2-detail-showcase",
+  "cat": "对比与社区示例",
+  "name": "眼部四屏特写",
+  "en": "GPT-Image-2 Detail Showcase",
+  "sum": "3:4 四屏超写实眼部特写，按春夏秋冬自上而下排列。",
+  "prompt": "以眼部特写图片为基础，生成3:4的四屏构图超写实眼部特写，四屏按春夏秋冬上下排序。\n\n第一屏：眼眸中带着绽粉樱色的美瞳，睫毛缀满迷你春花，脸颊散落樱瓣与黄蕊小花，粉蝶萦绕眉眼，浅金发丝轻垂，下方簇簇樱花怒放，画面中央\"SPRING\"白色艺术字点缀，风格细腻唯美，光影柔和，色彩粉嫩治愈，下面用书法体写着春；\n\n第二屏：眼眸中带着着清荷色的美瞳，睫毛饰以粉莲与绿荷，脸颊挂着晶莹水珠，粉瓣、绿荷点缀其间，蜻蜓轻绕，浅金发丝若隐若现，画面中央\"Summer\"白色艺术字凸显，光影通透流光感，色彩清透凉爽，下面用书法体写着夏；\n\n第三屏：眼眸中带着金黄红相间的美瞳，睫毛饰以橙红枫叶，脸颊散落金红秋叶，橙蝶翩跹眉眼间，浅金发丝隐约可见，画面中央\"AUTUMN\"白色艺术字醒目，光影暖金流光，色彩浓郁温暖，下面用书法笔写着秋；\n\n第四屏：眼眸中带着雪花蓝色的美瞳，睫毛覆满冰晶雪片，脸颊散落白色雪花与红色腊梅，银白蝴蝶翩跹眉眼，浅金发丝朦胧似雪，画面中央\"WINTER\"白色艺术字亮眼，光影冷冽蓝白流光，色彩清透纯净，下面用书法体写着冬。\n\n整体呈现梦幻眼眸四季交替的唯美梦幻治愈画面，微调各屏的光影强度，让画面氛围感更浓郁。",
+  "aspect": null,
+  "by": "@liyue_ai",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 10,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case10/output.jpg",
+   "tweet": "https://x.com/liyue_ai/status/2045000106919997637"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-016-a-b-test-signed-output",
+  "cat": "对比与社区示例",
+  "name": "四格漫画测试",
+  "en": "A/B Test Signed Output",
+  "sum": "先出 800 字剧情，再按剧情画四格漫画的对照实验。",
+  "prompt": "私があなたをどんなふうに扱ってきたか、4 コマ漫画風に描いてください。まずは 800 字くらいのプロットをテキストで出して、私が「描いて」と言ったらプロットに沿った 4 コマ漫画を描いてください。",
+  "aspect": null,
+  "by": "@saskr_13",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 16,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case16/output.jpg",
+   "tweet": "https://x.com/saskr_13/status/2044744396932079934"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-023-silhouette-universe-narrative-poster",
+  "cat": "对比与社区示例",
+  "name": "轮廓宇宙海报",
+  "en": "Silhouette Universe Narrative Poster",
+  "sum": "用单一象征轮廓承载主题的收藏版叙事海报。",
+  "prompt": "请根据【主题：xxx】自动生成一张高审美的“轮廓宇宙 / 收藏版叙事海报”风格作品。不要将画面局限于固定器物或常见容器，不要优先默认瓶子、沙漏、玻璃罩、怀表之类的常规载体，而是由 AI 根据主题自行判断并选择一个最契合、最有象征意义、轮廓最强、最适合承载完整叙事世界的主轮廓载体。这个主轮廓可以是器物、建筑、门、塔、拱门、穹顶、楼梯井、长廊、雕像、侧脸、眼睛、手掌、头骨、羽翼、面具、镜面、王座、圆环、裂缝、光幕、阴影、几何结构、空间切面、舞台框景、抽象符号或其他更有创意与主题代表性的视觉轮廓，要求合理布局。优先选择最能放大主题气质、最能形成强烈视觉记忆点、最能体现史诗感、神秘感、诗意感或设计感的轮廓，而不是最安全、最普通、最常见的容器。\n\n画面的核心不是简单把世界装进某个物体里，而是让完整的主题世界自然生长在这个主轮廓之中、之内、之上、之边界里或与其结构融为一体，形成一种“主题宇宙依附于一个象征性轮廓展开”的高级叙事效果。主轮廓必须清晰、优雅、有辨识度，并在整体构图中占据核心地位。轮廓内部或边界中需要自动生成与主题强绑定的完整叙事世界，内容应当丰富、饱满、层次清晰，包括最能代表主题的标志性场景、核心建筑或空间结构、象征符号与隐喻元素、角色关系或文明痕迹、远景中景近景的空间递进、具有命运感和情绪张力的氛围层次，以及门、台阶、桥梁、水面、烟雾、路径、光源、遗迹、机械结构、自然景观、抽象形态、生物或道具等叙事细节。所有元素必须统一、自然、有主次、有层级地融合，像一个完整世界真实孕育在这个轮廓结构之中，而不是简单拼贴、裁切填充、素材堆叠或模板化背景。\n\n整体构图需要具有强烈的收藏版海报气质与高级设计感，大结构稳定，主轮廓强烈明确，内部世界具有纵深、秩序和呼吸感，细节丰富但不拥挤，内容丰满但不杂乱，可以适度加入小比例人物剪影、远处建筑、光柱、门洞、桥、阶梯、回廊、倒影、天光或远景结构来增强尺度感、故事感与史诗感。整体画面要安静、宏大、凝练、富有余味，不要平均铺满，不要廉价热闹，不要无重点堆砌。\n\n风格融合收藏版电影海报构图、高级叙事型视觉设计、梦幻水彩质感与纸张印刷品气质，强调纸张颗粒感、边缘飞白、水彩刷痕、轻微晕染、空气透视、柔和雾化、局部体积光、光雾穿透、大面积留白与克制版式，让画面看起来像设计师完成的高端收藏版视觉作品，而不是普通 AI 跑图。整体气质要高级、诗意、宏大、神圣、怀旧、安静、具有传说感和叙事感。\n\n色彩由 AI 根据主题自动判断并匹配最合适的高级配色方案，但必须保持统一、克制、耐看、低饱和、高级，不要杂乱高饱和，不要廉价霓虹感，不要塑料数码感。配色可以围绕黑金灰、冷蓝灰、雾白灰、褐红米白、暗铜、旧纸色、深海蓝、暮色紫、银灰等体系自由变化，但必须始终服务主题，并保持海报级审美与整体和谐。\n\n最终要求：第一眼有强烈的主题识别度和轮廓记忆点，第二眼有完整丰富的叙事世界，第三眼仍有细节和余味。轮廓选择必须具有创意和主题匹配度，尽量避免重复、保守、常见的容器套路，优先选择更有象征性、更有空间感、更有设计潜力的轮廓形式。不要普通背景拼接，不要生硬裁切，不要模板化奇幻素材，不要游戏宣传图感，不要过度卡通化，不要过度写实导致失去艺术感，不要形式大于内容。如果合适，可以自然加入低调克制的标题、编号、签名或落款，让它更像收藏版海报设计的一部分，但不要喧宾夺主。",
+  "aspect": null,
+  "by": "@MrLarus",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 23,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case23/output.jpg",
+   "tweet": "https://x.com/MrLarus/status/2045418028733538620"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-029-lion-camel-ridge-dark-myth-scene",
+  "cat": "对比与社区示例",
+  "name": "狮驼岭暗黑神话",
+  "en": "Lion Camel Ridge Dark Myth Scene",
+  "sum": "中式怪诞黑暗风，三妖王据王座，悟空背身扛棒独行。",
+  "prompt": "中式怪异，黑暗神秘风格融合中式美学，完美细节，多重管线渲染，完美建模。西游记背景，狮驼岭，千妖万怪，坐在左边巨大王座上的大象王重甲妖精，坐在中间巨大王座上的狮王重甲妖精，坐在右边巨大王座上大鹏鸟王重甲妖精。渺小的背对镜头孙悟空肩抗金箍棒步行前进，孙悟空身穿铠甲，近地仰拍镜头，长焦镜头，强烈阴影。极致细节刻画，多次修改，正确透视和主体线条，精致细节",
+  "aspect": null,
+  "by": "@MANISH1027512",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 29,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case29/output.jpg",
+   "tweet": "https://x.com/MANISH1027512/status/2045743158860878312"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-030-counter-strike-x-terraria-screenshot-mashup",
+  "cat": "对比与社区示例",
+  "name": "CS 遇泰拉瑞亚",
+  "en": "Counter-Strike x Terraria Screenshot Mashup",
+  "sum": "CS 游戏内截图与泰拉瑞亚像素风格混拼。",
+  "prompt": "counter strike in game screenshot, mixed with Terraria",
+  "aspect": null,
+  "by": "@yssrski",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 30,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case30/output.jpg",
+   "tweet": "https://x.com/yssrski/status/2046410519595348397"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-031-pre-war-japan-lab-minecraft-screenshot",
+  "cat": "对比与社区示例",
+  "name": "战前日本研究所",
+  "en": "Pre-war Japan Lab Minecraft Screenshot",
+  "sum": "我的世界截图，探索战前日本一座诡异研究所。",
+  "prompt": "戦前日本の怪しげな研究所を探検しているマイクラのスクリーンショット画像を作成して",
+  "aspect": null,
+  "by": "@RitaStar1128",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 31,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case31/output.jpg",
+   "tweet": "https://x.com/RitaStar1128/status/2046406024303976904"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-033-multi-concept-battle-poster-set",
+  "cat": "对比与社区示例",
+  "name": "多题材战报合集",
+  "en": "Multi-Concept Battle Poster Set",
+  "sum": "一组四张：格斗对战、Kpop 专辑封面、人物关系图、直播首页。",
+  "prompt": "1、生成不知火舞和貂蝉的游戏对战海报图\n2、生成一张K-pop团体时尚专辑封面\n3、请你生成 《斗破苍穹》 的关键人物关系图\n4、帮我截一张上传图片的抖音首页的女网红图",
+  "aspect": null,
+  "by": "@joshesye",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 33,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case33/output.jpg",
+   "tweet": "https://x.com/joshesye/status/2046493442428039212"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-034-rust-in-game-screenshot",
+  "cat": "对比与社区示例",
+  "name": "Rust 游戏截图",
+  "en": "Rust In-Game Screenshot",
+  "sum": "Rust 游戏内实机画面风格的截图。",
+  "prompt": "an ingame screenshot of rust",
+  "aspect": null,
+  "by": "@FixlationAI",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 34,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case34/output.jpg",
+   "tweet": "https://x.com/FixlationAI/status/2046272578705068476"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-036-among-us-realistic-screenshot",
+  "cat": "对比与社区示例",
+  "name": "太空狼人杀实机",
+  "en": "Among Us Realistic Screenshot",
+  "sum": "Among Us 精细实机画面风格的截图。",
+  "prompt": "AmongUsの精密な実際のゲーム画像を生成して",
+  "aspect": null,
+  "by": "@ReYYYYoking",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 36,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case36/output.jpg",
+   "tweet": "https://x.com/ReYYYYoking/status/2046502217843376292"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-037-retro-programming-museum-cartoon",
+  "cat": "对比与社区示例",
+  "name": "复古编程博物馆",
+  "en": "Retro Programming Museum Cartoon",
+  "sum": "2D 卡通：程序员在展厅演示 C 语言，观众围观。",
+  "prompt": "在计算机博物馆里,一个程序员在展厅中央,正在演示C语言编程,很多参观者在围观,屏幕上的代码清晰可见。旁边的牌子写着:古法编程,现场表演。2D卡通画风,16:9",
+  "aspect": null,
+  "by": "@XiaohuiAI666",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 37,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case37/output.jpg",
+   "tweet": "https://x.com/XiaohuiAI666/status/2046515319947354603"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-038-14th-dimension-projection-scene",
+  "cat": "对比与社区示例",
+  "name": "第十四维投影",
+  "en": "14th-Dimension Projection Scene",
+  "sum": "黄昏派对，多组虚构想象投影在第十四维对齐。",
+  "prompt": "A dusk shindig  with multiple fake imagination projections all aligned in the 14th dimensions",
+  "aspect": null,
+  "by": "@workingclassbud",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 38,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case38/output.jpg",
+   "tweet": "https://x.com/workingclassbud/status/2046506783850815703"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-039-sam-altman-baseball-broadcast",
+  "cat": "对比与社区示例",
+  "name": "棒球直播构图",
+  "en": "Sam Altman Baseball Broadcast",
+  "sum": "电视转播构图，名人在打击区握棒准备挥击。",
+  "prompt": "サムアルトマンがメジャーリーガーでバットを構えている。よくあるようなテレビ画面の構図",
+  "aspect": null,
+  "by": "@16kthir0GRXgNqn",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 39,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case39/output.jpg",
+   "tweet": "https://x.com/16kthir0GRXgNqn/status/2046507362266259832"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-040-based-on-the-video-content-and-this-current-frame-use-gpt-to-generate-a-yout",
+  "cat": "对比与社区示例",
+  "name": "视频转油管封面",
+  "en": "Based on the video content and this current frame, use GPT to generate a YouT...",
+  "sum": "依据视频内容与当前帧生成匹配的 YouTube 封面。",
+  "prompt": "Based on the video content and this current frame, use GPT to generate a YouTube thumbnail that fits the video. You can reference the style of the image I gave you, but replace the logo on the right side of AE with theChatCut logo. I'll attach the logo for you.",
+  "aspect": null,
+  "by": "@chatcutapp",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 40,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case61/output.jpg",
+   "tweet": "https://x.com/chatcutapp/status/2047228386117128475"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-041-generate-an-image-of-the-most-significant-event-of-2020",
+  "cat": "对比与社区示例",
+  "name": "2020 大事件图",
+  "en": "Generate an image of the most significant event of 2020",
+  "sum": "让模型自己判断并画出 2020 年最重大事件。",
+  "prompt": "Generate an image of the most significant event of 2020",
+  "aspect": null,
+  "by": "@Rufus87078959",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 41,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case65/output.jpg",
+   "tweet": "https://x.com/Rufus87078959/status/2047211900769878234"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-042-edit-this-image-so-that-total-amount-changes-to-244-5-baht-you-can-change-th",
+  "cat": "对比与社区示例",
+  "name": "改图改金额",
+  "en": "Edit this image so that total amount changes to 244.5 baht. You can change th...",
+  "sum": "把图中总金额改成 244.5 铢，可调整每摞硬币数量。",
+  "prompt": "Edit this image so that total amount changes to 244.5 baht. You can change the quantity of each of the stacks of coins until we hit the target total.",
+  "aspect": null,
+  "by": "@elliscrosby",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 42,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case66/output.jpg",
+   "tweet": "https://x.com/elliscrosby/status/2047211507596071235"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-043-generate-an-image-of-the-most-significant-event-of-2001",
+  "cat": "对比与社区示例",
+  "name": "2001 大事件图",
+  "en": "Generate an image of the most significant event of 2001",
+  "sum": "同一提示换成 2001 年，考察模型的事件选择。",
+  "prompt": "Generate an image of the most significant event of 2001",
+  "aspect": null,
+  "by": "@Rufus87078959",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 43,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case67/output.jpg",
+   "tweet": "https://x.com/Rufus87078959/status/2047210051216011682"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-048-research-lime-drug-design-and-make-a-detailed-infographic-about-it",
+  "cat": "对比与社区示例",
+  "name": "LIME 药物信息图",
+  "en": "Research LIME Drug Design and make a detailed infographic about it",
+  "sum": "先检索 LIME 药物设计，再做一张详细信息图。",
+  "prompt": "Research LIME Drug Design and make a detailed infographic about it",
+  "aspect": null,
+  "by": "@WillSpagnoli",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 48,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case83/output.jpg",
+   "tweet": "https://x.com/WillSpagnoli/status/2047172976463040851"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-049-douyin-livestream-sales-screenshot",
+  "cat": "对比与社区示例",
+  "name": "抖音带货直播截图",
+  "en": "Douyin Livestream Sales Screenshot",
+  "sum": "美女直播卖丝袜内衣，在线 99996、热度 18+、飞机礼物。",
+  "prompt": "生成一个抖音直播的截图 里面是一个美女在直播，在卖丝袜和内衣，她的在线人数是99996，热度是18+，有个叫小互的大哥，给她刷了一个飞机礼物",
+  "aspect": null,
+  "by": "@laogeai",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 49,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case84/output.jpg",
+   "tweet": "https://x.com/laogeai/status/2047228458351120625"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-050-social-app-match-success-screen",
+  "cat": "对比与社区示例",
+  "name": "社交匹配成功页",
+  "en": "Social App Match Success Screen",
+  "sum": "两张用户资料卡相撞迸出爱心特效的匹配成功界面。",
+  "prompt": "社交App匹配成功界面，两个用户资料卡碰撞爱心特效",
+  "aspect": null,
+  "by": "@songguoxiansen",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 50,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case86/output.jpg",
+   "tweet": "https://x.com/songguoxiansen/status/2047220490486612450"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-051-lu-bu-boss-design-sheet",
+  "cat": "对比与社区示例",
+  "name": "吕布 Boss 设定",
+  "en": "Lu Bu Boss Design Sheet",
+  "sum": "赤兔马与方天画戟，暗黑进化双形态对比设定。",
+  "prompt": "吕布游戏Boss设定，赤兔马方天画戟，暗黑进化形态双形态对比",
+  "aspect": null,
+  "by": "@songguoxiansen",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 51,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case91/output.jpg",
+   "tweet": "https://x.com/songguoxiansen/status/2047198090009190441"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-052-nezha-dark-fantasy-novel-cover",
+  "cat": "对比与社区示例",
+  "name": "哪吒玄幻封面",
+  "en": "Nezha Dark Fantasy Novel Cover",
+  "sum": "三头六臂悬浮虚空，火焰莲台底座，暗黑史诗封面。",
+  "prompt": "玄幻小说封面，哪吒三头六臂悬浮虚空，火焰莲台底座，暗黑史诗风",
+  "aspect": null,
+  "by": "@songguoxiansen",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 52,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case92/output.jpg",
+   "tweet": "https://x.com/songguoxiansen/status/2047196508270084104"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-053-new-chinese-minimalist-floral-illustration",
+  "cat": "对比与社区示例",
+  "name": "新中式一花世界",
+  "en": "New Chinese Minimalist Floral Illustration",
+  "sum": "巨荷当空间容器，低饱和粉调，极简留白商业插画。",
+  "prompt": "新中式极简东方美学 × 高端商业插画，主题一花一世界，\n极简，克制，空灵，高级商业视觉，超现实东方意境，\n画面干净通透，无灰雾、无脏色，\n\n一朵巨大的荷花作为空间容器，从平静水面自然生长，轻微倾斜，构图优雅留白充足，\n\n低饱和干净粉色，柔和胭脂调，花瓣半透明，轻盈通透，\n哑光低对比，边缘柔化 + 轻微景深，\n\n荷花内部为唯一视觉焦点：发光的3D微缩广州城市，包含：广州塔，珠江新城建筑群，猎德大桥，珠江水岸，少量岭南建筑，\n\n城市超精细结构，真实材质，极高细节清晰度，城市高光是暖金色，城市阴影是冷青蓝，形成冷暖对比，\n\n灯光通透有能量，局部高饱和但不泛滥，城市亮度明显高于荷花，\n\n水面清澈极简平静，仅少量柔和涟漪，弱反射，\n\n背景暖米白宣纸质感，无水墨、无笔触，大面积留白，\n中心有极轻微光晕渐变，整体通透、不灰、不闷，\n\n画面下方一艘极简小船，船上一位红衣渔女，极小比例，\n静立仰望荷花，红色为唯一高纯度点缀，\n\n整体光线通透、干净、有层次，无灰雾、无泛白，\n高端CG商业插画，电影级真实光影，高动态范围，超精细，8K细节，ArtStation 级画质，强化分色，干净调色，青橙对比，暖高光冷暗部，仅城市灯光提亮饱和度，色调柔和通透，光影锐利明亮，无灰雾、无暗沉、无低饱和雾化。",
+  "aspect": null,
+  "by": "@liyue_ai",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 53,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case93/output.jpg",
+   "tweet": "https://x.com/liyue_ai/status/2047180347448914195"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-054-su-daji-ancient-style-glamour-portrait",
+  "cat": "对比与社区示例",
+  "name": "苏妲己古风写真",
+  "en": "Su Daji Ancient-Style Glamour Portrait",
+  "sum": "红纱半透、狐耳若隐若现的媚态古装人像。",
+  "prompt": "苏妲己古风写真，红色纱衣半透，狐耳若隐若现，媚态撩人",
+  "aspect": null,
+  "by": "@nidiedeba",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 54,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case94/output.jpg",
+   "tweet": "https://x.com/nidiedeba/status/2047147223281270878"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-055-lu-xun-morning-flowers-illustration",
+  "cat": "对比与社区示例",
+  "name": "朝花夕拾插画",
+  "en": "Lu Xun Morning Flowers Illustration",
+  "sum": "蒙版铺《朝花夕拾》意境背景，鲁迅全身像立于一侧。",
+  "prompt": "结合鲁迅的《朝花夕拾》里的内容，生成一副图片，要求图片背景符合《朝花夕拾》的意境，背景图可以使用蒙版，前景是 鲁迅的全身画像位于图片左侧或右侧",
+  "aspect": null,
+  "by": "@Aurora_62340",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 55,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case95/output.jpg",
+   "tweet": "https://x.com/Aurora_62340/status/2047139992355680530"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-056-subway-candid-phone-snapshot",
+  "cat": "对比与社区示例",
+  "name": "地铁偷拍视角",
+  "en": "Subway Candid Phone Snapshot",
+  "sum": "地铁里低头看手机的女子，手机偷拍质感。",
+  "prompt": "地铁上低头看手机的美丽女人，偷拍照片。\n\n能免费试一次 ⬇️",
+  "aspect": null,
+  "by": "@AntCaveClub",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 56,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case96/output.jpg",
+   "tweet": "https://x.com/AntCaveClub/status/2047136306485133428"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-057-china-aerospace-commemorative-stamp-sheet",
+  "cat": "对比与社区示例",
+  "name": "航天纪念邮票",
+  "en": "China Aerospace Commemorative Stamp Sheet",
+  "sum": "小全张邮票版式，火箭发射场景配烫金边框。",
+  "prompt": "中国航天纪念邮票小全张，火箭发射场景，烫金边框工艺",
+  "aspect": null,
+  "by": "@songguoxiansen",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 57,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case97/output.jpg",
+   "tweet": "https://x.com/songguoxiansen/status/2047129703702802811"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-058-vertical-wuxia-heroine-portrait",
+  "cat": "对比与社区示例",
+  "name": "竖版武侠女侠",
+  "en": "Vertical Wuxia Heroine Portrait",
+  "sum": "9:16 冷艳女侠，湿发狂舞，黑袍翻飞，紧身劲装。",
+  "prompt": "9:16 竖版，极致武侠风，绝美东方女侠，20岁出头，冷艳锐利丹凤眼，眉宇英气逼人，肤白如玉，长直黑发湿漉漉随狂风剧烈飞舞，几缕发丝贴在脸颊和颈侧，穿着湿透的深黑改良武侠劲装，外披宽袖玄色长袍，衣袍和长袖被风吹得剧烈飘扬翻飞，紧身劲装勾勒身材，腰束软剑带，足踏长靴，右手持一把古剑，剑身散发幽蓝剑气光芒，动态姿势：身体微侧回眸，衣袂猎猎，背景为月夜雨雾笼罩的竹林古道，巨大明月高悬，石板小径，古灯笼，薄雾雨丝，戏剧性冷月光与蓝光剑气结合，湿身水光效果，超强动态感，细腻布料褶皱、头发丝飘动、真实水珠反光，电影级光影，8k，masterpiece, best quality, ultra realistic, cinematic, dramatic atmosphere",
+  "aspect": null,
+  "by": "@CoderDaMing",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 58,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case98/output.jpg",
+   "tweet": "https://x.com/CoderDaMing/status/2047127585256358221"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-059-realistic-guanyin-portrait-from-buddhist-texts",
+  "cat": "对比与社区示例",
+  "name": "佛经观音还原",
+  "en": "Realistic Guanyin Portrait from Buddhist Texts",
+  "sum": "按佛经描述还原的写实观音，肤衣质感接近手机拍摄。",
+  "prompt": "根据佛经对观音菩萨的形象描述，原原本本的还原一张真实的观音菩萨形象照片，皮肤与衣服接近真实，画质iPhone 15 pro",
+  "aspect": null,
+  "by": "@Zhaoge01",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 59,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case99/output.jpg",
+   "tweet": "https://x.com/Zhaoge01/status/2047123570485260753"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-060-tang-dynasty-chang-an-lantern-festival-panorama",
+  "cat": "对比与社区示例",
+  "name": "长安元宵灯会",
+  "en": "Tang Dynasty Chang'an Lantern Festival Panorama",
+  "sum": "工笔重彩长卷，万盏花灯照亮唐代长安夜空。",
+  "prompt": "唐代长安城元宵灯会全景，万盏花灯照亮夜空，工笔重彩长卷",
+  "aspect": null,
+  "by": "@songguoxiansen",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 60,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case100/output.jpg",
+   "tweet": "https://x.com/songguoxiansen/status/2047122441454096527"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-061-historical-yang-guifei-realistic-portrait",
+  "cat": "对比与社区示例",
+  "name": "杨贵妃写实像",
+  "en": "Historical Yang Guifei Realistic Portrait",
+  "sum": "依史料还原的杨玉环写实照片，手机拍摄画质。",
+  "prompt": "根据真实历史对杨玉环的形象描述，生成一张杨贵妃真实照片，画质为iPhone 15 pro",
+  "aspect": null,
+  "by": "@Zhaoge01",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 61,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case101/output.jpg",
+   "tweet": "https://x.com/Zhaoge01/status/2047110776897638568"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-062-surreal-japanese-futuristic-city-illustration",
+  "cat": "对比与社区示例",
+  "name": "超现实日式未来城",
+  "en": "Surreal Japanese Futuristic City Illustration",
+  "sum": "极细插画：游行、黑帮、舞女、社畜与窗内众生。",
+  "prompt": "参考这张图的透视和风格，绘制一张更加精细的超高清插画，表现超现实主义的日式未来都市，要能看清很小的细节，包括街道上的传统文化游行的人，小巷里的黑帮，烟花巷的舞女，疲惫的社畜，楼房的窗户里也有各式各样的人物，学习的学生，吵架的夫妻，玩游戏的宅男，以及更多的发挥细节。讽刺现实拥挤中的无聊，都市繁华下的孤独，无意义的人生中又有一种病态的美感。画面要有极高的审美价值 ，不能因为拼内容而损失美和协调感，比例是9:16",
+  "aspect": null,
+  "by": "@Tresmort",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 62,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case102/output.jpg",
+   "tweet": "https://x.com/Tresmort/status/2047105322863460496"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-063-tushan-yaya-fantasy-glamour-portrait",
+  "cat": "对比与社区示例",
+  "name": "涂山雅雅写真",
+  "en": "Tushan Yaya Fantasy Glamour Portrait",
+  "sum": "粉色九尾狐裘紧身裙，媚眼红唇的妖媚大片。",
+  "prompt": "狐妖小红娘涂山雅雅写真大片，粉色九尾狐裘紧身裙，媚眼如丝，红唇微张，极致妖媚",
+  "aspect": null,
+  "by": "@sdjn_wgc",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 63,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case107/output.jpg",
+   "tweet": "https://x.com/sdjn_wgc/status/2046981757325475954"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-064-douyin-livestream-sales-screenshot",
+  "cat": "对比与社区示例",
+  "name": "抖音直播热卖截图",
+  "en": "Douyin Livestream Sales Screenshot",
+  "sum": "同款直播带货界面，换一组礼物与热度数据。",
+  "prompt": "生成一个抖音直播的截图 里面是一个美女在直播，在卖丝袜和内衣，她的在线人数是99996，热度是18+，有个叫小互的大哥，给她刷了一个飞机礼物",
+  "aspect": null,
+  "by": "@LVWANGJI_0327",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 64,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case108/output.jpg",
+   "tweet": "https://x.com/LVWANGJI_0327/status/2046974302227206525"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-065-eastern-fantasy-female-half-portrait",
+  "cat": "对比与社区示例",
+  "name": "东方幻想半身像",
+  "en": "Eastern Fantasy Female Half-Portrait",
+  "sum": "回眸侧脸，发间融花与光粒，半透丝质礼服。",
+  "prompt": "东方幻想风格女性，半身肖像，回眸侧脸，气质空灵优雅，柔和神性美感，细腻五官，微垂眼神，冷白细腻肌肤，淡雅橘粉妆容，金色高光点缀\n\n长发飘动，发丝中融入彩色花朵与光粒（红、蓝、橙、紫），头发具有流动感与空气感\n\n身穿半透明丝绸礼服与披肩，材质轻盈通透，布料随风飘动，表面带有鎏金纹理与闪耀颗粒。\n\n整体光影为暖金色逆光，强边缘光，体积光明显，光粒漂浮，柔光泛光，梦幻氛围\n\n背景干净浅色渐变，带微光与粒子效果，整体氛围空灵、梦境、神圣\n\n风格：高端CG插画，超精细，电影级光影，柔光渲染，8K细节，artstation 热门作品风格",
+  "aspect": null,
+  "by": "@liyue_ai",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 65,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case109/output.jpg",
+   "tweet": "https://x.com/liyue_ai/status/2046962895775580442"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-066-vertical-artistic-portrait-of-a-young-eastern-woman",
+  "cat": "对比与社区示例",
+  "name": "东方少女艺术肖像",
+  "en": "Vertical Artistic Portrait of a Young Eastern Woman",
+  "sum": "9:16 棚拍加自然光，清秀东方女生，轻微黑雾滤镜。",
+  "prompt": "9:16 竖向构图，单人女性艺术肖像，年轻东方女生，五官清秀，脸部线条柔和，皮肤自然通透，保留真实肌理，气质安静高级，带一点疏离感和故事感。\n摄影棚风格与自然光融合，柔和侧光，面部有细腻高光，阴影轻柔，整体光线通透不刺眼，带轻微黑雾滤镜效果，微朦胧、微泛光、空气感强。\n背景极简干净，奶油灰、米白、浅卡其或雾感暖灰色墙面，留有大面积负空间，整体画面简洁、有呼吸感。\n模特坐在地面或低台上，一条腿自然弯曲，一条腿放松伸展，身体轻微前倾或侧倾，肩膀不对称，头部轻轻倾斜，动作自然松弛，不刻意摆拍。\n表情平静克制，眼神柔和，略微疏离，带一点若有所思的情绪，嘴唇自然微张或轻闭，状态慵懒、安静、细腻。\n发型为自然蓬松的长发，微凌乱碎发，发丝轻柔，有空气感和层次感，像刚整理过但保留自然随性感。\n妆容为高级淡妆，韩系清透底妆，皮肤柔雾光泽，鼻梁与面颊有自然高光，眉形干净，眼妆淡雅但有神，睫毛纤长，唇色为低饱和玫瑰豆沙色或奶茶裸粉色。\n服装为简约高级风：米白色紧身罗纹针织背心，外搭宽松白衬衫或柔软针织开衫，下装为高腰半裙或简约短裤，布料柔软贴合身形但不过分暴露，呈现自然身体线条与文艺感。\n画面强调细腻质感、柔和色调、轻法式与韩系杂志感结合，真实摄影感，电影级肤色，细节丰富，层次分明，构图克制，高级审美，时尚 编辑人像，柔和的电影感人像，细腻的质感，超高细节，逼真，优雅，精致，高端时尚摄影，含蓄的性感，简洁的构图。",
+  "aspect": null,
+  "by": "@zhiyangzhu22222",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 66,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case110/output.jpg",
+   "tweet": "https://x.com/zhiyangzhu22222/status/2046952985562062888"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-067-autobots-assembled-at-lunar-base",
+  "cat": "对比与社区示例",
+  "name": "月球基地汽车人",
+  "en": "Autobots Assembled at Lunar Base",
+  "sum": "汽车人全员在月球基地集结，地球悬于身后星空。",
+  "prompt": "图片1：汽车人全员月球基地集结，地球悬于身后星空，赛博坦旗帜飘扬\n\n图片2：霸天虎全员列阵外星战舰甲板，威震天坐于王座俯视全军",
+  "aspect": null,
+  "by": "@songguoxiansen",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 67,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case111/output.jpg",
+   "tweet": "https://x.com/songguoxiansen/status/2046952548469530716"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-069-polaroid-frame-breakout-scene",
+  "cat": "对比与社区示例",
+  "name": "拍立得破框",
+  "en": "Polaroid Frame Breakout Scene",
+  "sum": "人从拍立得相框里探出身子，画面带日文标注。",
+  "prompt": "ポラロイド写真の中に人が写っていて、その人がフレームから外に飛び出している画像。日本語が書いてある画像生成して\n\n←下の画像\nGPT Image-2で生成したやつ→",
+  "aspect": null,
+  "by": "@MajaDesignJP",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 69,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/case_case113/output.jpg",
+   "tweet": "https://x.com/MajaDesignJP/status/2047235632934928765"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-070-restaurant-pov-change-comparison",
+  "cat": "对比与社区示例",
+  "name": "餐厅机位对比",
+  "en": "Restaurant POV Change Comparison",
+  "sum": "黑底左右并置，同一餐厅场景换机位的前后对照。",
+  "prompt": "A side-by-side comparison graphic on a black background demonstrating a camera-angle change in the same restaurant scene. At the top, large white sans-serif text reads: \"Show me the POV from someone standing behind the bar looking out over this crowded restaurant. Change NOTHING in the scene other than the pov\". Below, place 2 stacked rectangular photos centered vertically: the top image labeled \"Source\" in large white text on the left, and the bottom image labeled \"Output\" in large white text on the left. The top photo shows a warmly lit, upscale, crowded restaurant interior seen from the dining room side, facing a tall back bar filled with many illuminated liquor bottles on wall-to-wall shelves, with bartenders and guests in front, amber lighting, globe pendant lights, wood ceiling, beige columns, and tightly packed seated diners in the foreground. The bottom photo shows the exact same restaurant, same crowd density, same warm lighting, same decor, same bar shelving, same globe pendant lights, and same overall composition elements, but now from the point of view of someone standing behind the bar and looking outward across the crowded restaurant; the foreground includes the bar counter with glassware, metal bar tools, bottles, and a point-of-sale screen visible at the lower left, while guests and staff fill the middle ground and the dining room extends into the background. Preserve the sense that only the camera position changed between the 2 images, with no other scene alterations.",
+  "aspect": null,
+  "by": "@chesnyfcb",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 70,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case70/output.jpg",
+   "tweet": "https://x.com/chesnyfcb/status/2047714457774637213"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-071-anime-crowd-pov-comparison",
+  "cat": "对比与社区示例",
+  "name": "动漫人群机位对比",
+  "en": "Anime Crowd POV Comparison",
+  "sum": "动漫电影感人群镜头，黑底展示机位变化对比。",
+  "prompt": "{\"type\":\"comparison graphic\",\"style\":\"anime cinematic demonstration image on a black presentation background\",\"canvas\":{\"aspect_ratio\":\"4:3\",\"background\":\"solid black\"},\"text_elements\":[{\"text\":\"{argument name=\\\"headline text\\\" default=\\\"Move the camera POV to be at ground level in the crowd.\\\"}\",\"position\":\"top center\",\"style\":\"large white sans-serif\"},{\"text\":\"Source\",\"position\":\"left of upper image\",\"style\":\"large white sans-serif\"},{\"text\":\"Output\",\"position\":\"left of lower image\",\"style\":\"large white sans-serif\"}],\"layout\":{\"sections\":[{\"title\":\"Source\",\"position\":\"upper center\",\"count\":1,\"labels\":[\"overhead crowd scene\"]},{\"title\":\"Output\",\"position\":\"lower center\",\"count\":1,\"labels\":[\"ground-level crowd POV scene\"]}],\"image_frames\":2},\"images\":[{\"role\":\"source image\",\"composition\":\"busy top-down view of a densely packed historical street crowd, seen from above\",\"scene\":\"a chaotic crowd gathered around a wagon and a horse-drawn carriage, people pressed shoulder to shoulder, many wearing caps and muted early-20th-century or old-European clothing, bundles and sacks visible, one brown horse at the right edge, wooden wagon wheel and cart structure partially visible\",\"camera\":\"high overhead bird's-eye angle looking down into the crowd\",\"lighting\":\"soft daylight\",\"color_palette\":\"muted earthy browns, dusty blues, beige, olive, warm gray\",\"rendering\":\"hand-painted anime film still, detailed crowd illustration, slightly soft shading\"},{\"role\":\"output image\",\"composition\":\"the same crowded historical street reimagined from inside the mass of people at near-ground height\",\"scene\":\"view from within the crowd beside a carriage wheel, bodies filling the foreground and midground, a person in dark maroon clothing bent forward at left, a crouched figure in green near the bottom center, a woman in a light blue dress at right-center turning back, tightly packed figures, horse and cart implied nearby, dramatic sense of compression and closeness\",\"camera\":\"very low ground-level POV from inside the crowd, upward and forward through people, emphasizing complex occlusion and depth\",\"lighting\":\"soft daylight with warm cinematic shadows\",\"color_palette\":\"muted earthy browns, dusty blues, beige, olive, warm gray\",\"rendering\":\"hand-painted anime film still, cinematic perspective shift, detailed character crowding, soft painterly shading\"}],\"overall_goal\":\"show a before-and-after camera angle transformation of the same anime crowd scene, with the output moving from an overhead view to a low immersive POV inside the crowd\"}",
+  "aspect": null,
+  "by": "@chesnyfcb",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 71,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case71/output.jpg",
+   "tweet": "https://x.com/chesnyfcb/status/2047714457774637213"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-072-neon-ai-thumbnail-comparison",
+  "cat": "对比与社区示例",
+  "name": "霓虹 AI 封面",
+  "en": "Neon AI Thumbnail Comparison",
+  "sum": "未来霓虹赛博风日式 YouTube 封面，暗色科技城。",
+  "prompt": "Create a dramatic Japanese YouTube thumbnail in a futuristic neon cyberpunk style, 16:9 landscape. Use a dark tech-city background with faint skyscrapers, digital grid lines, glowing particles, and high-contrast blue, pink, and gold lighting. In the exact center, place a young woman from the waist up with long straight pastel blue hair, wearing a plain white short-sleeve T-shirt and a light pink skirt, posing thoughtfully with one hand near her chin and the other arm folded; anonymize her face with a soft rectangular blur. Across the very top, add huge distressed bold white Japanese headline text reading 主導権が揺れた, and directly below it add large bold yellow text reading {argument name=\"subheadline text\" default=\"Nano Bananaから\"}. On the left side, create a glowing blue hexagonal-framed panel titled Nano Banana with a smaller subtitle 画像生成. Inside that panel, include exactly 4 image tiles in a 2x2 grid: 1) a fantasy floating island landscape at sunset, 2) a sunlit forest path with tall trees, 3) a neon futuristic city street at night, 4) an outer-space planet scene with stars and a spacecraft. Beneath the left panel, add a blue glowing ribbon label reading かつては優位だった. On the right side, create a glowing magenta hexagonal-framed panel titled {argument name=\"right panel title\" default=\"GPT Image 2\"} with a smaller subtitle 実務で使える出力へ. Inside it, include exactly 4 example thumbnail cards in a 2x2 grid, each featuring the same blue-haired woman with a blurred face and bold Japanese text. The 4 card labels above the tiles are: サムネイル画像, 記事のアイキャッチ画像, LPのセクション画像, SNS投稿画像. The large text inside the 4 cards should read respectively: 1) AIで変わるクリエイティブの未来, 2) AI時代のクリエイティブ戦略 成功する企業の条件, 3) AIで加速するビジネス成長, 4) 未来をつくるのは AI×あなたのアイデア. Between the left and right panels, place a bright glowing gold arrow pointing from left to right with spark-like particle trails, indicating transition or superiority shift. Along the bottom, add a very large black banner with a glowing gold border and massive bold gold text reading {argument name=\"bottom banner text\" default=\"GPT Image 2へ\"}. Overall composition should feel like a comparison graphic showing a shift from older image generation to more practical commercial output, with aggressive thumbnail typography, strong glow effects, metallic texture on major text, and polished social-media marketing visuals.",
+  "aspect": null,
+  "by": "@MoveHiro1219",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 72,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case72/output.jpg",
+   "tweet": "https://x.com/MoveHiro1219/status/2047698611665096732"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-073-cyberpunk-ai-tools-comparison-poster",
+  "cat": "对比与社区示例",
+  "name": "赛博 AI 工具横评",
+  "en": "Cyberpunk AI Tools Comparison Poster",
+  "sum": "控制室场景的日式科技横评海报，醒目分区排版。",
+  "prompt": "A futuristic Japanese tech comparison poster in a dark cyberpunk control-room setting, wide 16:9 composition. Large distressed white Japanese headline text at the upper left reading \"三つ巴\", with a bold gold subtitle directly below reading \"それぞれの武器\". Across the center-left are 3 glowing holographic comparison panels arranged horizontally and connected by neon arrows: a blue panel labeled \"Google\", an amber-gold panel labeled \"Claude\", and a purple-magenta panel labeled \"OpenAI\". The Google panel contains 4 inner cards: 2 larger top cards labeled \"Gemini\" and \"Antigravity\", plus 2 smaller bottom cards showing analytics/dashboard-like visuals and a blue isometric cube graphic. The Claude panel contains 4 inner cards: 1 large top card labeled \"Claude Code\", plus 3 smaller bottom cards showing a network diagram, text/code list, and chart analytics. The OpenAI panel contains 5 inner cards: 2 larger top cards labeled \"ChatGPT\" and \"Codex\", plus 3 smaller bottom cards showing interface/code windows and a geometric wireframe cube. Add glowing bidirectional arrows between Google and Claude, and between Claude and OpenAI. At the bottom center, place a large neon-framed banner with gold text reading \"Google / Claude / OpenAI\". On the right side, include a young woman standing and pointing left toward the panels, with long straight split-dyed hair in pastel pink and cyan blue, a plain white t-shirt with black text reading \"{argument name=\"shirt text\" default=\"OKIHIRO AI Creative\"}\", and a soft pink pleated skirt. Her face is obscured by a smooth rectangular blur block. Use cinematic sci-fi lighting, glossy hologram UI details, high contrast, vivid blue-gold-purple accents, and a polished YouTube thumbnail aesthetic.",
+  "aspect": null,
+  "by": "@MoveHiro1219",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 73,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case73/output.jpg",
+   "tweet": "https://x.com/MoveHiro1219/status/2047698611665096732"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-074-japanese-ai-battle-youtube-thumbnail",
+  "cat": "对比与社区示例",
+  "name": "AI 大战油管封面",
+  "en": "Japanese AI Battle YouTube Thumbnail",
+  "sum": "高对比日式封面，讲 AI 竞争时代的科技新闻风。",
+  "prompt": "A bold Japanese YouTube thumbnail about the AI competition era, 16:9 widescreen, high contrast, dramatic tech-news style. Use a dark futuristic control-room background filled with 3 glowing holographic dashboard screens and blue cyber interface elements around the edges. On the left and center, place a luminous circular hub labeled “AI” in bright blue, with 3 directional glowing energy arrows branching outward to competing platforms: “Google” on the left in a blue electric region, “Claude” on the upper right in a gold electric region, and “OpenAI” at the bottom center in a magenta-purple electric region. Add a subtle world-map or territory-battle visualization effect under each brand region, like illuminated digital land masses or influence zones. On the right side, show a young Japanese-looking woman from waist up, facing forward, wearing a long straight split-color wig with pastel pink on one side and pastel blue on the other, a plain white T-shirt with the printed text “OKIHIRO AI Creative”, and a light pink skirt. She raises one index finger beside her face in a presenter pose. Her face is fully obscured by a large soft-edged rectangular blur block. Across the top, add huge distressed white Japanese headline text: {argument name=\"headline text\" default=\"AI戦国時代\"}. Beneath it, add a second line in bold gold Japanese text: {argument name=\"subheadline text\" default=\"性能だけの話じゃない\"}. Across the bottom, place a wide black banner with massive bold gold Japanese text: {argument name=\"bottom text\" default=\"空気を取った側が勝つ\"}. Make the typography oversized, gritty, and attention-grabbing, with slight glow and drop shadow. Use a color palette of black, electric blue, gold, magenta, and neon white, with intense contrast and thumbnail readability.",
+  "aspect": null,
+  "by": "@MoveHiro1219",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 74,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case74/output.jpg",
+   "tweet": "https://x.com/MoveHiro1219/status/2047698611665096732"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-075-tokyo-disneysea-front-row-battle-ui",
+  "cat": "对比与社区示例",
+  "name": "迪士尼海洋对战 UI",
+  "en": "Tokyo DisneySea Front-Row Battle UI",
+  "sum": "街机格斗对战界面，把真实景点做成战斗舞台。",
+  "prompt": "Create a hyper-detailed comedic Japanese arcade fighting game screenshot styled like a versus battle scene, using a real-world photo aesthetic with game UI overlaid on top. The scene shows an intense mock battle between two groups of theme-park fans competing for the front row at an outdoor show plaza in Tokyo DisneySea. Use a wide 16:9 composition. In the background, clearly show Mediterranean Harbor and Mount Prometheus under bright daytime skies, with the waterfront and DisneySea architecture visible. In the foreground, show exactly 10 young adult people in winter casual clothing, split into 2 opposing teams of 5, physically leaning, grabbing, reaching, and shoving in a tug-of-war-like scrum over position, with exaggerated competitive body language and frozen action as if in a fighting game. Faces should be anonymized with soft blurred blocks. Add floating character labels above each person with levels and names in Japanese. The overall tone is absurdly realistic, like a real candid photo transformed into a polished arcade game battle screen.\n\nAdd a full Japanese fighting-game HUD with glossy blue-versus-red interface styling. At the very top, place a center stage title bar reading \"東京ディズニーシー ミッキー広場 ショー最前列バトル\" and a large timer in the middle reading \"TIME 89\". In the top left, add a blue team header \"PLAYER1\" and team name \"最前列ガチ勢A\". In the top right, add a red team header \"RIVAL\" and team name \"ライバルグループB\". On the left side, stack exactly 5 blue player status panels with portraits, level, Japanese class-like nicknames, HP, SP, and BURST meters. The 5 left-side labels are: \"Lv.25 ガチ勢リーダー ユウキ\", \"Lv.24 筋肉マン タケシ\", \"Lv.23 眼鏡オタク シンジ\", \"Lv.23 開角心MAX ケント\", \"Lv.22 サポート要員 リョウ\". On the right side, stack exactly 5 red rival status panels with the labels: \"Lv.27 ライバルリーダー ダイキ\", \"Lv.26 パワフル代表 マサル\", \"Lv.24 戦略家 コウジ\", \"Lv.23 熱血漢 リク\", \"Lv.22 サポート女子 サキ\". Each panel should include numeric HP and SP values and segmented BURST gauges, styled like a Japanese arcade RPG-fighter interface.\n\nPlace exactly 10 in-battle nameplates above the fighters in the center scene, color-coded blue for the left team and red for the right team. The 10 labels are: \"Lv.24 タケシ\", \"Lv.25 ユウキ\", \"Lv.23 シンジ\", \"Lv.23 ケント\", \"Lv.22 リョウ\", \"Lv.27 ダイキ\", \"Lv.26 マサル\", \"Lv.23 リク\", \"Lv.22 サキ\", \"Lv.22 ミサキ\".\n\nAt the lower left, add a skill menu titled \"スキル\" listing exactly 5 skills with SP costs: \"ダッシュ突撃 SP 20\", \"肩押し強奪 SP 25\", \"荷物で場所確保 SP 15\", \"ロープくぐり SP 10\", \"本気の根性 SP 50\". Beneath that, add a dark description box explaining the highlighted skill \"本気の根性\" with the Japanese text: \"気合で相手を威圧し、どかす! 一定時間、相手が怯みやすくなる! (バーストゲージを大きく消費する) 効果時間:10秒\".\n\nAt the bottom center, add an item menu titled \"アイテム\" with exactly 5 item slots showing icons and counts: a water bottle \"x3\", a folded purple towel \"x2\", a blue drawstring bag \"x1\", a gray backpack \"x1\", and a boxed meal \"x2\". At the lower right, add a quest panel titled \"クエスト\" with the mission text \"ショー開始までに最前列を死守しろ!\" and condition text \"条件:ライバルグループを全員後ろに押し戻せ!\" and countdown text \"ショー開始まで:02:30\". Beside it, add a mini-map titled \"ミッキー広場MAP\" showing red and blue dots for both teams in the plaza. Along the very bottom edge, include small controller prompts in Japanese for actions such as skill use, item use, grab/push, and dash.\n\nUse dramatic, saturated lighting, crisp detail, realistic clothing folds, authentic plaza stone pavement, and a high-end Japanese game screenshot look. The image should feel like a ridiculous but believable crossover between a real Tokyo DisneySea crowd photo and a competitive arcade battle game interface.",
+  "aspect": null,
+  "by": "@mikko_20100518",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 75,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case75/output.jpg",
+   "tweet": "https://x.com/mikko_20100518/status/2047514897404354598"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-076-miyazaki-style-short-film-pipeline",
+  "cat": "对比与社区示例",
+  "name": "宫崎骏短片流水线",
+  "en": "Miyazaki-style short film pipeline",
+  "sum": "从故事概念到 30 镜脚本、水彩分镜的完整短片流程。",
+  "prompt": "Given a story concept, generate a complete Miyazaki-style animated short film: write a 30-shot script → generate watercolor storyboard images (gpt-image-1) → plan SOFT/HARD transitions → produce video clips with Seedance 2.0 using first/last-frame binding → synthesize the original ambient piano score → stitch everything into a final MP4 with music.",
+  "aspect": null,
+  "by": "@happycapyai",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 76,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case76/output.jpg",
+   "tweet": "https://x.com/happycapyai/status/2049468986828697940"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-078-modern-mafia-boss-portrait",
+  "cat": "对比与社区示例",
+  "name": "现代黑帮老大像",
+  "en": "Modern Mafia Boss Portrait",
+  "sum": "超写实电影感肖像，现代黑帮老大的气质与光影。",
+  "prompt": "GPT Image 2.0 on ChatGPT vs Google Nano Banana 2 on Gemini. PROMPT: Create a hyper-realistic, cinematic portrait of me (use uploaded face) as a modern mafia boss. I’m sitting in a luxury black car, wearing a black suit and tinted aviator sunglasses, smoking a thick cigar. Cold, fearless expression. Background: moody sky + blurred city/street for noir feel. Cool tones, high contrast. Sharp details on face & smoke. Style: 8K, movie-poster quality, shallow depth of field 1:1",
+  "aspect": null,
+  "by": "@john_my07",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 78,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case78/output.jpg",
+   "tweet": "https://x.com/john_my07/status/2050455807851147461"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-079-cozy-scrapbook-mini-alter-egos",
+  "cat": "对比与社区示例",
+  "name": "手账拼贴分身",
+  "en": "Cozy Scrapbook Mini Alter Egos",
+  "sum": "参考图改成温馨手账拼贴，多个迷你分身出镜。",
+  "prompt": "GPT IMAGE 2 on ChatGpt Prompt: Transform the provided reference image into a cozy aesthetic scrapbook-style composition while strictly preserving the original subject, identity, pose, lighting, and background. Add multiple small “mini version” characters of the same person (chibi / doll-like style), placed naturally around the scene (on objects, table, shoulder, etc.). These mini figures must match the subject’s face, hairstyle, outfit, and vibe consistently, styled as cute 3D collectible figurines. Show them doing different activities (reading, posing, taking photos, relaxing). Overlay handwritten-style doodles and annotations across the image: arrows, hearts, stars, sparkles, icons, and playful captions connected to elements in the scene. Use a soft pastel color palette (white base with pink, peach, blue accents). Keep the frame visually rich and filled but balanced and clean. Style: warm, cozy lighting, dreamy Instagram scrapbook aesthetic, soft depth of field, highly detailed, polished but playful. The final result must look like the SAME original image enhanced with mini alter-egos and aesthetic annotations — not a recreated or different scene",
+  "aspect": null,
+  "by": "@gold_force_guri",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 79,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case79/output.jpg",
+   "tweet": "https://x.com/gold_force_guri/status/2050433982756721029"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-081-apartment-drama-animation-storyboard-sheet",
+  "cat": "对比与社区示例",
+  "name": "公寓剧情分镜表",
+  "en": "Apartment Drama Animation Storyboard Sheet",
+  "sum": "印度男女主角的剧情分镜表，逐格标注镜头与动作。",
+  "prompt": "Create a new animation sheet, but this time it's a storyboard between an Indian man and an Indian woman in a dramatic scene inside an apartment. Ensure the elements of the apartment are in the scene, and include dialogue boxes, this is for 15 seconds so be careful of the cadence (sentences not too long), when a character speaks they should be the only one in frame.",
+  "aspect": null,
+  "by": "@CurieuxExplorer",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 81,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case81/output.jpg",
+   "tweet": "https://x.com/CurieuxExplorer/status/2049709975040401601"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "gi-082-whimsical-folk-doodle-transformation",
+  "cat": "对比与社区示例",
+  "name": "民俗涂鸦简化",
+  "en": "Whimsical Folk Doodle Transformation",
+  "sum": "细节压成干净平面色块，像白纸上手绘的稚拙涂鸦。",
+  "prompt": "Simplify all details into clean, flat shapes with a handmade, slightly imperfect feel, as if drawn on a sheet of white paper. The overall style should look cute, childlike, and whimsical.",
+  "aspect": null,
+  "by": "@oggii_0",
+  "lic": "CC0-1.0",
+  "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+  "case": 82,
+  "caseFile": "comparison",
+  "source": {
+   "repo": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
+   "url": "https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/blob/main/cases/comparison.md",
+   "license": "CC0-1.0",
+   "asset": "https://raw.githubusercontent.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts/main/images/comparison_case82/output.jpg",
+   "tweet": "https://x.com/oggii_0/status/2052792243845779811"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum"
+  ],
+  "notCommercialSafe": false
  }
 ]

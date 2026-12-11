@@ -4837,5 +4837,2448 @@
   "how": "提示词是照花叔的配方整理的，不是花叔原文",
   "url": "https://github.com/alchaincyf/huashu-art-motion/blob/HEAD/references/风格配方/28_monet.md",
   "refs": []
+ },
+ {
+  "id": "aim-blinds-reveal",
+  "cat": "入场与出场",
+  "name": "百叶条带揭示",
+  "en": "Blinds Reveal",
+  "sum": "等宽条带依次张开，拼出完整画面。",
+  "prompt": "Apply Blinds Reveal to {script} in {script}. Use a 0.4s segment with power3.out; implement these explicit settings: Strip count: 6, Strip delay: 0.05s. Use a paused, seekable timeline and hold the final pose.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/blinds-reveal/README.md",
+  "refs": [
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/grammar/04-masks-mattes.md#line-sweep-diagonal-stripes"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/grammar/04-masks-mattes.md#blinds-stripe-reveal"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/gallery/gallery-index.json"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/gallery/fragments/object/blinds-stripe-triplet.html"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/gallery/fragments/object/blinds-stripe-triplet.meta.json"
+   ]
+  ],
+  "level": "중급",
+  "family": "entrance",
+  "files": {
+   "html": "effects/blinds-reveal/index.html",
+   "mp4": "effects/blinds-reveal/clip.mp4",
+   "gif": "effects/blinds-reveal/preview.gif",
+   "poster": "effects/blinds-reveal/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/blinds-reveal/clip.mp4",
+   "poster": "effects/blinds-reveal/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-blur-reveal",
+  "cat": "入场与出场",
+  "name": "虚焦显影",
+  "en": "Blur Reveal",
+  "sum": "模糊的文字或画面逐渐收成清晰焦点。",
+  "prompt": "Apply Blur Reveal to {script} in {script}. Use a 0.6s segment with power2.out; implement these explicit settings: Initial blur: 12px, Initial opacity: 0. Use a paused, seekable timeline and hold the final pose.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/blur-reveal/README.md",
+  "refs": [
+   [
+    "greensock/GSAP",
+    "https://gsap.com/docs/v3/GSAP/CorePlugins/CSS/"
+   ],
+   [
+    "motiondivision/motion",
+    "https://motion.dev/docs/animate"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/grammar/05-text-animator.md#blur-dissolve-in"
+   ],
+   [
+    "local/embedded-captions",
+    "claude-skill:embedded-captions/references/motion-vocabulary.md"
+   ],
+   [
+    "local/music-to-video",
+    "claude-skill:music-to-video/references/motion-primitive-catalog.md#blur-resolve"
+   ]
+  ],
+  "level": "기본",
+  "family": "entrance",
+  "files": {
+   "html": "effects/blur-reveal/index.html",
+   "mp4": "effects/blur-reveal/clip.mp4",
+   "gif": "effects/blur-reveal/preview.gif",
+   "poster": "effects/blur-reveal/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/blur-reveal/clip.mp4",
+   "poster": "effects/blur-reveal/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-fade-slide",
+  "cat": "入场与出场",
+  "name": "淡入推移",
+  "en": "Fade Slide",
+  "sum": "元素一边淡入一边滑入最终位置。",
+  "prompt": "Apply Fade Slide to {script} in {script}. Use a 0.5s segment with power2.out; implement these explicit settings: Vertical travel: 24px, Initial opacity: 0. Use a paused, seekable timeline and hold the final pose.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/fade-slide/README.md",
+  "refs": [
+   [
+    "animate-css/animate.css",
+    "https://github.com/animate-css/animate.css"
+   ],
+   [
+    "animista.net",
+    "https://animista.net/play"
+   ],
+   [
+    "michalsnik/aos",
+    "https://github.com/michalsnik/aos"
+   ],
+   [
+    "jamiebuilds/tailwindcss-animate",
+    "https://github.com/jamiebuilds/tailwindcss-animate"
+   ],
+   [
+    "DavidHDev/react-bits",
+    "https://github.com/DavidHDev/react-bits"
+   ]
+  ],
+  "level": "기본",
+  "family": "entrance",
+  "files": {
+   "html": "effects/fade-slide/index.html",
+   "mp4": "effects/fade-slide/clip.mp4",
+   "gif": "effects/fade-slide/preview.gif",
+   "poster": "effects/fade-slide/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/fade-slide/clip.mp4",
+   "poster": "effects/fade-slide/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-flip-reveal",
+  "cat": "入场与出场",
+  "name": "侧翻亮相",
+  "en": "Flip Reveal",
+  "sum": "元素以侧边为轴翻转，转而正对观众。",
+  "prompt": "Apply Flip Reveal to {script} in {script}. Implement the provided keyframes with 700ms duration, perspective 800px, initial rotation 90deg, easing cubic-bezier(0.22, 1, 0.36, 1). Preserve the final state and show it immediately when reduced motion is enabled.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/flip-reveal/README.md",
+  "refs": [
+   [
+    "animate-css/animate.css",
+    "https://github.com/animate-css/animate.css"
+   ],
+   [
+    "animista.net",
+    "https://animista.net/play"
+   ],
+   [
+    "michalsnik/aos",
+    "https://github.com/michalsnik/aos"
+   ]
+  ],
+  "level": "중급",
+  "family": "entrance",
+  "files": {
+   "html": "effects/flip-reveal/index.html",
+   "mp4": "effects/flip-reveal/clip.mp4",
+   "gif": "effects/flip-reveal/preview.gif",
+   "poster": "effects/flip-reveal/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/flip-reveal/clip.mp4",
+   "poster": "effects/flip-reveal/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-scale-pop",
+  "cat": "入场与出场",
+  "name": "缩放弹入",
+  "en": "Scale Pop",
+  "sum": "元素从很小的尺寸长到最终大小。",
+  "prompt": "Apply Scale Pop to {script} in {script}. Use a 0.5s segment with power3.out; implement these explicit settings: Initial scale: 0, Transform origin: 50% 50%. Use a paused, seekable timeline and hold the final pose.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/scale-pop/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/number-pop-in/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/instagram-follow/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/tiktok-follow/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/reddit-post/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/x-post/registry-item.json"
+   ]
+  ],
+  "level": "기본",
+  "family": "entrance",
+  "files": {
+   "html": "effects/scale-pop/index.html",
+   "mp4": "effects/scale-pop/clip.mp4",
+   "gif": "effects/scale-pop/preview.gif",
+   "poster": "effects/scale-pop/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/scale-pop/clip.mp4",
+   "poster": "effects/scale-pop/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-circumscribe",
+  "cat": "强调与注意",
+  "name": "圈画强调",
+  "en": "Circumscribe",
+  "sum": "先绕目标画一圈或一方框，再擦掉。",
+  "prompt": "Add a circumscribe around {script} with GSAP. A rectangle 12px outside the bbox with stroke 3px starts at 0.4s and draws strokeDashoffset 1 to 0 over 0.6s, then fades to opacity 0 over 0.3s at 1.4s. pathLength=1, color {script}. Paused timeline.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/circumscribe/README.md",
+  "refs": [
+   [
+    "ManimCommunity/manim",
+    "https://github.com/ManimCommunity/manim/blob/main/manim/animation/indication.py"
+   ],
+   [
+    "3b1b/manim",
+    "https://github.com/3b1b/manim/blob/master/manimlib/animation/indication.py"
+   ]
+  ],
+  "level": "기본",
+  "family": "emphasis",
+  "files": {
+   "html": "effects/circumscribe/index.html",
+   "mp4": "effects/circumscribe/clip.mp4",
+   "gif": "effects/circumscribe/preview.gif",
+   "poster": "effects/circumscribe/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/circumscribe/clip.mp4",
+   "poster": "effects/circumscribe/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-kinetic-type-sweep",
+  "cat": "文字排版",
+  "name": "大字对冲扫过",
+  "en": "Kinetic Type Sweep",
+  "sum": "三行超大衬线字以不同速度反向扫过画面。",
+  "prompt": "Build a large kinetic type sweep in {script}. Place three lines of 200px serif text at top, middle, and bottom, moving left, right, left at a speed ratio of 1 : 1.6 : 0.5. Run the middle line at constant speed for 1.95s, then stop it hard with power4.out over 0.3s so the center of {script} lands at the horizontal center. On the stop, turn only the key word vermilion, fade the other two lines to opacity 0.13 over 0.5s, and hold for at least 0.6s.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/kinetic-type-sweep/README.md",
+  "refs": [
+   [
+    "Kinetic typography (Wikipedia)",
+    "https://en.wikipedia.org/wiki/Kinetic_typography"
+   ],
+   [
+    "GSAP Eases",
+    "https://gsap.com/docs/v3/Eases"
+   ],
+   [
+    "codrops/KineticTypePageTransition",
+    "https://github.com/codrops/KineticTypePageTransition"
+   ]
+  ],
+  "level": "중급",
+  "family": "type",
+  "files": {
+   "html": "effects/kinetic-type-sweep/index.html",
+   "mp4": "effects/kinetic-type-sweep/clip.mp4",
+   "gif": "effects/kinetic-type-sweep/preview.gif",
+   "poster": "effects/kinetic-type-sweep/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/kinetic-type-sweep/clip.mp4",
+   "poster": "effects/kinetic-type-sweep/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-blur-dissolve",
+  "cat": "转场与剪辑",
+  "name": "模糊叠化",
+  "en": "Blur Dissolve",
+  "sum": "两个场景在虚焦中交叠，新场景逐步聚焦清晰。",
+  "prompt": "Build a blur dissolve between {script} and {script} in GSAP. Over 0.7 seconds, A blurs from 0 to 12px while fading to opacity 0, and B goes from 12px blur to 0 while fading to opacity 1. Use power1.inOut, start both at the same time, and keep everything in a single paused timeline that supports seeking.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/blur-dissolve/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/transitions-blur/registry-item.json"
+   ],
+   [
+    "gl-transitions/gl-transitions",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/DefocusBlur.glsl"
+   ],
+   [
+    "remotion-dev/remotion",
+    "https://github.com/remotion-dev/remotion/blob/main/packages/template-prompt-to-video/src/lib/utils.ts"
+   ],
+   [
+    "mifi/editly",
+    "https://github.com/mifi/editly#transition-types"
+   ],
+   [
+    "gl-transitions/gl-transitions",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/LinearBlur.glsl"
+   ]
+  ],
+  "level": "기본",
+  "family": "transitions",
+  "files": {
+   "html": "effects/blur-dissolve/index.html",
+   "mp4": "effects/blur-dissolve/clip.mp4",
+   "gif": "effects/blur-dissolve/preview.gif",
+   "poster": "effects/blur-dissolve/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/blur-dissolve/clip.mp4",
+   "poster": "effects/blur-dissolve/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-flash-transition",
+  "cat": "转场与剪辑",
+  "name": "闪白转场",
+  "en": "Flash Transition",
+  "sum": "白光盖满画面，最亮时换场，亮度回落。",
+  "prompt": "Add a flash transition between {script} and {script}. A full-frame #fff overlay rises to opacity 1 over 0.1 seconds and holds for 2 frames (0.067s at 30fps), during which A is hidden and B shown, then falls to 0 over 0.25 seconds. Use power2.in going up, power2.out coming down, in one paused timeline.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/flash-transition/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/flash-through-white/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/editorial-flash-overlay/registry-item.json"
+   ],
+   [
+    "gl-transitions/gl-transitions",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/Overexposure.glsl"
+   ],
+   [
+    "mifi/editly",
+    "https://github.com/mifi/editly#transition-types"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:hyperframes-animation/transitions/css-light.md"
+   ]
+  ],
+  "level": "기본",
+  "family": "transitions",
+  "files": {
+   "html": "effects/flash-transition/index.html",
+   "mp4": "effects/flash-transition/clip.mp4",
+   "gif": "effects/flash-transition/preview.gif",
+   "poster": "effects/flash-transition/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/flash-transition/clip.mp4",
+   "poster": "effects/flash-transition/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-scale-swap",
+  "cat": "转场与剪辑",
+  "name": "大小交替换位",
+  "en": "Scale Swap",
+  "sum": "旧元素朝支点缩小，新元素同时放大顶替其位置。",
+  "prompt": "Scale-swap {script} for {script}. Stack them in the same spot with transformOrigin 50% 50%. A goes scale 1 to 0.2 and opacity 1 to 0 over 0.55 seconds (power2.in). B starts at 0.275 seconds and goes scale 0.2 to 1 and opacity 0 to 1 over 0.55 seconds (back.out(1.4)). Use one paused timeline.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/scale-swap/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/morph-swap/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/icon-swap/registry-item.json"
+   ],
+   [
+    "gl-transitions/gl-transitions",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/Slides.glsl"
+   ],
+   [
+    "mifi/editly",
+    "https://github.com/mifi/editly#transition-types"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:hyperframes-animation/rules/scale-swap-transition.md"
+   ]
+  ],
+  "level": "기본",
+  "family": "transitions",
+  "files": {
+   "html": "effects/scale-swap/index.html",
+   "mp4": "effects/scale-swap/clip.mp4",
+   "gif": "effects/scale-swap/preview.gif",
+   "poster": "effects/scale-swap/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/scale-swap/clip.mp4",
+   "poster": "effects/scale-swap/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-grid-flip",
+  "cat": "转场与剪辑",
+  "name": "方格翻面",
+  "en": "Grid Flip",
+  "sum": "画面切成方格依次翻开，露出下一场景。",
+  "prompt": "Build a grid flip from {script} to {script}. Split the frame into 8x5 tiles, each rotating rotationY 0 to 180 over 0.6 seconds with power2.inOut and showing B on the back. Stagger 30ms from top left to bottom right, apply perspective 900px once on the parent, and set backface-visibility hidden. One paused timeline.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/grid-flip/README.md",
+  "refs": [
+   [
+    "gl-transitions/gl-transitions",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/GridFlip.glsl"
+   ],
+   [
+    "gl-transitions/gl-transitions",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/PuzzleRight.glsl"
+   ],
+   [
+    "mifi/editly",
+    "https://github.com/mifi/editly#transition-types"
+   ],
+   [
+    "gl-transitions/gl-transitions",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/TilesWave.glsl"
+   ],
+   [
+    "helpx.adobe.com",
+    "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/transition-effects.html"
+   ]
+  ],
+  "level": "중급",
+  "family": "transitions",
+  "files": {
+   "html": "effects/grid-flip/index.html",
+   "mp4": "effects/grid-flip/clip.mp4",
+   "gif": "effects/grid-flip/preview.gif",
+   "poster": "effects/grid-flip/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/grid-flip/clip.mp4",
+   "poster": "effects/grid-flip/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-morph-match-cut",
+  "cat": "转场与剪辑",
+  "name": "图形匹配变形切",
+  "en": "Morph Match Cut",
+  "sum": "朱红圆点原位切成衬线字母 O，再变形展开。",
+  "prompt": "Connect the {script} scenes with a morph match cut. Grow a 360px vermilion circle centered at (640,290) over 0.7s with power3.out, then at 1.15s cut in a single frame to a serif letter O with the same center and height (outer ellipse 135x180, inner 92x162, evenodd path). From 1.6s, interpolate over 1s with power3.inOut to outer radius 180 and inner 120 to morph into a donut, swap to a 60px stroked circle, and rewind it to 62% with stroke-dashoffset 0 to 0.38 (autoRound:false). Push the world wrapper from scale 1 to 1.06, pan x by -170px during the morph, and hold still for the last 0.6s.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/morph-match-cut/README.md",
+  "refs": [
+   [
+    "Match cut (film editing)",
+    "https://en.wikipedia.org/wiki/Match_cut"
+   ],
+   [
+    "SVG path elliptical arc commands (MDN)",
+    "https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths"
+   ]
+  ],
+  "level": "고급",
+  "family": "transitions",
+  "files": {
+   "html": "effects/morph-match-cut/index.html",
+   "mp4": "effects/morph-match-cut/clip.mp4",
+   "gif": "effects/morph-match-cut/preview.gif",
+   "poster": "effects/morph-match-cut/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/morph-match-cut/clip.mp4",
+   "poster": "effects/morph-match-cut/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-noise-dissolve",
+  "cat": "转场与剪辑",
+  "name": "噪点溶解",
+  "en": "Noise Dissolve Transition",
+  "sum": "噪点值先到位的像素先消失，斑驳空洞逐渐扩散。",
+  "prompt": "Add a noise dissolve transition in {script} when {script} hands off to the next scene. Draw the outgoing scene to a canvas once, compute 4-octave value noise per pixel (lattices 190, 95, 48, 16px, fixed seed) and equalize it to 0..1 by rank. Pixels whose noise is below the progress become transparent, a 0.022-wide band at the edge is painted vermilion, and the transition runs 1.9s with power1.inOut. When it ends, turn only the key element of the next scene vermilion and hold 0.6s.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/noise-dissolve/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes, domain-warp-dissolve",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/domain-warp-dissolve/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes, code-shader-dissolve",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/code-shader-dissolve/registry-item.json"
+   ],
+   [
+    "iart-ai/webgl-animation-skills, shader-glsl",
+    "https://github.com/iart-ai/webgl-animation-skills/blob/HEAD/skills/shader-glsl/SKILL.md"
+   ],
+   [
+    "three.js examples, webgl_postprocessing_transition",
+    "https://threejs.org/examples/#webgl_postprocessing_transition"
+   ],
+   [
+    "gl-transitions, randomNoisex",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/randomNoisex.glsl"
+   ]
+  ],
+  "level": "고급",
+  "family": "transitions",
+  "files": {
+   "html": "effects/noise-dissolve/index.html",
+   "mp4": "effects/noise-dissolve/clip.mp4",
+   "gif": "effects/noise-dissolve/preview.gif",
+   "poster": "effects/noise-dissolve/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/noise-dissolve/clip.mp4",
+   "poster": "effects/noise-dissolve/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-shader-wipe",
+  "cat": "转场与剪辑",
+  "name": "方向弯曲擦除",
+  "en": "Shader Directional Warp Wipe",
+  "sum": "一条柔软弯曲的斜边扫过画面，两侧同时拉伸。",
+  "prompt": "Write a new WebGL directional warp wipe in {script} that hands {script} off to the next plate. Draw both plates to 2D canvases after fonts load and use them as textures; move the edge along 45-degree diagonal coordinates from -0.16 to 1.16 with u_p and bend it with two sines (0.08 and 0.03). Blend across a ±0.035 smoothstep and, weighted by a Gaussian k around the edge, stretch both plates 0.10 along the travel direction with 28 smear samples. Drive u_p with a 2.0s sine.inOut GSAP proxy tween and hold 0.7s at the end.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/shader-wipe/README.md",
+  "refs": [
+   [
+    "gl-transitions, directionalwarp (아이디어 참고)",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/directionalwarp.glsl"
+   ],
+   [
+    "MDN, WebGL tutorial: Using textures in WebGL",
+    "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Using_textures_in_WebGL"
+   ]
+  ],
+  "level": "고급",
+  "family": "transitions",
+  "files": {
+   "html": "effects/shader-wipe/index.html",
+   "mp4": "effects/shader-wipe/clip.mp4",
+   "gif": "effects/shader-wipe/preview.gif",
+   "poster": "effects/shader-wipe/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/shader-wipe/clip.mp4",
+   "poster": "effects/shader-wipe/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-zoom-wipe",
+  "cat": "转场与剪辑",
+  "name": "推进擦除",
+  "en": "Zoom Wipe",
+  "sum": "中心推进途中一条直边横移，带出新场景。",
+  "prompt": "Build a zoom wipe from {script} to {script}. A scales from 1 to 1.4 over 0.65 seconds while B scales from 1.4 to 1 and its clipPath inset opens from (0 100% 0 0) to (0 0% 0 0), revealing left to right. Both use power3.inOut, start together, and live in one paused timeline.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/zoom-wipe/README.md",
+  "refs": [
+   [
+    "gl-transitions/gl-transitions",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/ZoomLeftWipe.glsl"
+   ],
+   [
+    "gl-transitions/gl-transitions",
+    "https://github.com/gl-transitions/gl-transitions/blob/master/transitions/ZoomRigthWipe.glsl"
+   ],
+   [
+    "mifi/editly",
+    "https://github.com/mifi/editly#transition-types"
+   ]
+  ],
+  "level": "기본",
+  "family": "transitions",
+  "files": {
+   "html": "effects/zoom-wipe/index.html",
+   "mp4": "effects/zoom-wipe/clip.mp4",
+   "gif": "effects/zoom-wipe/preview.gif",
+   "poster": "effects/zoom-wipe/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/zoom-wipe/clip.mp4",
+   "poster": "effects/zoom-wipe/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-giant-mask-reveal",
+  "cat": "虚拟镜头",
+  "name": "巨型遮罩穿入",
+  "en": "Giant Mask Reveal",
+  "sum": "铺满画面的数字当窗口，镜头一路穿进编辑世界。",
+  "prompt": "Build a giant mask reveal in {script}. Use a 700px Bodoni number {script} that fills the 1280px stage as an SVG clipPath window, with an editorial plate inside (grid, big number, serif title, bar diagram). Scale the mask about a point inside its thickest stroke over 2.3s as scale 12^p (power1.in on p), while the plate scales from 0.72 to 1 about the same point with power3.inOut. Once covered, draw one vermilion bar in 0.45s and hold for 0.5s.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/giant-mask-reveal/README.md",
+  "refs": [
+   [
+    "MDN <clipPath>",
+    "https://developer.mozilla.org/en-US/docs/Web/SVG/Element/clipPath"
+   ],
+   [
+    "GSAP CSSPlugin (svgOrigin, smoothOrigin)",
+    "https://gsap.com/docs/v3/GSAP/CorePlugins/CSS/"
+   ]
+  ],
+  "level": "고급",
+  "family": "camera",
+  "files": {
+   "html": "effects/giant-mask-reveal/index.html",
+   "mp4": "effects/giant-mask-reveal/clip.mp4",
+   "gif": "effects/giant-mask-reveal/preview.gif",
+   "poster": "effects/giant-mask-reveal/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/giant-mask-reveal/clip.mp4",
+   "poster": "effects/giant-mask-reveal/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-bar-chart-race",
+  "cat": "数据动画",
+  "name": "柱状竞速",
+  "en": "Bar Chart Race",
+  "sum": "柱长与纵向名次在时间步之间连续插值。",
+  "prompt": "Implement Bar Chart Race on {script} in {script}. Animate 12 time steps over 12000ms, with 1000ms per step, 8 visible bars, and 64px row spacing. Update the axis maximum and year label at the same time. Use one paused GSAP core timeline, support seeking, and avoid random values and timers.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/bar-chart-race/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/bar-chart-race/registry-item.json"
+   ],
+   [
+    "Observable @d3",
+    "https://observablehq.com/@d3/bar-chart-race"
+   ],
+   [
+    "apache/echarts",
+    "https://echarts.apache.org/handbook/en/basics/release-note/v5-feature/"
+   ]
+  ],
+  "level": "고급",
+  "family": "data",
+  "files": {
+   "html": "effects/bar-chart-race/index.html",
+   "mp4": "effects/bar-chart-race/clip.mp4",
+   "gif": "effects/bar-chart-race/preview.gif",
+   "poster": "effects/bar-chart-race/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/bar-chart-race/clip.mp4",
+   "poster": "effects/bar-chart-race/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-progress-ring",
+  "cat": "数据动画",
+  "name": "进度环",
+  "en": "Progress Ring",
+  "sum": "环形描边填到目标比例，旁边数字同步变化。",
+  "prompt": "Implement Progress Ring on {script} in {script}. Fill the ring to 75% over 1000ms with a 120px radius and a minus 90 degree starting angle. Derive both dash offset and percentage label from the same ratio. Use one paused GSAP core timeline, support seeking, and avoid random values and timers.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/progress-ring/README.md",
+  "refs": [
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/grammar/06-shapes-strokes.md#progress-ring-radial"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/gallery/gallery-index.json"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/gallery/fragments/data/progress-ring.html"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/gallery/fragments/data/progress-ring.meta.json"
+   ],
+   [
+    "local/hyperframes-animation",
+    "claude-skill:hyperframes-animation/rules/stat-bars-and-fills.md"
+   ]
+  ],
+  "level": "중급",
+  "family": "data",
+  "files": {
+   "html": "effects/progress-ring/index.html",
+   "mp4": "effects/progress-ring/clip.mp4",
+   "gif": "effects/progress-ring/preview.gif",
+   "poster": "effects/progress-ring/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/progress-ring/clip.mp4",
+   "poster": "effects/progress-ring/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-radar-morph",
+  "cat": "数据动画",
+  "name": "雷达图变形",
+  "en": "Radar Chart Morph",
+  "sum": "顶点沿固定辐射轴移动，形成或更新雷达轮廓。",
+  "prompt": "Implement Radar Chart Morph for {script} in {script}. Vertices move along fixed radial axes to form or update a radar profile. Use axis count: 5; transition duration: 1200ms; maximum radius: 300px; series count: 2; easing: power2.out in a single paused GSAP core timeline that supports seeking. Keep axis order and scales fixed.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/radar-morph/README.md",
+  "refs": [
+   [
+    "local/bookforge",
+    "claude-skill:bookforge/references/diagrams.md"
+   ],
+   [
+    "apache/echarts",
+    "https://echarts.apache.org/handbook/en/how-to/animation/transition/"
+   ],
+   [
+    "chartjs/Chart.js",
+    "https://www.chartjs.org/docs/latest/configuration/animations.html"
+   ],
+   [
+    "Flourish",
+    "https://flourish.studio/visualisations/"
+   ]
+  ],
+  "level": "중급",
+  "family": "data",
+  "files": {
+   "html": "effects/radar-morph/index.html",
+   "mp4": "effects/radar-morph/clip.mp4",
+   "gif": "effects/radar-morph/preview.gif",
+   "poster": "effects/radar-morph/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/radar-morph/clip.mp4",
+   "poster": "effects/radar-morph/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-stacked-grouped-transition",
+  "cat": "数据动画",
+  "name": "堆叠转分组",
+  "en": "Stacked-to-grouped Transition",
+  "sum": "堆叠段先向侧向铺开，再落到同一基线并排。",
+  "prompt": "Implement Stacked-to-grouped Transition for {script} in {script}. Stacked segments spread sideways, then move onto a shared baseline. Use horizontal transition duration: 500ms; vertical transition duration: 500ms; pause between stages: 100ms; group spacing: 24px; easing: power2.inOut in a single paused GSAP core timeline that supports seeking. Keep series colors and value scales unchanged.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/stacked-grouped-transition/README.md",
+  "refs": [
+   [
+    "Observable @d3",
+    "https://observablehq.com/@d3/stacked-to-grouped-bars"
+   ],
+   [
+    "Heer & Robertson 2007",
+    "https://sites.stat.columbia.edu/gelman/communication/HeerRobertson2007.pdf"
+   ]
+  ],
+  "level": "중급",
+  "family": "data",
+  "files": {
+   "html": "effects/stacked-grouped-transition/index.html",
+   "mp4": "effects/stacked-grouped-transition/clip.mp4",
+   "gif": "effects/stacked-grouped-transition/preview.gif",
+   "poster": "effects/stacked-grouped-transition/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/stacked-grouped-transition/clip.mp4",
+   "poster": "effects/stacked-grouped-transition/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-waterfall-accumulation",
+  "cat": "数据动画",
+  "name": "瀑布累计",
+  "en": "Waterfall Accumulation",
+  "sum": "变化条从上一个累计终点起画，到最终总计条。",
+  "prompt": "Implement Waterfall Accumulation for {script} in {script}. Change bars appear from the preceding cumulative endpoint until a total bar is reached. Use bar reveal duration: 450ms; pause between bars: 120ms; connector duration: 180ms; bar spacing: 48px; easing: power2.out in a single paused GSAP core timeline that supports seeking. Do not count subtotal bars again in the accumulation.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/waterfall-accumulation/README.md",
+  "refs": [
+   [
+    "Flourish",
+    "https://flourish.studio/visualisations/"
+   ],
+   [
+    "apache/echarts",
+    "https://echarts.apache.org/handbook/en/how-to/animation/transition/"
+   ]
+  ],
+  "level": "중급",
+  "family": "data",
+  "files": {
+   "html": "effects/waterfall-accumulation/index.html",
+   "mp4": "effects/waterfall-accumulation/clip.mp4",
+   "gif": "effects/waterfall-accumulation/preview.gif",
+   "poster": "effects/waterfall-accumulation/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/waterfall-accumulation/clip.mp4",
+   "poster": "effects/waterfall-accumulation/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-accordion-expand",
+  "cat": "界面演示",
+  "name": "手风琴展开",
+  "en": "Accordion Expansion",
+  "sum": "面板从固定一侧张开，相邻内容同时让位。",
+  "prompt": "Apply Accordion Expansion to {script} in {script}. Anchor the top edge, expand to the measured 240px height in 450ms, and reveal the content after an 80ms delay. Define the initial state and use a paused timeline with fixed coordinates and timings for repeatable seeking.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/accordion-expand/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/panel-reveal/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/card-resize/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/menu-morph/registry-item.json"
+   ],
+   [
+    "motiondivision/motion",
+    "https://motion.dev/docs/react-layout-animations"
+   ],
+   [
+    "pmndrs/react-spring",
+    "https://www.react-spring.dev/examples"
+   ]
+  ],
+  "level": "기본",
+  "family": "ui",
+  "files": {
+   "html": "effects/accordion-expand/index.html",
+   "mp4": "effects/accordion-expand/clip.mp4",
+   "gif": "effects/accordion-expand/preview.gif",
+   "poster": "effects/accordion-expand/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/accordion-expand/clip.mp4",
+   "poster": "effects/accordion-expand/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-chat-thread",
+  "cat": "界面演示",
+  "name": "聊天串流",
+  "en": "Chat Thread",
+  "sum": "消息依次出现，旧对话随之上移。",
+  "prompt": "Apply Chat Thread to {script} in {script}. Reveal three short messages at 900ms intervals with 120ms entrances and shift the thread upward by each measured 96px row. Define the initial state and use a paused timeline with fixed coordinates and timings for repeatable seeking.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/chat-thread/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/chat-message/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/chat-thread/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/thread-message-stack/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/message-thread-reveal/registry-item.json"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:hyperframes-animation/blueprints/transcript-scroll-artifact-reveal.md"
+   ]
+  ],
+  "level": "중급",
+  "family": "ui",
+  "files": {
+   "html": "effects/chat-thread/index.html",
+   "mp4": "effects/chat-thread/clip.mp4",
+   "gif": "effects/chat-thread/preview.gif",
+   "poster": "effects/chat-thread/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/chat-thread/clip.mp4",
+   "poster": "effects/chat-thread/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-drag-and-drop",
+  "cat": "界面演示",
+  "name": "拖放落位",
+  "en": "Drag and Drop",
+  "sum": "抬起半透明副本，跟着光标走，落进新槽位。",
+  "prompt": "Apply Drag and Drop to {script} in {script}. Align the copy with the cursor, move both by 320px and 120px, then settle the copy in the destination slot. Define the initial state and use a paused timeline with fixed coordinates and timings for repeatable seeking.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/drag-and-drop/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/swipe-rail/registry-item.json"
+   ],
+   [
+    "greensock/GSAP",
+    "https://gsap.com/docs/v3/Plugins/Draggable/"
+   ],
+   [
+    "juliangarnier/anime",
+    "https://animejs.com/documentation/draggable"
+   ],
+   [
+    "motiondivision/motion",
+    "https://motion.dev/docs/react-drag"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:hyperframes-animation/rules/cursor-drag.md"
+   ]
+  ],
+  "level": "중급",
+  "family": "ui",
+  "files": {
+   "html": "effects/drag-and-drop/index.html",
+   "mp4": "effects/drag-and-drop/clip.mp4",
+   "gif": "effects/drag-and-drop/preview.gif",
+   "poster": "effects/drag-and-drop/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/drag-and-drop/clip.mp4",
+   "poster": "effects/drag-and-drop/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-layout-reflow",
+  "cat": "界面演示",
+  "name": "布局重排",
+  "en": "Layout Reflow",
+  "sum": "布局换位与改尺寸时，各元素保持同一身份。",
+  "prompt": "Apply Layout Reflow to {script} in {script}. Measure first and last bounds once and remove the inverse transform over 500ms using GSAP core. Exit a removed item over 250ms before measuring the remaining layout. Define the initial state and use a paused timeline with fixed coordinates and timings for repeatable seeking.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/layout-reflow/README.md",
+  "refs": [
+   [
+    "greensock/GSAP",
+    "https://gsap.com/docs/v3/Plugins/Flip/"
+   ],
+   [
+    "motiondivision/motion",
+    "https://motion.dev/docs/react-layout-animations"
+   ],
+   [
+    "juliangarnier/anime",
+    "https://animejs.com/documentation/layout"
+   ],
+   [
+    "pmndrs/react-spring",
+    "https://www.react-spring.dev/examples"
+   ],
+   [
+    "motiondivision/motion",
+    "https://motion.dev/docs/react-animate-presence"
+   ]
+  ],
+  "level": "고급",
+  "family": "ui",
+  "files": {
+   "html": "effects/layout-reflow/index.html",
+   "mp4": "effects/layout-reflow/clip.mp4",
+   "gif": "effects/layout-reflow/preview.gif",
+   "poster": "effects/layout-reflow/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/layout-reflow/clip.mp4",
+   "poster": "effects/layout-reflow/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-modal-lift",
+  "cat": "界面演示",
+  "name": "弹窗浮起",
+  "en": "Modal Lift",
+  "sum": "对话框升起成为焦点，背景同时压暗。",
+  "prompt": "Apply Modal Lift to {script} in {script}. Lift the modal from 32px below at scale 0.96 over 400ms and fade the backdrop to 0.45 opacity over 250ms. Define the initial state and use a paused timeline with fixed coordinates and timings for repeatable seeking.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/modal-lift/README.md",
+  "refs": [
+   [
+    "motiondivision/motion",
+    "https://motion.dev/docs/react-animate-presence"
+   ],
+   [
+    "motion.dev examples",
+    "https://motion.dev/examples/react-modal"
+   ],
+   [
+    "motion.dev examples",
+    "https://motion.dev/examples/react-sheet-modal"
+   ],
+   [
+    "shadcn-ui/ui",
+    "https://github.com/shadcn-ui/ui"
+   ],
+   [
+    "ui.aceternity.com",
+    "https://ui.aceternity.com/components/animated-modal"
+   ]
+  ],
+  "level": "기본",
+  "family": "ui",
+  "files": {
+   "html": "effects/modal-lift/index.html",
+   "mp4": "effects/modal-lift/clip.mp4",
+   "gif": "effects/modal-lift/preview.gif",
+   "poster": "effects/modal-lift/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/modal-lift/clip.mp4",
+   "poster": "effects/modal-lift/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-graph-build",
+  "cat": "原理图解",
+  "name": "节点连线生长",
+  "en": "Node-link Build",
+  "sum": "先亮出八个服务节点，再逐条连上它们的关系边。",
+  "prompt": "Implement Node-link Build on {script} in {script}. Reveal 8 nodes at 200ms intervals, draw each connector over 400ms, and hold an active node for 700ms. Use one paused GSAP core timeline, support seeking, and avoid random values and timers.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/graph-build/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/avatar-cloud/registry-item.json"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/constellation-hub/registry-item.json"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:hyperframes-animation/rules/avatar-cloud-network.md"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:hyperframes-animation/blueprints/constellation-hub.md"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/flowchart/registry-item.json"
+   ]
+  ],
+  "level": "중급",
+  "family": "explainer",
+  "files": {
+   "html": "effects/graph-build/index.html",
+   "mp4": "effects/graph-build/clip.mp4",
+   "gif": "effects/graph-build/preview.gif",
+   "poster": "effects/graph-build/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/graph-build/clip.mp4",
+   "poster": "effects/graph-build/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-sequence-message-draw",
+  "cat": "原理图解",
+  "name": "时序消息绘制",
+  "en": "Sequence Message Draw",
+  "sum": "消息箭头按时间顺序在角色之间画出，接收方高亮。",
+  "prompt": "Implement Sequence Message Draw for {script} in {script}. Message arrows draw between actors in chronological order, highlighting each receiver. Use actor count: 4; message spacing: 600ms; line duration: 400ms; easing: none in a single paused GSAP core timeline that supports seeking. Preserve message chronology and response direction.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/sequence-message-draw/README.md",
+  "refs": [
+   [
+    "local/bookforge",
+    "claude-skill:bookforge/references/diagrams.md"
+   ]
+  ],
+  "level": "중급",
+  "family": "explainer",
+  "files": {
+   "html": "effects/sequence-message-draw/index.html",
+   "mp4": "effects/sequence-message-draw/clip.mp4",
+   "gif": "effects/sequence-message-draw/preview.gif",
+   "poster": "effects/sequence-message-draw/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/sequence-message-draw/clip.mp4",
+   "poster": "effects/sequence-message-draw/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-source-result-mapping",
+  "cat": "原理图解",
+  "name": "源码映射对照",
+  "en": "Source-to-result Mapping",
+  "sum": "源文保持可见，变换后的代码逐词对应浮现。",
+  "prompt": "Apply Source-to-result Mapping to {script} in {script}. The source remains visible as transformed code appears with linked corresponding tokens. Use a base duration of 0.7s and power2.out; use a 700ms result reveal followed by a 350ms paired token highlight and preserve semantic correspondence. Build one paused GSAP timeline and recompute geometry and visibility when seeking.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/source-result-mapping/README.md",
+  "refs": [
+   [
+    "code-hike/codehike",
+    "https://codehike.org/docs/code/transpile"
+   ]
+  ],
+  "level": "중급",
+  "family": "explainer",
+  "files": {
+   "html": "effects/source-result-mapping/index.html",
+   "mp4": "effects/source-result-mapping/clip.mp4",
+   "gif": "effects/source-result-mapping/preview.gif",
+   "poster": "effects/source-result-mapping/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/source-result-mapping/clip.mp4",
+   "poster": "effects/source-result-mapping/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-state-transition-walk",
+  "cat": "原理图解",
+  "name": "状态游走",
+  "en": "State Transition Walk",
+  "sum": "信号沿边走到下一个节点，该节点转为当前态。",
+  "prompt": "Implement State Transition Walk on {script} in {script}. Use 5 states, 500ms transitions, 250ms arrival emphasis, and 700ms state holds. Keep exactly one current node and draw only valid transitions. Use one paused GSAP core timeline, support seeking, and avoid random values and timers.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/state-transition-walk/README.md",
+  "refs": [
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/grammar/06-shapes-strokes.md#progress-bar-linear-segmented"
+   ],
+   [
+    "local/ig-carousel-hub",
+    "local:ig-carousel-hub/03_templates/motion/slot-spec.md"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:blocks/numbered/block.html"
+   ],
+   [
+    "local/bookforge",
+    "claude-skill:bookforge/references/diagrams.md"
+   ],
+   [
+    "motion-canvas/examples",
+    "https://github.com/motion-canvas/examples/blob/master/examples/asset-code/src/scenes/state-machine.tsx"
+   ]
+  ],
+  "level": "중급",
+  "family": "explainer",
+  "files": {
+   "html": "effects/state-transition-walk/index.html",
+   "mp4": "effects/state-transition-walk/clip.mp4",
+   "gif": "effects/state-transition-walk/preview.gif",
+   "poster": "effects/state-transition-walk/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/state-transition-walk/clip.mp4",
+   "poster": "effects/state-transition-walk/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-vector-tip-to-tail",
+  "cat": "原理图解",
+  "name": "向量首尾相接",
+  "en": "Vector Tip-to-tail Construction",
+  "sum": "各分量向量依次延长，首尾相连合成合力。",
+  "prompt": "Apply Vector Tip-to-tail Construction to {script} in {script}. Component vectors extend in sequence, then join tip to tail to form a resultant. Use a base duration of 0.7s and power2.inOut; use a 250ms gap between stages and preserve semantic correspondence. Build one paused GSAP timeline and recompute geometry and visibility when seeking.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/vector-tip-to-tail/README.md",
+  "refs": [
+   [
+    "3b1b/videos",
+    "https://github.com/3b1b/videos/blob/master/_2016/eola/chapter3.py"
+   ]
+  ],
+  "level": "중급",
+  "family": "explainer",
+  "files": {
+   "html": "effects/vector-tip-to-tail/index.html",
+   "mp4": "effects/vector-tip-to-tail/clip.mp4",
+   "gif": "effects/vector-tip-to-tail/preview.gif",
+   "poster": "effects/vector-tip-to-tail/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/vector-tip-to-tail/clip.mp4",
+   "poster": "effects/vector-tip-to-tail/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-piece-assembly",
+  "cat": "图形与路径",
+  "name": "零件归位",
+  "en": "Piece Assembly",
+  "sum": "散落形状边移边转，直到锁成一个标志或无缝排布。",
+  "prompt": "Use GSAP to assemble the pieces of {script}. Keep each piece's final position in the markup and animate with from: x offset 220px or more to either side, rotation +/-30 degrees, opacity 0, over 0.9 seconds with power3.out. Delay each piece 0.2 seconds plus index*60ms, then hold 0.6 seconds. Paused timeline.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/piece-assembly/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/blocks/logo-outro/registry-item.json"
+   ],
+   [
+    "local/music-to-video",
+    "claude-skill:music-to-video/references/motion-primitive-catalog.md#mosaic-pack"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/wordmark-tiles/registry-item.json"
+   ],
+   [
+    "local/music-to-video",
+    "claude-skill:music-to-video/references/motion-primitives/mosaic-pack/scene.html"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:hyperframes-animation/blueprints/logo-assemble-lockup.md"
+   ]
+  ],
+  "level": "기본",
+  "family": "shape",
+  "files": {
+   "html": "effects/piece-assembly/index.html",
+   "mp4": "effects/piece-assembly/clip.mp4",
+   "gif": "effects/piece-assembly/preview.gif",
+   "poster": "effects/piece-assembly/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/piece-assembly/clip.mp4",
+   "poster": "effects/piece-assembly/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-outline-then-fill",
+  "cat": "图形与路径",
+  "name": "先线后填色",
+  "en": "Outline Then Fill",
+  "sum": "先出线框轮廓，再填入内部面与颜色。",
+  "prompt": "Use GSAP to reveal {script} as outline then fill. Draw the 2px stroke with stroke-dashoffset over 0.7 seconds with power2.out, then from 0.65 seconds raise fill-opacity from 0 to 1 over 0.4 seconds. If there are several shapes, offset each by 0.12 seconds, and keep the outline after the fill. One paused timeline.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/outline-then-fill/README.md",
+  "refs": [
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/grammar/06-shapes-strokes.md#trace-then-fill"
+   ],
+   [
+    "ManimCommunity/manim",
+    "https://github.com/ManimCommunity/manim/blob/main/manim/animation/creation.py"
+   ],
+   [
+    "oframe/ogl",
+    "https://oframe.github.io/ogl/examples/wireframe-shader.html"
+   ],
+   [
+    "gongnyang/reelforge",
+    "gongnyang/reelforge:skills/reelforge/references/gallery/gallery-index.json"
+   ],
+   [
+    "mrdoob/three.js",
+    "https://threejs.org/examples/#webgpu_lines_fat_wireframe"
+   ],
+   [
+    "DavidHDev/react-bits",
+    "https://github.com/DavidHDev/react-bits"
+   ],
+   [
+    "ui.aceternity.com",
+    "https://ui.aceternity.com/components/text-hover-effect"
+   ],
+   [
+    "helpx.adobe.com",
+    "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+   ]
+  ],
+  "level": "기본",
+  "family": "shape",
+  "files": {
+   "html": "effects/outline-then-fill/index.html",
+   "mp4": "effects/outline-then-fill/clip.mp4",
+   "gif": "effects/outline-then-fill/preview.gif",
+   "poster": "effects/outline-then-fill/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/outline-then-fill/clip.mp4",
+   "poster": "effects/outline-then-fill/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-light-sweep",
+  "cat": "纹理与画面风格",
+  "name": "光带扫字",
+  "en": "Light Sweep",
+  "sum": "一条倾斜光带只在大字笔画内部扫过一遍。",
+  "prompt": "Add a light sweep to {script} (a big number and title) in {script}. Duplicate the text layer with color transparent and background-clip:text, using a 112deg gradient (transparent 45.5%, --ink2 47.8%, --paper 50%, --ink2 52.2%, transparent 54.5%) and background-size 250%. Tween backgroundPosition from 96.4% to 3.6% over 1.5s with power1.inOut, once. After the light passes, draw a vermilion underline under the key word in 0.5s with power3.out and hold for at least 0.6s.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/light-sweep/README.md",
+  "refs": [
+   [
+    "helpx.adobe.com",
+    "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html"
+   ],
+   [
+    "airbnb/lottie-web",
+    "https://github.com/airbnb/lottie-web"
+   ],
+   [
+    "cycorefx.com",
+    "https://cycorefx.com/downloads/cfx_hd_std/CycoreFX%201.6%20Manual.pdf"
+   ],
+   [
+    "MDN background-clip",
+    "https://developer.mozilla.org/en-US/docs/Web/CSS/background-clip"
+   ]
+  ],
+  "level": "중급",
+  "family": "texture",
+  "files": {
+   "html": "effects/light-sweep/index.html",
+   "mp4": "effects/light-sweep/clip.mp4",
+   "gif": "effects/light-sweep/preview.gif",
+   "poster": "effects/light-sweep/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/light-sweep/clip.mp4",
+   "poster": "effects/light-sweep/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-particle-image-reveal",
+  "cat": "粒子与生成",
+  "name": "粒子成像",
+  "en": "Particle image reveal",
+  "sum": "散点粒子聚成图像轮廓与色彩，把画面显出来。",
+  "prompt": "Build a particle reveal for {script}. Sample it on a 3px grid into 1000 particles carrying the target pixel color, starting at seeded random positions outside a 900px radius. Converge over 2s with power3.out, arrival delay 0-0.6s, then cross-fade to the original image over the last 0.4s. Draw as a pure function of progress p so it is seekable.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/particle-image-reveal/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/particle-image-reveal/registry-item.json"
+   ]
+  ],
+  "level": "고급",
+  "family": "generative",
+  "files": {
+   "html": "effects/particle-image-reveal/index.html",
+   "mp4": "effects/particle-image-reveal/clip.mp4",
+   "gif": "effects/particle-image-reveal/preview.gif",
+   "poster": "effects/particle-image-reveal/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/particle-image-reveal/clip.mp4",
+   "poster": "effects/particle-image-reveal/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-particle-assemble",
+  "cat": "粒子与生成",
+  "name": "粒子聚合成字",
+  "en": "Particle Scatter & Assemble",
+  "sum": "满屏漂浮的粒子飞入，拼成一个巨大的数字。",
+  "prompt": "In {script}, build a canvas 2D scene where 900 particles scatter across the frame and then fly in to form {script}. Sample target points once by drawing the text at 560px on an offscreen canvas with a 9px stroke and reading getImageData on a grid. Precompute start points and drift phases with a seeded random, make flight time 0.9s plus up to 1.0s by distance, ease power3.inOut, and bend each path ±0.25 perpendicular to travel. Draw only in draw(p), called from a GSAP proxy tween onUpdate, and hold 0.8s at the end.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/particle-assemble/README.md",
+  "refs": [
+   [
+    "MDN, CanvasRenderingContext2D.getImageData()",
+    "https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/getImageData"
+   ],
+   [
+    "GSAP Docs, Tween onUpdate",
+    "https://gsap.com/docs/v3/GSAP/Tween/"
+   ]
+  ],
+  "level": "고급",
+  "family": "generative",
+  "files": {
+   "html": "effects/particle-assemble/index.html",
+   "mp4": "effects/particle-assemble/clip.mp4",
+   "gif": "effects/particle-assemble/preview.gif",
+   "poster": "effects/particle-assemble/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/particle-assemble/clip.mp4",
+   "poster": "effects/particle-assemble/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-card-flip-stack",
+  "cat": "三维与景深",
+  "name": "纸片翻叠",
+  "en": "3D Card Flip Stack",
+  "sum": "五张叠放的纸依次翻过，堆到正面终卡之后。",
+  "prompt": "Apply this effect to {script}. Use perspective 1400px and five paper sheets separated by 65px in z. Flip four sheets to rotateX -115deg for 0.65s starting at 0.38+i*0.18s, then stack them at z -420-i*55px and rotateX -22deg over 0.75s. Bring the vermilion 05 sheet to the front over 1.1s and hold from 3.3s. Use paper, ink and one vermilion focus with a single paused GSAP timeline.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/card-flip-stack/README.md",
+  "refs": [
+   [
+    "GSAP CSSPlugin 3D transforms",
+    "https://gsap.com/docs/v3/GSAP/CorePlugins/CSS/"
+   ]
+  ],
+  "level": "고급",
+  "family": "depth",
+  "files": {
+   "html": "effects/card-flip-stack/index.html",
+   "mp4": "effects/card-flip-stack/clip.mp4",
+   "gif": "effects/card-flip-stack/preview.gif",
+   "poster": "effects/card-flip-stack/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/card-flip-stack/clip.mp4",
+   "poster": "effects/card-flip-stack/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-coverflow",
+  "cat": "三维与景深",
+  "name": "封面流翻看",
+  "en": "Coverflow",
+  "sum": "卡片沿弧线排开，中间一张正面放大，两侧侧转后退。",
+  "prompt": "Use GSAP to lay out {script} as a coverflow and animate a one-step shift. Parent perspective 900px, the center card faces front at scale 1, side cards rotateY +/-45 degrees, z -160px and 0.1 less scale per step of distance. At 0.5 seconds move all cards one slot left over 0.6 seconds with power2.inOut and recompute z-index by distance from center.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/coverflow/README.md",
+  "refs": [
+   [
+    "motion.dev examples",
+    "https://motion.dev/examples/react-carousel-coverflow"
+   ],
+   [
+    "DavidHDev/react-bits",
+    "https://github.com/DavidHDev/react-bits"
+   ],
+   [
+    "ui.aceternity.com",
+    "https://ui.aceternity.com/components/3d-marquee"
+   ]
+  ],
+  "level": "중급",
+  "family": "depth",
+  "files": {
+   "html": "effects/coverflow/index.html",
+   "mp4": "effects/coverflow/clip.mp4",
+   "gif": "effects/coverflow/preview.gif",
+   "poster": "effects/coverflow/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/coverflow/clip.mp4",
+   "poster": "effects/coverflow/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-arc-spinner",
+  "cat": "循环与氛围",
+  "name": "弧线加载",
+  "en": "Arc Spinner",
+  "sum": "一段圆弧旋转，同时反复拉长与缩短。",
+  "prompt": "Apply Arc Spinner to {script} in {script}. Use a 3s segment with none; implement these explicit settings: Rotation period: 1s, Arc length period: 1.5s, Arc length: 12~72%. Use a paused, seekable timeline and repeat through local timeline time.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/arc-spinner/README.md",
+  "refs": [
+   [
+    "greensock/GSAP",
+    "https://gsap.com/docs/v3/Plugins/DrawSVGPlugin/"
+   ],
+   [
+    "motion.dev examples",
+    "https://motion.dev/examples/react-loading-circle-spinner"
+   ]
+  ],
+  "level": "기본",
+  "family": "loop",
+  "files": {
+   "html": "effects/arc-spinner/index.html",
+   "mp4": "effects/arc-spinner/clip.mp4",
+   "gif": "effects/arc-spinner/preview.gif",
+   "poster": "effects/arc-spinner/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/arc-spinner/clip.mp4",
+   "poster": "effects/arc-spinner/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-loading-dots",
+  "cat": "循环与氛围",
+  "name": "圆点等待",
+  "en": "Loading Dots",
+  "sum": "数个圆点错相位跳动或明暗脉冲。",
+  "prompt": "Apply Loading Dots to {script} in {script}. Use a 1.2s segment with sine.inOut; implement these explicit settings: Dot count: 3, Dot delay: 0.15s, Jump height: 8px. Use a paused, seekable timeline and repeat through local timeline time.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/loading-dots/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/typing-indicator/registry-item.json"
+   ],
+   [
+    "greensock/GSAP",
+    "https://gsap.com/resources/getting-started/Staggers/"
+   ],
+   [
+    "motion.dev examples",
+    "https://motion.dev/examples/react-loading-jumping-dots"
+   ],
+   [
+    "motion.dev examples",
+    "https://motion.dev/examples/react-loading-three-dots-pulse"
+   ],
+   [
+    "tobiasahlin/SpinKit",
+    "https://github.com/tobiasahlin/SpinKit"
+   ]
+  ],
+  "level": "기본",
+  "family": "loop",
+  "files": {
+   "html": "effects/loading-dots/index.html",
+   "mp4": "effects/loading-dots/clip.mp4",
+   "gif": "effects/loading-dots/preview.gif",
+   "poster": "effects/loading-dots/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/loading-dots/clip.mp4",
+   "poster": "effects/loading-dots/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-marquee",
+  "cat": "循环与氛围",
+  "name": "跑马灯",
+  "en": "Marquee",
+  "sum": "复制的内容在视口里持续单向流动。",
+  "prompt": "Apply Marquee to {script} in {script}. Use a 12s segment with none; implement these explicit settings: Speed: 80px/s, Item gap: 24px, Strip copies: 2. Use a paused, seekable timeline and repeat through local timeline time.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/marquee/README.md",
+  "refs": [
+   [
+    "greensock/GSAP",
+    "https://gsap.com/docs/v3/GSAP/CorePlugins/Modifiers/"
+   ],
+   [
+    "greensock/GSAP",
+    "https://gsap.com/docs/v3/GSAP/UtilityMethods/"
+   ],
+   [
+    "motion.dev Motion+",
+    "https://motion.dev/docs/react-ticker"
+   ],
+   [
+    "motion.dev examples",
+    "https://motion.dev/examples/react-ticker"
+   ],
+   [
+    "demos.gsap.com",
+    "https://demos.gsap.com/demo/infinite-card-slider"
+   ],
+   [
+    "schoolofmotion.com",
+    "https://schoolofmotion.com/blog/sports-lower-thirds"
+   ],
+   [
+    "airbnb/lottie-web",
+    "https://github.com/airbnb/lottie-web"
+   ],
+   [
+    "codrops/CSSMarqueeMenu",
+    "https://github.com/codrops/CSSMarqueeMenu"
+   ]
+  ],
+  "level": "기본",
+  "family": "loop",
+  "files": {
+   "html": "effects/marquee/index.html",
+   "mp4": "effects/marquee/clip.mp4",
+   "gif": "effects/marquee/preview.gif",
+   "poster": "effects/marquee/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/marquee/clip.mp4",
+   "poster": "effects/marquee/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-ripple-rings",
+  "cat": "循环与氛围",
+  "name": "涟漪扩散",
+  "en": "Ripple Rings",
+  "sum": "同心圆从同一中心向外扩张并淡出。",
+  "prompt": "Apply Ripple Rings to {script} in {script}. Use a 1.6s segment with power2.out; implement these explicit settings: Ring count: 3, Ring delay: 0.4s, Scale range: 0.2~1.5. Use a paused, seekable timeline and repeat through local timeline time.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/ripple-rings/README.md",
+  "refs": [
+   [
+    "motion.dev examples",
+    "https://motion.dev/examples/react-loading-ripple"
+   ],
+   [
+    "motion.dev examples",
+    "https://motion.dev/examples/react-material-design-ripple"
+   ],
+   [
+    "IanLunn/Hover",
+    "https://github.com/IanLunn/Hover"
+   ],
+   [
+    "animista.net",
+    "https://animista.net/play"
+   ],
+   [
+    "magicuidesign/magicui",
+    "https://github.com/magicuidesign/magicui"
+   ]
+  ],
+  "level": "기본",
+  "family": "loop",
+  "files": {
+   "html": "effects/ripple-rings/index.html",
+   "mp4": "effects/ripple-rings/clip.mp4",
+   "gif": "effects/ripple-rings/preview.gif",
+   "poster": "effects/ripple-rings/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/ripple-rings/clip.mp4",
+   "poster": "effects/ripple-rings/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-caption-takeover",
+  "cat": "字幕与落款",
+  "name": "字幕霸屏",
+  "en": "Caption Takeover",
+  "sum": "常规字幕行换成铺满画面的大标题一拍，再退回。",
+  "prompt": "In the captioned video {script}, at {script} hide the bottom caption and snap in a large sentence at 14% frame height at center with 0ms in, hold 1.0s, then return to the bottom caption over 0.25s power2.out. Use it at most twice in the whole video.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/caption-takeover/README.md",
+  "refs": [
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:embedded-captions/CATALOG.md"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:embedded-captions/themes/README.md"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:embedded-captions/modes/standard/_motion.md"
+   ],
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/ticker-takeover/registry-item.json"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:hyperframes-animation/blueprints/ticker-takeover.md"
+   ]
+  ],
+  "level": "중급",
+  "family": "caption",
+  "files": {
+   "html": "effects/caption-takeover/index.html",
+   "mp4": "effects/caption-takeover/clip.mp4",
+   "gif": "effects/caption-takeover/preview.gif",
+   "poster": "effects/caption-takeover/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/caption-takeover/clip.mp4",
+   "poster": "effects/caption-takeover/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-karaoke-caption",
+  "cat": "字幕与落款",
+  "name": "卡拉OK字幕",
+  "en": "Karaoke Caption",
+  "sum": "字幕行不动，只有当前词的颜色或胶囊底在移动。",
+  "prompt": "Build karaoke captions in {script}. Keep 4 to 6 words per line in white (per word span; for Korean group by eojeol, never split jamo). At each word start from {script} tween to #FFD400 over 0.15 seconds and return to white at the word end. Do not change weight and keep the line from shifting.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/karaoke-caption/README.md",
+  "refs": [
+   [
+    "heygen-com/hyperframes",
+    "https://raw.githubusercontent.com/heygen-com/hyperframes/main/registry/components/caption-pill-karaoke/registry-item.json"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:embedded-captions/references/rail.md"
+   ],
+   [
+    "local/HyperFrames-skills",
+    "claude-skill:media-use/audio/references/captions/motion.md"
+   ],
+   [
+    "local/motion-graphics",
+    "claude-skill:motion-graphics/references/motion-vocabulary.md"
+   ],
+   [
+    "dcmcand/dynamic-typography-videos",
+    "https://github.com/dcmcand/dynamic-typography-videos"
+   ]
+  ],
+  "level": "기본",
+  "family": "caption",
+  "files": {
+   "html": "effects/karaoke-caption/index.html",
+   "mp4": "effects/karaoke-caption/clip.mp4",
+   "gif": "effects/karaoke-caption/preview.gif",
+   "poster": "effects/karaoke-caption/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/karaoke-caption/clip.mp4",
+   "poster": "effects/karaoke-caption/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
+ },
+ {
+  "id": "aim-word-pop-caption",
+  "cat": "字幕与落款",
+  "name": "逐词弹字",
+  "en": "Word Pop Caption",
+  "sum": "每个说出的词依次弹出，拼成短语字幕组。",
+  "prompt": "Build word-pop captions in {script}. Group the words in {script} into pages of 3 (for Korean, per eojeol) and pop each word at its start time over 0.16 seconds from scale 0.85 to 1 with back.out(2). At the end of a page replace it immediately with the next so no earlier word remains. Place in the bottom 22% safe zone.",
+  "repo": "gongnyang/awesome-ai-motion",
+  "lic": "MIT",
+  "how": "提示词是 gongnyang 的原文，只把占位换成 {script}",
+  "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/effects/word-pop-caption/README.md",
+  "refs": [
+   [
+    "remotion-dev/remotion",
+    "https://www.remotion.dev/templates/tiktok"
+   ],
+   [
+    "remotion-dev/remotion",
+    "https://www.remotion.dev/docs/captions/create-tiktok-style-captions"
+   ]
+  ],
+  "level": "기본",
+  "family": "caption",
+  "files": {
+   "html": "effects/word-pop-caption/index.html",
+   "mp4": "effects/word-pop-caption/clip.mp4",
+   "gif": "effects/word-pop-caption/preview.gif",
+   "poster": "effects/word-pop-caption/poster.jpg"
+  },
+  "source": {
+   "repo": "gongnyang/awesome-ai-motion",
+   "url": "https://github.com/gongnyang/awesome-ai-motion/blob/HEAD/index.json",
+   "license": "MIT",
+   "asset": "effects/word-pop-caption/clip.mp4",
+   "poster": "effects/word-pop-caption/poster.jpg"
+  },
+  "zhMissing": false,
+  "needsReview": [],
+  "autoAccept": false,
+  "_keep": [
+   "name",
+   "sum",
+   "refs",
+   "how"
+  ],
+  "notCommercialSafe": false
  }
 ]
