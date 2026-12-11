@@ -96,7 +96,7 @@ jobs:
             echo "自动同步产出。catalog 已单独直推 main，这里只含待人工/模型补充中文名的条目。"
             echo "补 name/sum 后执行 \`python -m sync.sync --accept <dataset>\` 再合并本 PR。"
             echo
-            cat staging/REVIEW-*.md
+            head -c 55000 staging/REVIEW-*.md   # GitHub PR body 上限 65536 字符
             echo
             echo "本 PR 合并后，catalog 需再跑一次 \`python -m sync.sync --all --manifest\`。"
           } > .pr-body.md
