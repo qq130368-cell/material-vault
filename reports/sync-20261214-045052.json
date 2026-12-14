@@ -1,0 +1,136 @@
+{
+ "at": "2026-12-14T04:50:52+00:00",
+ "results": [
+  {
+   "source": "handraw",
+   "dataset": "image-styles",
+   "upstreamSha": "4d020d6146523a048f0a27478a1d03efc87058bc",
+   "parsed": 382,
+   "old": 1141,
+   "merged": 1150,
+   "added": 9,
+   "updated": 373,
+   "removed": 768,
+   "validation": {
+    "dataset": "image-styles",
+    "total": 382,
+    "kept": 382,
+    "dropped": [],
+    "droppedCount": 0,
+    "missRatio": 0.0
+   },
+   "addedIds": [
+    "hd-fb-067",
+    "hd-fb-068",
+    "hd-fc-034",
+    "hd-fe-069",
+    "hd-fh-045",
+    "hd-fh-046",
+    "hd-fh-047",
+    "hd-fi-036",
+    "hd-fi-037"
+   ],
+   "staged": "/home/runner/work/material-vault/material-vault/staging/pending-image-styles.json"
+  },
+  {
+   "source": "guanmo",
+   "dataset": "video-cases",
+   "upstreamSha": "16ec9ecd56c812d04c408e348c7c3a19f8a2319d",
+   "parsed": 2129,
+   "old": 2470,
+   "merged": 2470,
+   "added": 0,
+   "updated": 296,
+   "removed": 341,
+   "validation": {
+    "dataset": "video-cases",
+    "total": 2129,
+    "kept": 2129,
+    "dropped": [],
+    "droppedCount": 0,
+    "missRatio": 0.0
+   },
+   "addedIds": []
+  },
+  {
+   "source": "shotcraft",
+   "dataset": "motions",
+   "upstreamSha": "a05b9b1bd88404db8608b97ee55fb20e5b506db2",
+   "parsed": 124,
+   "old": 157,
+   "merged": 157,
+   "added": 0,
+   "updated": 124,
+   "removed": 33,
+   "validation": {
+    "dataset": "motions",
+    "total": 124,
+    "kept": 124,
+    "dropped": [],
+    "droppedCount": 0,
+    "missRatio": 0.0
+   },
+   "addedIds": []
+  },
+  {
+   "source": "gongnyang",
+   "dataset": "motion-styles",
+   "upstreamSha": "0bbd95af09537ee14fdece89c2657218264fc0e7",
+   "parsed": 128,
+   "old": 146,
+   "merged": 146,
+   "added": 0,
+   "updated": 128,
+   "removed": 18,
+   "validation": {
+    "dataset": "motion-styles",
+    "total": 128,
+    "kept": 128,
+    "dropped": [],
+    "droppedCount": 0,
+    "missRatio": 0.0
+   },
+   "addedIds": []
+  },
+  {
+   "source": "evo",
+   "dataset": "image-styles",
+   "upstreamSha": "e2a269ad1a055a0b4f6c1e170341c6c1aba30faa",
+   "parsed": 758,
+   "old": 1141,
+   "merged": 1141,
+   "added": 0,
+   "updated": 758,
+   "removed": 383,
+   "validation": {
+    "dataset": "image-styles",
+    "total": 758,
+    "kept": 758,
+    "dropped": [],
+    "droppedCount": 0,
+    "missRatio": 0.0
+   },
+   "addedIds": []
+  },
+  {
+   "source": "lemomo",
+   "dataset": "make",
+   "upstreamSha": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+   "parsed": 99,
+   "old": 172,
+   "merged": 172,
+   "added": 0,
+   "updated": 99,
+   "removed": 73,
+   "validation": {
+    "dataset": "make",
+    "total": 99,
+    "kept": 99,
+    "dropped": [],
+    "droppedCount": 0,
+    "missRatio": 0.0
+   },
+   "addedIds": []
+  }
+ ]
+}
